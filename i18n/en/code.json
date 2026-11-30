@@ -467,18 +467,42 @@
   "download.downloadShort": {
     "message": "Download"
   },
-  "download.testflight.apply": { "message": "Apply" },
-  "download.testflight.title": { "message": "Apply for TestFlight access" },
-  "download.testflight.close": { "message": "Close" },
-  "download.testflight.intro": { "message": "TestFlight access is available to paid Musiver members. To request an invitation, email us with the subject and information below." },
-  "download.testflight.to": { "message": "To" },
-  "download.testflight.subjectLabel": { "message": "Subject" },
-  "download.testflight.subject": { "message": "Apply for Musiver TestFlight" },
-  "download.testflight.receipt": { "message": "Proof of membership purchase: a screenshot of your Apple receipt or Alipay order with the order number clearly visible." },
-  "download.testflight.account": { "message": "The email address for your Apple Account, where you’ll receive the invitation." },
-  "download.testflight.server": { "message": "The type of music server you usually use." },
-  "download.testflight.wait": { "message": "We review requests periodically. Please wait for an email after applying." },
-  "download.testflight.send": { "message": "Open email app" },
+  "download.testflight.apply": {
+    "message": "Apply"
+  },
+  "download.testflight.title": {
+    "message": "Apply for TestFlight access"
+  },
+  "download.testflight.close": {
+    "message": "Close"
+  },
+  "download.testflight.intro": {
+    "message": "TestFlight access is available to paid Musiver members. To request an invitation, email us with the subject and information below."
+  },
+  "download.testflight.to": {
+    "message": "To"
+  },
+  "download.testflight.subjectLabel": {
+    "message": "Subject"
+  },
+  "download.testflight.subject": {
+    "message": "Apply for Musiver TestFlight"
+  },
+  "download.testflight.receipt": {
+    "message": "Proof of membership purchase: a screenshot of your Apple receipt or Alipay order with the order number clearly visible."
+  },
+  "download.testflight.account": {
+    "message": "The email address for your Apple Account, where you’ll receive the invitation."
+  },
+  "download.testflight.server": {
+    "message": "The type of music server you usually use."
+  },
+  "download.testflight.wait": {
+    "message": "We review requests periodically. Please wait for an email after applying."
+  },
+  "download.testflight.send": {
+    "message": "Open email app"
+  },
   "download.comingSoon": {
     "message": "Coming Soon"
   },
@@ -2417,5 +2441,38 @@
   },
   "download.release.beta.2_0_1_build_30.d25151941245b32f": {
     "message": "Fixed an issue where the artwork for the current track did not recover after the system ran low on memory."
+  },
+  "download.release.beta.2_0_2_build_33.69abc4db0faa16b6": {
+    "message": "Connect to Songloft music servers. Tracks now appear correctly when an artist is credited under multiple roles."
+  },
+  "download.release.beta.2_0_2_build_33.a2d1508c71b7ffe4": {
+    "message": "Connect to Daoliyu music servers. Tracks without artwork no longer trigger repeated requests for missing images."
+  },
+  "download.release.beta.2_0_2_build_33.ca1a805ecdd1490d": {
+    "message": "Set intro and outro skip times for audiobooks and podcasts directly in the player."
+  },
+  "download.release.beta.2_0_2_build_33.6d3e13dc670ab56e": {
+    "message": "Browse similar tracks on more platforms. On Apple and Android, select multiple tracks to queue, favorite, or add to a playlist."
+  },
+  "download.release.beta.2_0_2_build_33.b7a105cf0967984b": {
+    "message": "Find potential duplicate tracks from the artist page."
+  },
+  "download.release.beta.2_0_2_build_33.c154dba3e57f13aa": {
+    "message": "Android preloads the start of the next track and its lyrics to reduce waiting between tracks."
+  },
+  "download.release.beta.2_0_2_build_33.52b9f93686bdea4e": {
+    "message": "Improved route selection for fnOS FN ID. Subsonic-compatible servers that respond with XML are now supported, with clearer connection errors."
+  },
+  "download.release.beta.2_0_2_build_33.e3d837c7be4174a6": {
+    "message": "Sort Jellyfin albums by their exact release date rather than just the year."
+  },
+  "download.release.beta.2_0_2_build_33.74f29397399a3b46": {
+    "message": "Build provenance: macOS and tvOS were packaged from build 33 snapshot 8858097275eb plus archive-only patch 946de8f56cef. All other platforms use the original snapshot."
+  },
+  "download.release.beta.2_0_2_build_33.fb86003c4cb61aa1": {
+    "message": "The Apple Watch app is included with the iPhone app and can also be installed independently. Connect to servers and browse Audiobookshelf titles from your watch."
+  },
+  "download.release.beta.2_0_2_build_33.8ba57b06ddf6309b": {
+    "message": "Step back during server setup. The setup flow only closes after the server is saved successfully."
   }
 }

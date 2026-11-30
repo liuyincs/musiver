@@ -467,18 +467,42 @@
   "download.downloadShort": {
     "message": "下载"
   },
-  "download.testflight.apply": { "message": "申请测试" },
-  "download.testflight.title": { "message": "申请加入 TestFlight" },
-  "download.testflight.close": { "message": "关闭" },
-  "download.testflight.intro": { "message": "TestFlight 仅向已购买音流会员的用户开放。请按下方主题发送邮件，并附上三项申请资料。" },
-  "download.testflight.to": { "message": "收件人" },
-  "download.testflight.subjectLabel": { "message": "邮件主题" },
-  "download.testflight.subject": { "message": "申请音流 TestFlight" },
-  "download.testflight.receipt": { "message": "会员购买凭证：Apple 邮件收据或支付宝订单截图，须清晰显示订单号。" },
-  "download.testflight.account": { "message": "用于接收邀请的 Apple 账户邮箱。" },
-  "download.testflight.server": { "message": "常用的音乐服务器类型。" },
-  "download.testflight.wait": { "message": "申请会定期处理，发送邮件后请耐心等待回复。" },
-  "download.testflight.send": { "message": "打开邮件应用" },
+  "download.testflight.apply": {
+    "message": "申请测试"
+  },
+  "download.testflight.title": {
+    "message": "申请加入 TestFlight"
+  },
+  "download.testflight.close": {
+    "message": "关闭"
+  },
+  "download.testflight.intro": {
+    "message": "TestFlight 仅向已购买音流会员的用户开放。请按下方主题发送邮件，并附上三项申请资料。"
+  },
+  "download.testflight.to": {
+    "message": "收件人"
+  },
+  "download.testflight.subjectLabel": {
+    "message": "邮件主题"
+  },
+  "download.testflight.subject": {
+    "message": "申请音流 TestFlight"
+  },
+  "download.testflight.receipt": {
+    "message": "会员购买凭证：Apple 邮件收据或支付宝订单截图，须清晰显示订单号。"
+  },
+  "download.testflight.account": {
+    "message": "用于接收邀请的 Apple 账户邮箱。"
+  },
+  "download.testflight.server": {
+    "message": "常用的音乐服务器类型。"
+  },
+  "download.testflight.wait": {
+    "message": "申请会定期处理，发送邮件后请耐心等待回复。"
+  },
+  "download.testflight.send": {
+    "message": "打开邮件应用"
+  },
   "download.comingSoon": {
     "message": "即将到来"
   },
@@ -2417,5 +2441,38 @@
   },
   "download.release.beta.2_0_1_build_30.d25151941245b32f": {
     "message": "修复系统内存紧张后，正在播放的歌曲封面无法恢复的问题。"
+  },
+  "download.release.beta.2_0_2_build_33.69abc4db0faa16b6": {
+    "message": "支持连接松阁音乐服务器，并修复同一艺术家有多种署名时漏显示曲目的问题。"
+  },
+  "download.release.beta.2_0_2_build_33.a2d1508c71b7ffe4": {
+    "message": "支持连接道理鱼音乐服务器；没有封面的曲目不再反复请求无效图片。"
+  },
+  "download.release.beta.2_0_2_build_33.ca1a805ecdd1490d": {
+    "message": "在播放器内设置有声书和播客的片头、片尾跳过时间。"
+  },
+  "download.release.beta.2_0_2_build_33.6d3e13dc670ab56e": {
+    "message": "更多平台可以查看相似歌曲；Apple 和 Android 端支持多选后批量加入队列、收藏或加入歌单。"
+  },
+  "download.release.beta.2_0_2_build_33.b7a105cf0967984b": {
+    "message": "可从艺术家页面查看疑似重复歌曲。"
+  },
+  "download.release.beta.2_0_2_build_33.c154dba3e57f13aa": {
+    "message": "Android 会提前准备下一首歌的部分音频和歌词，减少切歌时的等待。"
+  },
+  "download.release.beta.2_0_2_build_33.52b9f93686bdea4e": {
+    "message": "改善飞牛 FN ID 选线；支持返回 XML 的 Subsonic 兼容服务器，并更准确地说明连接失败的原因。"
+  },
+  "download.release.beta.2_0_2_build_33.e3d837c7be4174a6": {
+    "message": "Jellyfin 专辑支持按具体发行日期排序，不再只按年份区分。"
+  },
+  "download.release.beta.2_0_2_build_33.74f29397399a3b46": {
+    "message": "构建来源：macOS 和 tvOS 使用 build 33 原快照 8858097275eb 加归档补丁 946de8f56cef，仅调整 Xcode 归档流程；其余平台使用原快照。"
+  },
+  "download.release.beta.2_0_2_build_33.fb86003c4cb61aa1": {
+    "message": "Apple Watch 版随 iPhone 应用分发，也可独立安装；支持连接服务器和浏览 Audiobookshelf 有声书。"
+  },
+  "download.release.beta.2_0_2_build_33.8ba57b06ddf6309b": {
+    "message": "添加服务器时可在保存前逐步返回，只有保存成功才会退出流程。"
   }
 }

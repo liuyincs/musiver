@@ -1,8 +1,23 @@
 {
   "channel": "beta",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "platforms": {
     "android": [
+      {
+        "version": "2.0.2-build.33",
+        "date": "2026-11-30",
+        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.33/musiver-2.0.2-build.33-cn-release.apk",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_33.69abc4db0faa16b6",
+          "download.release.beta.2_0_2_build_33.a2d1508c71b7ffe4",
+          "download.release.beta.2_0_2_build_33.ca1a805ecdd1490d",
+          "download.release.beta.2_0_2_build_33.6d3e13dc670ab56e",
+          "download.release.beta.2_0_2_build_33.b7a105cf0967984b",
+          "download.release.beta.2_0_2_build_33.c154dba3e57f13aa",
+          "download.release.beta.2_0_2_build_33.52b9f93686bdea4e",
+          "download.release.beta.2_0_2_build_33.e3d837c7be4174a6"
+        ]
+      },
       {
         "version": "2.0.1-build.30",
         "date": "2026-11-23",
@@ -573,6 +588,21 @@
     ],
     "apple": [
       {
+        "version": "2.0.2-build.33",
+        "date": "2026-11-30",
+        "downloadUrl": "",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_33.74f29397399a3b46",
+          "download.release.beta.2_0_2_build_33.69abc4db0faa16b6",
+          "download.release.beta.2_0_2_build_33.a2d1508c71b7ffe4",
+          "download.release.beta.2_0_2_build_33.ca1a805ecdd1490d",
+          "download.release.beta.2_0_2_build_33.6d3e13dc670ab56e",
+          "download.release.beta.2_0_2_build_33.fb86003c4cb61aa1",
+          "download.release.beta.2_0_2_build_33.52b9f93686bdea4e",
+          "download.release.beta.2_0_2_build_33.e3d837c7be4174a6"
+        ]
+      },
+      {
         "version": "2.0.1-build.30",
         "date": "2026-11-23",
         "downloadUrl": "",
@@ -912,6 +942,21 @@
     ],
     "windows": [
       {
+        "version": "2.0.2-build.33",
+        "date": "2026-11-30",
+        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.33/musiver-2.0.2-build.33-x64-setup.exe",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_33.69abc4db0faa16b6",
+          "download.release.beta.2_0_2_build_33.a2d1508c71b7ffe4",
+          "download.release.beta.2_0_2_build_33.ca1a805ecdd1490d",
+          "download.release.beta.2_0_2_build_33.6d3e13dc670ab56e",
+          "download.release.beta.2_0_2_build_33.b7a105cf0967984b",
+          "download.release.beta.2_0_2_build_33.52b9f93686bdea4e",
+          "download.release.beta.2_0_2_build_33.e3d837c7be4174a6",
+          "download.release.beta.2_0_2_build_33.8ba57b06ddf6309b"
+        ]
+      },
+      {
         "version": "2.0.1-build.30",
         "date": "2026-11-23",
         "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.1-build.30/musiver-2.0.1-build.30-x64-setup.exe",
@@ -1202,6 +1247,21 @@
     ],
     "linux": [
       {
+        "version": "2.0.2-build.33",
+        "date": "2026-11-30",
+        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.33/musiver-2.0.2-build.33-linux-x86_64.AppImage",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_33.69abc4db0faa16b6",
+          "download.release.beta.2_0_2_build_33.a2d1508c71b7ffe4",
+          "download.release.beta.2_0_2_build_33.ca1a805ecdd1490d",
+          "download.release.beta.2_0_2_build_33.6d3e13dc670ab56e",
+          "download.release.beta.2_0_2_build_33.b7a105cf0967984b",
+          "download.release.beta.2_0_2_build_33.52b9f93686bdea4e",
+          "download.release.beta.2_0_2_build_33.e3d837c7be4174a6",
+          "download.release.beta.2_0_2_build_33.8ba57b06ddf6309b"
+        ]
+      },
+      {
         "version": "2.0.1-build.30",
         "date": "2026-11-23",
         "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.1-build.30/musiver-2.0.1-build.30-linux-x86_64.AppImage",
@@ -1244,6 +1304,21 @@
       }
     ],
     "web": [
+      {
+        "version": "2.0.2-build.33",
+        "date": "2026-11-30",
+        "downloadUrl": "https://web.musiver.cn",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_33.69abc4db0faa16b6",
+          "download.release.beta.2_0_2_build_33.a2d1508c71b7ffe4",
+          "download.release.beta.2_0_2_build_33.ca1a805ecdd1490d",
+          "download.release.beta.2_0_2_build_33.6d3e13dc670ab56e",
+          "download.release.beta.2_0_2_build_33.b7a105cf0967984b",
+          "download.release.beta.2_0_2_build_33.52b9f93686bdea4e",
+          "download.release.beta.2_0_2_build_33.e3d837c7be4174a6",
+          "download.release.beta.2_0_2_build_33.8ba57b06ddf6309b"
+        ]
+      },
       {
         "version": "2.0.1-build.30",
         "date": "2026-11-23",
