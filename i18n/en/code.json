@@ -2466,9 +2466,6 @@
   "download.release.beta.2_0_2_build_33.e3d837c7be4174a6": {
     "message": "Sort Jellyfin albums by their exact release date rather than just the year."
   },
-  "download.release.beta.2_0_2_build_33.74f29397399a3b46": {
-    "message": "Build provenance: macOS and tvOS were packaged from build 33 snapshot 8858097275eb plus archive-only patch 946de8f56cef. All other platforms use the original snapshot."
-  },
   "download.release.beta.2_0_2_build_33.fb86003c4cb61aa1": {
     "message": "The Apple Watch app is included with the iPhone app and can also be installed independently. Connect to servers and browse Audiobookshelf titles from your watch."
   },

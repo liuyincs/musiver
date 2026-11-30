@@ -2466,9 +2466,6 @@
   "download.release.beta.2_0_2_build_33.e3d837c7be4174a6": {
     "message": "Jellyfin 专辑支持按具体发行日期排序，不再只按年份区分。"
   },
-  "download.release.beta.2_0_2_build_33.74f29397399a3b46": {
-    "message": "构建来源：macOS 和 tvOS 使用 build 33 原快照 8858097275eb 加归档补丁 946de8f56cef，仅调整 Xcode 归档流程；其余平台使用原快照。"
-  },
   "download.release.beta.2_0_2_build_33.fb86003c4cb61aa1": {
     "message": "Apple Watch 版随 iPhone 应用分发，也可独立安装；支持连接服务器和浏览 Audiobookshelf 有声书。"
   },
