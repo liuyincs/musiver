@@ -23,6 +23,6 @@ sidebar_position: 1
 
 ### Web（Docker）
 
-Web 客户端以 Docker 镜像发布（见应用仓库 `docker/web` 文档）。请自行部署；本站不提供公开在线演示。
+按 [Docker Compose 部署说明](../devices/web.md#deploy-with-docker-compose)自托管 Web 客户端并连接你的音乐服务器。
 
 安装完成后请继续[连接并播放](first-play.md)。

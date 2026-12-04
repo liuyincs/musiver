@@ -23,6 +23,6 @@ Having a client does not mean every feature exists on that platform. Read [Web l
 
 ### Web (Docker)
 
-The Web client is published as a Docker image (see the app repository’s `docker/web` docs). Host it yourself; there is no public hosted demo on this documentation site.
+Follow the [Docker Compose deployment guide](../devices/web.md#deploy-with-docker-compose) to self-host the Web client and connect to your music server.
 
 After install, continue with [Connect and play](first-play.md).
