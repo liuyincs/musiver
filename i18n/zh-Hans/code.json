@@ -2471,5 +2471,59 @@
   },
   "download.release.beta.2_0_2_build_33.8ba57b06ddf6309b": {
     "message": "添加服务器时可在保存前逐步返回，只有保存成功才会退出流程。"
+  },
+  "download.release.beta.2_0_2_build_34.bab85d3f69765ec7": {
+    "message": "支持一次选择并删除多个歌单。"
+  },
+  "download.release.beta.2_0_2_build_34.c7ee3573bc6d6ec7": {
+    "message": "收藏歌曲支持按加入时间排序。"
+  },
+  "download.release.beta.2_0_2_build_34.cb08a85a06cc0fc5": {
+    "message": "睡眠定时器支持自定义时长，Windows 和 Linux 也可在本地播放时使用。"
+  },
+  "download.release.beta.2_0_2_build_34.b6048f0e612891a1": {
+    "message": "下载管理支持暂停或继续单首歌曲，并可调整同时下载的任务数。"
+  },
+  "download.release.beta.2_0_2_build_34.fbe5938f8bb223c3": {
+    "message": "DLNA 投放优先播放原始音频，并支持在连接和起播过程中取消。"
+  },
+  "download.release.beta.2_0_2_build_34.d5f7d70cf3fcdba8": {
+    "message": "修复 Android 熄屏启动时未按设置自动播放的问题。"
+  },
+  "download.release.beta.2_0_2_build_34.a3bcd42678d9dbb1": {
+    "message": "修复部分歌单的随机播放仍按原顺序起播的问题。"
+  },
+  "download.release.beta.2_0_2_build_34.068ea2f7db7cfea6": {
+    "message": "修复部分群晖 Audio Station 在输入两步验证码后提示资源不可用的问题。"
+  },
+  "download.release.beta.2_0_2_build_34.80b836b6a427a753": {
+    "message": "匿名提交反馈时，可以选择通过邮件接收回复。"
+  },
+  "download.release.beta.2_0_2_build_34.aa3d819d332b282b": {
+    "message": "添加服务器时，先验证登录信息，确认后再保存并切换到新服务器。"
+  },
+  "download.release.beta.2_0_2_build_34.72cf6c2f3d75423a": {
+    "message": "修复底部迷你播放器横滑时，偶尔切错歌曲或显示不一致的问题。"
+  },
+  "download.release.beta.2_0_2_build_34.d042491b55b7d023": {
+    "message": "Apple Watch 新增音乐库浏览和服务器管理，支持通过浏览器授权添加 Plex，也可从配对的 iPhone 导入服务器和会员配置。"
+  },
+  "download.release.beta.2_0_2_build_34.b3d7e4d6c570ef59": {
+    "message": "CarPlay 在有声书资料库中改用适合有声书的浏览界面。"
+  },
+  "download.release.beta.2_0_2_build_34.c6f1db7224006f82": {
+    "message": "同一歌曲在歌单中出现多次时，从点选的位置开始播放。"
+  },
+  "download.release.beta.2_0_2_build_34.9c182922712eb828": {
+    "message": "修复歌曲列表列对齐，改善桌面歌词歌曲信息和旧版侧边栏布局。"
+  },
+  "download.release.beta.2_0_2_build_34.ea650475c5550477": {
+    "message": "重新打开「我的歌单」时，保留上次选择的排序。"
+  },
+  "download.release.beta.2_0_2_build_34.e87ee0b6eab32981": {
+    "message": "可以在设置中选择音频输出设备。"
+  },
+  "download.release.beta.2_0_2_build_34.bad24d8f4e3dba21": {
+    "message": "Linux 支持系统媒体控件显示和控制当前播放。"
   }
 }

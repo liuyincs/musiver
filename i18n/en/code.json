@@ -2471,5 +2471,59 @@
   },
   "download.release.beta.2_0_2_build_33.8ba57b06ddf6309b": {
     "message": "Step back during server setup. The setup flow only closes after the server is saved successfully."
+  },
+  "download.release.beta.2_0_2_build_34.bab85d3f69765ec7": {
+    "message": "You can now select and delete multiple playlists at once."
+  },
+  "download.release.beta.2_0_2_build_34.c7ee3573bc6d6ec7": {
+    "message": "Sort favorite songs by date added."
+  },
+  "download.release.beta.2_0_2_build_34.cb08a85a06cc0fc5": {
+    "message": "Set a custom sleep timer duration, including during local playback on Windows and Linux."
+  },
+  "download.release.beta.2_0_2_build_34.b6048f0e612891a1": {
+    "message": "Pause and resume individual track downloads and choose how many downloads run concurrently."
+  },
+  "download.release.beta.2_0_2_build_34.fbe5938f8bb223c3": {
+    "message": "DLNA casting now prefers the original audio stream and can be canceled while connecting or starting playback."
+  },
+  "download.release.beta.2_0_2_build_34.d5f7d70cf3fcdba8": {
+    "message": "Fixed Android startup autoplay not running while the screen is off."
+  },
+  "download.release.beta.2_0_2_build_34.a3bcd42678d9dbb1": {
+    "message": "Fixed playlist shuffle sometimes playing tracks in their original order."
+  },
+  "download.release.beta.2_0_2_build_34.068ea2f7db7cfea6": {
+    "message": "Fixed a “resource unavailable” error after entering a two-step verification code on some Synology Audio Station servers."
+  },
+  "download.release.beta.2_0_2_build_34.80b836b6a427a753": {
+    "message": "You can opt in to email replies when submitting anonymous feedback."
+  },
+  "download.release.beta.2_0_2_build_34.aa3d819d332b282b": {
+    "message": "When adding a server, Musiver verifies your login first and only saves and switches servers after you confirm."
+  },
+  "download.release.beta.2_0_2_build_34.72cf6c2f3d75423a": {
+    "message": "Fixed occasional wrong-track or display mismatches when swiping the Android mini-player."
+  },
+  "download.release.beta.2_0_2_build_34.d042491b55b7d023": {
+    "message": "Apple Watch now supports browsing your library, managing servers, adding Plex through browser authorization, and importing servers and membership settings from a paired iPhone."
+  },
+  "download.release.beta.2_0_2_build_34.b3d7e4d6c570ef59": {
+    "message": "CarPlay now uses an audiobook-specific layout for audiobook libraries."
+  },
+  "download.release.beta.2_0_2_build_34.c6f1db7224006f82": {
+    "message": "When a song appears more than once in a playlist, playback starts at the selected occurrence."
+  },
+  "download.release.beta.2_0_2_build_34.9c182922712eb828": {
+    "message": "Fixed track list column alignment and improved track details in desktop lyrics and the classic sidebar layout."
+  },
+  "download.release.beta.2_0_2_build_34.ea650475c5550477": {
+    "message": "My Playlists remembers your sort order when reopened."
+  },
+  "download.release.beta.2_0_2_build_34.e87ee0b6eab32981": {
+    "message": "Choose your audio output device in Settings."
+  },
+  "download.release.beta.2_0_2_build_34.bad24d8f4e3dba21": {
+    "message": "Linux system media controls can now show and control playback."
   }
 }

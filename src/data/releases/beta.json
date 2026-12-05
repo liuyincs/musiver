@@ -1,8 +1,26 @@
 {
   "channel": "beta",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-05",
   "platforms": {
     "android": [
+      {
+        "version": "2.0.2-build.34",
+        "date": "2026-12-05",
+        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.34/musiver-2.0.2-build.34-cn-release.apk",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_34.bab85d3f69765ec7",
+          "download.release.beta.2_0_2_build_34.c7ee3573bc6d6ec7",
+          "download.release.beta.2_0_2_build_34.cb08a85a06cc0fc5",
+          "download.release.beta.2_0_2_build_34.b6048f0e612891a1",
+          "download.release.beta.2_0_2_build_34.fbe5938f8bb223c3",
+          "download.release.beta.2_0_2_build_34.d5f7d70cf3fcdba8",
+          "download.release.beta.2_0_2_build_34.a3bcd42678d9dbb1",
+          "download.release.beta.2_0_2_build_34.068ea2f7db7cfea6",
+          "download.release.beta.2_0_2_build_34.80b836b6a427a753",
+          "download.release.beta.2_0_2_build_34.aa3d819d332b282b",
+          "download.release.beta.2_0_2_build_34.72cf6c2f3d75423a"
+        ]
+      },
       {
         "version": "2.0.2-build.33",
         "date": "2026-11-30",
@@ -588,6 +606,25 @@
     ],
     "apple": [
       {
+        "version": "2.0.2-build.34",
+        "date": "2026-12-05",
+        "downloadUrl": "",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_34.d042491b55b7d023",
+          "download.release.beta.2_0_2_build_34.c7ee3573bc6d6ec7",
+          "download.release.beta.2_0_2_build_34.cb08a85a06cc0fc5",
+          "download.release.beta.2_0_2_build_34.b3d7e4d6c570ef59",
+          "download.release.beta.2_0_2_build_34.b6048f0e612891a1",
+          "download.release.beta.2_0_2_build_34.c6f1db7224006f82",
+          "download.release.beta.2_0_2_build_34.a3bcd42678d9dbb1",
+          "download.release.beta.2_0_2_build_34.068ea2f7db7cfea6",
+          "download.release.beta.2_0_2_build_34.9c182922712eb828",
+          "download.release.beta.2_0_2_build_34.80b836b6a427a753",
+          "download.release.beta.2_0_2_build_34.aa3d819d332b282b",
+          "download.release.beta.2_0_2_build_34.ea650475c5550477"
+        ]
+      },
+      {
         "version": "2.0.2-build.33",
         "date": "2026-11-30",
         "downloadUrl": "",
@@ -941,6 +978,21 @@
     ],
     "windows": [
       {
+        "version": "2.0.2-build.34",
+        "date": "2026-12-05",
+        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.34/musiver-2.0.2-build.34-x64-setup.exe",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_34.bab85d3f69765ec7",
+          "download.release.beta.2_0_2_build_34.c7ee3573bc6d6ec7",
+          "download.release.beta.2_0_2_build_34.cb08a85a06cc0fc5",
+          "download.release.beta.2_0_2_build_34.e87ee0b6eab32981",
+          "download.release.beta.2_0_2_build_34.a3bcd42678d9dbb1",
+          "download.release.beta.2_0_2_build_34.068ea2f7db7cfea6",
+          "download.release.beta.2_0_2_build_34.aa3d819d332b282b",
+          "download.release.beta.2_0_2_build_34.ea650475c5550477"
+        ]
+      },
+      {
         "version": "2.0.2-build.33",
         "date": "2026-11-30",
         "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.33/musiver-2.0.2-build.33-x64-setup.exe",
@@ -1246,6 +1298,21 @@
     ],
     "linux": [
       {
+        "version": "2.0.2-build.34",
+        "date": "2026-12-05",
+        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.34/musiver-2.0.2-build.34-linux-x86_64.AppImage",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_34.bab85d3f69765ec7",
+          "download.release.beta.2_0_2_build_34.c7ee3573bc6d6ec7",
+          "download.release.beta.2_0_2_build_34.cb08a85a06cc0fc5",
+          "download.release.beta.2_0_2_build_34.bad24d8f4e3dba21",
+          "download.release.beta.2_0_2_build_34.a3bcd42678d9dbb1",
+          "download.release.beta.2_0_2_build_34.068ea2f7db7cfea6",
+          "download.release.beta.2_0_2_build_34.aa3d819d332b282b",
+          "download.release.beta.2_0_2_build_34.ea650475c5550477"
+        ]
+      },
+      {
         "version": "2.0.2-build.33",
         "date": "2026-11-30",
         "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.33/musiver-2.0.2-build.33-linux-x86_64.AppImage",
@@ -1303,6 +1370,20 @@
       }
     ],
     "web": [
+      {
+        "version": "2.0.2-build.34",
+        "date": "2026-12-05",
+        "downloadUrl": "https://web.musiver.cn",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_34.bab85d3f69765ec7",
+          "download.release.beta.2_0_2_build_34.c7ee3573bc6d6ec7",
+          "download.release.beta.2_0_2_build_34.cb08a85a06cc0fc5",
+          "download.release.beta.2_0_2_build_34.a3bcd42678d9dbb1",
+          "download.release.beta.2_0_2_build_34.068ea2f7db7cfea6",
+          "download.release.beta.2_0_2_build_34.aa3d819d332b282b",
+          "download.release.beta.2_0_2_build_34.ea650475c5550477"
+        ]
+      },
       {
         "version": "2.0.2-build.33",
         "date": "2026-11-30",
