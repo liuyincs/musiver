@@ -188,27 +188,16 @@ export default function Download(): React.ReactNode {
         message:
           "Download Musiver for Android, HarmonyOS, iOS, macOS, Apple TV, Windows, Linux, and Web.",
       })}>
-      <div className={s.wrapper}>
-        <div className={s.guidelines}>
-          <div className={`${s.guideline} ${s.guideV1}`} />
-          <div className={`${s.guideline} ${s.guideV2}`} />
-          <div className={`${s.guideline} ${s.guideH1}`} />
-        </div>
+      <div className={s.wrapper} data-musiver="">
 
         <section className={s.hero}>
           <div className={s.heroLeft}>
-            <div className={s.colophon}>
-              <Translate id="download.colophon">Get Musiver</Translate>
-            </div>
             <h1 className={s.title}>
-              <Translate id="download.title">Download</Translate>
+              <Translate id="download.title">Download Musiver</Translate>
             </h1>
-            <div className={s.divider} />
+
             <p className={s.subtitle}>
-              <Translate id="download.subtitle">
-                Choose your platform and get started with the best NAS music
-                player.
-              </Translate>
+              <Translate id="download.subtitle">Choose your device, then select a stable or beta release.</Translate>
             </p>
 
             <div className={s.platformList}>
@@ -219,6 +208,7 @@ export default function Download(): React.ReactNode {
                     s.platformBtn,
                     platform === p && s.platformBtnActive,
                   )}
+                  aria-pressed={platform === p}
                   onClick={() => setPlatform(p)}>
                   <PlatformIcon platform={p} />
                   <PlatformLabel platform={p} />
@@ -299,6 +289,7 @@ export default function Download(): React.ReactNode {
                       s.toggleBtn,
                       releaseType === "stable" && s.toggleBtnActive,
                     )}
+                    aria-pressed={releaseType === "stable"}
                     onClick={() => handleReleaseTypeChange("stable")}>
                     <Translate id="download.channel.stable">Stable</Translate>
                   </button>
@@ -307,6 +298,7 @@ export default function Download(): React.ReactNode {
                       s.toggleBtn,
                       releaseType === "beta" && s.toggleBtnActive,
                     )}
+                    aria-pressed={releaseType === "beta"}
                     onClick={() => handleReleaseTypeChange("beta")}>
                     <Translate id="download.channel.beta">Beta</Translate>
                   </button>

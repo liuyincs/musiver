@@ -44,18 +44,11 @@ export default function Changelog() {
     <Layout
       title={translate({ id: "changelog.meta.title", message: "Changelog" })}
       description={translate({ id: "changelog.meta.desc", message: "Release notes and version history for stable Musiver releases." })}>
-      <div className={s.wrapper}>
-        <div className={s.guidelines}>
-          <div className={`${s.guideline} ${s.guideV1}`} />
-          <div className={`${s.guideline} ${s.guideV2}`} />
-        </div>
+      <div className={s.wrapper} data-musiver="">
         <header className={s.header}>
-          <div className={s.colophon}>
-            <Translate id="changelog.colophon">Updates</Translate>
-          </div>
           <h1 className={s.title}><Translate id="changelog.title">Release Notes</Translate></h1>
           <p className={s.subtitle}>
-            <Translate id="changelog.subtitle">See what changed in each stable release of Musiver.</Translate>
+            <Translate id="changelog.subtitle">Browse stable releases by version and platform.</Translate>
           </p>
         </header>
         <div className={s.timeline}>

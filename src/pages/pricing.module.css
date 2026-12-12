@@ -11,36 +11,16 @@
   max-width: 800px;
   margin: 0 auto;
   text-align: center;
-  padding: 100px 20px 80px;
-}
-
-.colophon {
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--azure);
-  margin-bottom: 28px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-}
-
-.colophon::before, .colophon::after {
-  content: "";
-  width: 32px;
-  height: 2px;
-  background: var(--azure);
+  padding: 56px 20px 38px;
 }
 
 .title {
   font-family: "Cormorant Garamond", serif;
   font-size: clamp(2.8rem, 5vw, 4.2rem);
-  font-weight: 300;
+  font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.02em;
-  margin: 0 0 24px;
+  margin: 0 0 14px;
   color: var(--navy);
 }
 
@@ -57,39 +37,40 @@
   margin: 0 auto 100px;
   padding: 0 20px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 40px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 24px;
 }
 
 .card {
   background: var(--card-bg);
   border: 1px solid rgba(var(--navy-rgb), 0.1);
-  padding: 40px 32px;
+  padding: 30px 32px;
   display: flex;
   flex-direction: column;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  position: relative;
-}
-
-.card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 20px 40px rgba(var(--shadow-rgb), 0.06);
+  border-radius: 20px;
 }
 
 .cardPro {
-  border: 1px solid var(--azure);
-  box-shadow: 0 20px 40px rgba(var(--shadow-rgb), 0.04);
+  border-color: #30625e;
+  --record-size: clamp(148px, 19vw, 218px);
 }
 
-.cardPro::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: var(--azure);
+.benefits {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 24px;
+  flex-grow: 1;
 }
+
+.benefits li {
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  line-height: 1.5;
+}
+
+.benefits li + li { margin-top: 6px; }
+.benefits .checkIcon { flex: none; align-self: flex-start; margin-top: 2px; }
 
 .planName {
   font-family: "Cormorant Garamond", serif;
@@ -101,7 +82,7 @@
 
 .planPrice {
   font-size: 3.5rem;
-  font-weight: 300;
+  font-weight: 600;
   line-height: 1;
   margin-bottom: 8px;
   color: var(--navy);
@@ -125,7 +106,8 @@
   color: var(--stone);
   font-size: 1rem;
   line-height: 1.6;
-  margin-bottom: 40px;
+  margin-bottom: 24px;
+  margin-top: 16px;
   flex-grow: 1;
 }
 
@@ -134,7 +116,8 @@
   align-items: center;
   justify-content: center;
   width: 100%;
-  padding: 16px 24px;
+  border-radius: 32px;
+  padding: 14px 24px;
   font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: 0.03em;
@@ -156,23 +139,13 @@
 }
 
 .actionBtnPro {
-  background: var(--azure);
-  color: #ffffff;
-}
-
-/* 深色主题下浅蓝底配白字只有约 2.4:1，改成深色字 */
-[data-theme="dark"] .actionBtnPro {
-  color: #0b1220;
-}
-
-[data-theme="dark"] .actionBtnPro:hover {
-  background: var(--azure);
-  color: #0b1220;
+  background: #a5edda;
+  color: #08312e;
 }
 
 .actionBtnPro:hover {
-  background: var(--navy);
-  color: #ffffff;
+  background: #cefaee;
+  color: #08312e;
   text-decoration: none;
 }
 
@@ -280,6 +253,7 @@
 }
 
 .faqSection {
+  scroll-margin-top: 90px;
   max-width: 880px;
   margin: 0 auto;
   padding: 0 20px;
@@ -296,13 +270,13 @@
 
 .faqGrid {
   display: grid;
-  gap: 28px;
+  gap: 12px;
 }
 
 .faqItem {
   background: var(--card-bg);
   padding: 28px 32px;
-  border-left: 2px solid var(--azure);
+  border-radius: 16px;
   box-shadow: 0 4px 20px rgba(var(--shadow-rgb), 0.03);
 }
 
@@ -395,10 +369,10 @@
 
 @media (max-width: 768px) {
   .header {
-    padding: 60px 20px 40px;
+    padding: 36px 20px 28px;
   }
   .title {
-    font-size: 2.5rem;
+    font-size: clamp(1.6rem, 7.5vw, 2.5rem);
   }
   .featureGrid {
     grid-template-columns: 1fr 60px 60px;

@@ -1,13 +1,118 @@
-import type { ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
+import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import Translate, { translate } from "@docusaurus/Translate";
+import { FiDownload, FiPlay, FiPause, FiBookOpen, FiMonitor, FiWifi, FiMusic, FiArrowRight } from "react-icons/fi";
 import s from "./index.module.css";
+
+const services = [
+  { name: "Navidrome", guide: "navidrome-subsonic", icon: "navidrome.svg" },
+  { name: "Subsonic", guide: "navidrome-subsonic", icon: "subsonic.svg" },
+  { name: translate({ id: "homepage.server.fnos", message: "fnOS Music" }), guide: "fnos-music", icon: "fnos_music.png" },
+  { name: translate({ id: "homepage.server.daoliyu", message: "Daoliyu Music" }), guide: "daoliyu", icon: "daoliyu.png" },
+  { name: translate({ id: "homepage.server.songloft", message: "Songloft" }), guide: "songloft", icon: "songloft.png" },
+  { name: "Jellyfin", guide: "emby-jellyfin", icon: "jellyfin.png" },
+  { name: "Plex", guide: "plex", icon: "plex.png" },
+  { name: "Emby", guide: "emby-jellyfin", icon: "emby.webp" },
+  { name: "Audio Station", guide: "audio-station", icon: "audio_station.png" },
+  { name: "Audiobookshelf", guide: "audiobookshelf", icon: "audiobookshelf.png" },
+  { name: "Tag My Audio", guide: "tag-my-audio", icon: "tag_my_audio.png", preview: true },
+];
+
+function ServerGuides() {
+  const viewport = useRef<HTMLDivElement>(null);
+  const [manual, setManual] = useState(false);
+  const resumeTimer = useRef<number | undefined>(undefined);
+
+  function resumeAfterScroll() {
+    setManual(true);
+    window.clearTimeout(resumeTimer.current);
+    resumeTimer.current = window.setTimeout(() => setManual(false), 2000);
+  }
+
+  const [hovered, setHovered] = useState(false);
+  const [focused, setFocused] = useState(false);
+  const [visible, setVisible] = useState(false);
+  const [reduced, setReduced] = useState(true);
+
+  useEffect(() => {
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const sync = () => setReduced(motion.matches);
+    sync();
+    motion.addEventListener("change", sync);
+    const observer = new IntersectionObserver(([entry]) => setVisible(entry.isIntersecting));
+    observer.observe(viewport.current!);
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(resumeTimer.current);
+      motion.removeEventListener("change", sync);
+    };
+  }, []);
+
+  useEffect(() => {
+    const row = viewport.current;
+    if (!row || !visible || reduced || manual || hovered || focused) return;
+    let frame: number;
+    let last = performance.now();
+    let offset = row.scrollLeft;
+    const advance = (time: number) => {
+      // Keep subpixel progress even when scrollLeft rounds to whole pixels.
+      const width = row.scrollWidth / 2;
+      offset = (offset + Math.min(time - last, 64) * 0.036) % width;
+      row.scrollLeft = offset;
+      last = time;
+      frame = requestAnimationFrame(advance);
+    };
+    frame = requestAnimationFrame(advance);
+    return () => cancelAnimationFrame(frame);
+  }, [visible, reduced, manual, hovered, focused]);
+
+  const images = useBaseUrl("/img/servers");
+  return (
+    <section className={s.services} aria-labelledby="server-guides">
+      <div className={s.serviceHeading}>
+        <h2 id="server-guides">
+          <Translate id="homepage.services">Choose your server for setup instructions</Translate>
+        </h2>
+      </div>
+      <div className={s.viewport} id="server-list" ref={viewport}
+        onPointerEnter={event => setHovered(event.pointerType === "mouse")}
+        onPointerLeave={() => setHovered(false)}
+        onTouchStart={() => { window.clearTimeout(resumeTimer.current); setManual(true); }}
+        onTouchEnd={resumeAfterScroll}
+        onTouchCancel={resumeAfterScroll}
+        onWheel={event => { if (event.deltaX || event.shiftKey) resumeAfterScroll(); }}
+        onFocus={event => {
+          if (event.target.matches(":focus-visible")) {
+            setFocused(true);
+            event.target.scrollIntoView({ block: "nearest", inline: "center" });
+          }
+        }}
+        onBlur={() => setFocused(false)}>
+        <div className={s.track}>
+          {[false, true].map(duplicate => (
+            <div key={String(duplicate)} className={s.serviceLinks} aria-hidden={duplicate || undefined}>
+              {services.map(({ name, guide, icon, preview }) => (
+                <Link key={icon} tabIndex={duplicate ? -1 : undefined}
+                  to={`/docs/${preview ? "experimental" : "servers"}/${guide}`}>
+                  <img width="32" height="32" src={`${images}/${icon}`} alt="" />
+                  {name}
+                  {preview && <small><Translate id="homepage.services.invite">Invite only</Translate></small>}
+                </Link>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
 
 const features = [
   {
-    num: "01",
+    Icon: FiMonitor,
     title: translate({
       id: "homepage.features.crossPlatform.title",
       message: "Nine platforms, one library",
@@ -19,7 +124,7 @@ const features = [
     }),
   },
   {
-    num: "02",
+    Icon: FiWifi,
     title: translate({
       id: "homepage.features.multiSource.title",
       message: "Home or away, it switches for you",
@@ -31,7 +136,7 @@ const features = [
     }),
   },
   {
-    num: "03",
+    Icon: FiMusic,
     title: translate({
       id: "homepage.features.quality.title",
       message: "Every word on the beat",
@@ -44,92 +149,153 @@ const features = [
   },
 ];
 
-export default function Home(): ReactNode {
-  return (
-    <Layout
-      title={translate({
-        id: "homepage.meta.title",
-        message: "Musiver: your music, everywhere you are",
-      })}>
-      <div className={s.wrapper}>
-        <div className={s.guidelines}>
-          <div className={`${s.guideline} ${s.guideV1}`} />
-          <div className={`${s.guideline} ${s.guideV2}`} />
-          <div className={`${s.guideline} ${s.guideH1}`} />
-        </div>
+const tour = [
+  {
+    image: "discover",
+    path: "/docs/features/library",
+    title: translate({ id: "homepage.tour.discover.title", message: "Explore your library" }),
+    desc: translate({
+      id: "homepage.tour.discover.desc",
+      message: "Browse by album or artist. Find recent additions and old favorites on Discover when your server supports it.",
+    }),
+  },
+  {
+    image: "player",
+    path: "/docs/features/player",
+    title: translate({ id: "homepage.tour.player.title", message: "Set the queue" }),
+    desc: translate({
+      id: "homepage.tour.player.desc",
+      message: "Queue a song without interrupting the current track, or let the sleep timer stop playback when it ends.",
+    }),
+  },
+  {
+    image: "lyrics",
+    path: "/docs/features/lyrics",
+    title: translate({ id: "homepage.tour.lyrics.title", message: "Follow the lyrics" }),
+    desc: translate({
+      id: "homepage.tour.lyrics.desc",
+      message: "Search for missing lyrics in the player, preview a match and adjust the type size and alignment.",
+    }),
+  },
+];
 
+function RecordPlayer() {
+  const audio = useRef<HTMLAudioElement>(null);
+  const [playing, setPlaying] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const label = playing
+    ? translate({ id: "homepage.demo.pause", message: "Pause preview" })
+    : translate({ id: "homepage.demo.play", message: "Play preview" });
+
+  async function toggle() {
+    const track = audio.current;
+    if (!track) return;
+    if (!track.paused) return track.pause();
+    setFailed(false);
+    try {
+      await track.play();
+    } catch {
+      setFailed(true);
+    }
+  }
+
+  return (
+    <div className={s.player} data-playing={playing}>
+      <div className={s.disc} aria-hidden="true" />
+      <div className={s.sleeve}>
+        <div className={s.album}>Dusk</div>
+        <button className={s.listen} type="button" onClick={toggle} aria-label={label}>
+          {playing ? <FiPause /> : <FiPlay />}
+          {label}
+        </button>
+        {failed && <span role="alert"><Translate id="homepage.demo.error">Audio unavailable. Try again.</Translate></span>}
+      </div>
+      <audio ref={audio} preload="none" src={useBaseUrl("/dusk.mp3")}
+        onPlaying={() => setPlaying(true)} onPause={() => setPlaying(false)}
+        onEnded={() => setPlaying(false)} />
+    </div>
+  );
+}
+
+export default function Home(): ReactNode {
+  const { i18n } = useDocusaurusContext();
+  const screenshots = useBaseUrl(
+    i18n.currentLocale === "zh-Hans" ? "/img/docs/zh-Hans/features" : "/img/docs/features",
+  );
+  return (
+    <Layout title={translate({ id: "homepage.meta.title", message: "Musiver: your music, everywhere you are" })}>
+      <main className={s.wrapper} data-musiver="">
         <section className={s.hero}>
-          <div className={s.heroText}>
-            <div className={s.colophon}>Musiver</div>
+          <div>
+            <div className={s.intro}>
+              <FiMusic aria-hidden="true" />
+              <Translate id="homepage.hero.category">Personal music player</Translate>
+            </div>
             <h1 className={s.title}>
-              <Translate id="homepage.hero.title">
-                Your music, everywhere you are
-              </Translate>
+              <Translate id="homepage.hero.title">Your music.</Translate><br />
+              <Translate id="homepage.hero.second">Anywhere.</Translate>
             </h1>
-            <div className={s.divider} />
             <p className={s.subtitle}>
-              <Translate id="homepage.hero.subtitle">
-                Bring the whole library on your NAS to your phone, computer, TV
-                and browser. Works with a range of music services: connect and
-                play.
-              </Translate>
+              <Translate id="homepage.hero.subtitle">Connect Musiver to your NAS or music server and listen to your collection on your phone, computer, TV or browser.</Translate>
             </p>
             <div className={s.buttons}>
-              <Link className={s.btnPrimary} to="/download">
-                <Translate id="homepage.hero.cta.download">
-                  Download free
-                </Translate>
+              <Link className={s.primary} to="/download">
+                <FiDownload /><Translate id="homepage.hero.cta.download">Download free</Translate>
               </Link>
-              <Link className={s.btnSecondary} to="/docs/intro">
-                <Translate id="homepage.hero.cta.start">Quick start</Translate>
+              <Link to="/docs/intro">
+                <FiBookOpen /><Translate id="homepage.hero.cta.start">Quick start</Translate>
               </Link>
             </div>
           </div>
-
-          <div className={s.heroDevices}>
-            <img
-              src={useBaseUrl("/img/devices/musiver-devices.png")}
-              alt={translate({
-                id: "homepage.devices.image.alt",
-                message: "Musiver devices preview",
-              })}
-              className={s.heroDevicesImage}
-            />
-          </div>
+          <RecordPlayer />
         </section>
-
+        <ServerGuides />
         <section className={s.features}>
-          <div className={s.featuresHeader}>
-            <span className={s.featuresLabel}>
-              <Translate id="homepage.features.title">Why Musiver</Translate>
-            </span>
-            <div className={s.featuresLine} />
-          </div>
-          <div className={s.featuresGrid}>
-            {features.map((f, i) => (
-              <div key={i} className={s.featureCard}>
-                <span className={s.featureNum}>{f.num}</span>
-                <div className={s.featureTitle}>{f.title}</div>
-                <div className={s.featureDesc}>{f.desc}</div>
+          <img src={useBaseUrl("/img/devices/musiver-devices.png")}
+            alt={translate({ id: "homepage.devices.image.alt", message: "Musiver devices preview" })} />
+          <div>
+            <h2><Translate id="homepage.features.title">Why Musiver</Translate></h2>
+            {features.map(({Icon, title, desc}) => (
+              <div className={s.feature} key={title}>
+                <Icon aria-hidden="true" />
+                <div><h3>{title}</h3><p>{desc}</p></div>
               </div>
             ))}
           </div>
         </section>
-
-        <section className={s.membership}>
-          <p className={s.membershipText}>
-            <Translate id="homepage.membership.text">
-              The free version streams your whole library. Membership is a
-              one-time purchase — no strings attached.
-            </Translate>
-          </p>
-          <Link className={s.membershipLink} to="/pricing" aria-label={translate({ id: "homepage.membership.link.ariaLabel", message: "Compare free and member features" })}>
-            <Translate id="homepage.membership.link">
-              See what membership adds
-            </Translate>
-          </Link>
+        <section className={s.tour}>
+          <h2><Translate id="homepage.tour.title">Inside Musiver</Translate></h2>
+          <div className={s.screens}>
+            {tour.map(({ image, path, title, desc }) => (
+              <article key={image}>
+                <Link to={path}>
+                  <div className={s.preview}>
+                    <img src={`${screenshots}/iphone-${image}.png`} alt="" loading="lazy" />
+                  </div>
+                  <h3>{title}</h3>
+                </Link>
+                <p>{desc}</p>
+              </article>
+            ))}
+          </div>
         </section>
-      </div>
+        <div className={s.nextSteps}>
+          <section className={s.setup}>
+            <h2><Translate id="homepage.setup.title">Play your first song</Translate></h2>
+            <p><Translate id="homepage.setup.body">Choose Add Server in Musiver, sign in to your music server and pick an album from your library.</Translate></p>
+            <Link to="/docs/getting-started/first-play">
+              <Translate id="homepage.setup.link">View setup guide</Translate> <FiArrowRight aria-hidden="true" />
+            </Link>
+          </section>
+          <section className="membership-art">
+            <h2><Translate id="homepage.membership.title">Lifetime membership</Translate></h2>
+            <p><Translate id="homepage.membership.text">Stream your library for free. Buy once to listen offline, connect more servers and use immersive lyrics.</Translate></p>
+            <Link to="/pricing">
+              <Translate id="homepage.membership.link">Compare plans</Translate> <FiArrowRight aria-hidden="true" />
+            </Link>
+          </section>
+        </div>
+      </main>
     </Layout>
   );
 }

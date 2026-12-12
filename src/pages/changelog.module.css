@@ -1,260 +1,54 @@
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Manrope:wght@300;400;500;600;700&display=swap");
-
-.wrapper {
-  font-family: "Manrope", sans-serif;
-  background: var(--warm-white);
-  color: var(--navy);
-  min-height: 100vh;
-  padding-bottom: 120px;
-  position: relative;
-}
-
-.guidelines {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 0;
-  opacity: 0.04;
-}
-
-.guideline {
-  position: absolute;
-  background: var(--navy);
-}
-
-.guideV1 {
-  top: 0;
-  bottom: 0;
-  left: 12%;
-  width: 1px;
-}
-
-.guideV2 {
-  top: 0;
-  bottom: 0;
-  right: 12%;
-  width: 1px;
-}
-
-.header {
-  position: relative;
-  z-index: 1;
-  max-width: 840px;
-  margin: 0 auto;
-  padding: 120px 24px 56px;
-  text-align: center;
-}
-
-.colophon {
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  color: var(--stone);
-  margin-bottom: 18px;
-}
-
+.wrapper { padding: 0 6% 64px; }
+.header, .timeline { max-width: 1020px; margin: auto; }
+.header { padding: 60px 0 44px; }
 .title {
-  margin: 0;
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(2.8rem, 7vw, 5.2rem);
-  line-height: 0.95;
-  color: var(--navy);
-}
-
-.subtitle {
-  max-width: 660px;
-  margin: 20px auto 0;
-  font-size: 1.02rem;
-  line-height: 1.75;
-  color: var(--stone);
-}
-
-.timeline {
-  position: relative;
-  z-index: 1;
-  max-width: 1020px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
-
-.versionBlock {
-  padding: 56px 0 48px;
-  border-top: 1px solid rgba(var(--navy-rgb), 0.16);
-}
-
-.versionBlock:first-child {
-  border-top: none;
-}
-
-.versionHeader {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 32px;
-}
-
-.versionTitle {
-  margin: 0;
-  font-family: "Cormorant Garamond", serif;
-  font-size: clamp(2rem, 4vw, 2.7rem);
-  line-height: 1;
-  color: var(--navy);
-}
-
-.versionDate {
-  color: var(--stone);
-  font-size: 0.95rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-[data-theme="dark"] .platformSection {
-  background: #131d33;
-  border-color: rgba(226, 232, 240, 0.16);
-}
-
-.platformsGrid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 18px;
-  align-items: stretch;
-}
-
-.platformSection {
-  background: var(--card-bg);
-  border: 1px solid rgba(var(--navy-rgb), 0.12);
-  border-radius: 12px;
-  padding: 20px 20px 16px;
-  box-shadow: 0 10px 28px rgba(var(--shadow-rgb), 0.08);
-}
-
-.platformHeader {
-  display: flex;
-  align-items: center;
-  gap: 10px;
+  font-weight: 600;
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
+  line-height: 1.1;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  letter-spacing: -.035em;
   margin-bottom: 12px;
 }
-
-.platformIcon {
-  width: 20px;
-  height: 20px;
-  color: var(--azure);
+.subtitle, .versionDate, .changeList { color: var(--stone); margin: 0; }
+.versionBlock {
+  border-top: 1px solid rgba(var(--navy-rgb), .2);
+  display: grid;
+  grid-template-columns: 24% 1fr;
+  padding: 40px 0;
+  align-items: start;
 }
-
-.platformName {
-  margin: 0;
-  font-size: 1rem;
-  font-weight: 700;
-  color: var(--navy);
+.versionHeader { position: sticky; top: 96px; }
+.versionTitle { font-size: 1.65rem; margin: 0 0 5px; }
+.versionDate { font-size: .92rem; }
+.platformSection {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 16px;
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(var(--navy-rgb), .1);
 }
-
-.changeList {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.changeItem {
-  position: relative;
-  padding-left: 18px;
-  margin-bottom: 10px;
-  color: var(--navy);
-  line-height: 1.6;
-  font-size: 0.94rem;
-}
-
-.changeItem::before {
-  content: "—";
-  position: absolute;
-  left: 0;
-  color: var(--azure);
-}
-
-.changeItem:last-child {
-  margin-bottom: 0;
-}
-
-.downloadsSection {
-  margin-top: 24px;
-  padding: 20px;
-  border-radius: 12px;
-  border: 1px solid rgba(var(--navy-rgb), 0.12);
-  background: rgba(var(--azure-rgb), 0.06);
-}
-
-.downloadBtn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  border-radius: 999px;
-  padding: 9px 16px;
-  color: var(--navy);
-  background: var(--card-bg);
-  border: 1px solid rgba(var(--navy-rgb), 0.18);
-  text-decoration: none;
-  font-size: 0.9rem;
-  font-weight: 600;
-  transition: all 0.2s ease;
-}
-
-.downloadBtn:hover {
-  text-decoration: none;
-  color: var(--warm-white);
-  border-color: transparent;
+.platformSection:first-child { padding-top: 0; }
+.platformSection:last-child { border: none; padding-bottom: 0; }
+.platformHeader { display: flex; align-items: center; gap: 12px; align-self: start; }
+.platformIcon { color: var(--azure); font-size: 1.35rem; }
+.platformName { margin: 0; font-size: 1rem; }
+.changeList { padding-left: 18px; overflow-wrap: anywhere; }
+.changeItem::marker { color: var(--azure); }
+.downloadsSection { text-align: center; margin-top: 28px; }
+.downloadBtn, .downloadBtn:hover {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 32px;
   background: var(--azure);
-  transform: translateY(-1px);
+  color: var(--warm-white);
+  font-weight: 700;
 }
-
 @media (max-width: 996px) {
-  .guideV1,
-  .guideV2 {
-    display: none;
-  }
-
-  /* 平板上 5 张平台卡片用两列，最后一张占满整行，避免右侧空一格 */
-  .platformsGrid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
-  }
-
-  .platformSection:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-  }
-
-  .platformSection {
-    padding: 18px 18px 14px;
-  }
+  .platformSection { grid-template-columns: 1fr; gap: 10px; }
+  .versionBlock { grid-template-columns: 30% 1fr; }
 }
-
-@media (max-width: 768px) {
-  .header {
-    padding: 88px 24px 40px;
-  }
-
-  .versionBlock {
-    padding: 60px 0 44px;
-  }
-
-  .versionHeader {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 8px;
-    margin-bottom: 22px;
-  }
-
-  .platformsGrid {
-    grid-template-columns: 1fr;
-  }
-
-  .downloadsSection {
-    padding: 16px;
-  }
-
-  .downloadBtn {
-    width: auto;
-    padding: 7px 14px;
-    font-size: 0.85rem;
-  }
+@media (max-width: 680px) {
+  .header { padding: 36px 0 28px; }
+  .versionBlock { grid-template-columns: 100%; padding: 25px 0; gap: 24px; }
+  .versionHeader { position: static; }
 }

@@ -15,7 +15,7 @@ const map=loadMap(resolve('.agents/skills/ui-polish-musiver'));
 const wanted=args.screens?args.screens.split(','):args.screen?[args.screen]:null;
 const screens=map.screens.filter(s=>(!wanted||wanted.includes(s.id))&&(!s.platforms||s.platforms.includes(args.platform)));
 if(!screens.length) throw Error('没有匹配的界面');
-const mime={'.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.svg':'image/svg+xml','.json':'application/json','.ico':'image/x-icon'};
+const mime={'.webp':'image/webp','.mp3':'audio/mpeg','.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.svg':'image/svg+xml','.json':'application/json','.ico':'image/x-icon'};
 const server=createServer(async(req,res)=>{try{let file=resolve(build,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(relative(build,file).startsWith('..'))throw Error();if((await stat(file)).isDirectory())file=resolve(file,'index.html');res.setHeader('Content-Type',mime[extname(file)]||'application/octet-stream');res.end(await readFile(file));}catch{res.statusCode=404;res.end('Not found');}});
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
 // 字体来自 Google Fonts，走网络每次拿到的字节、送达时机都可能有差，同一构建连拍会出现只差字形
@@ -40,7 +40,7 @@ try{
  browser=await chromium.launch({channel:args.browser || "chrome",args:["--disable-gpu","--disable-partial-raster","--num-raster-threads=1"]}); await mkdir(out,{recursive:true});
  const [width,height]=sizes[args.platform]; const manifest={platform:args.platform,logicalWidth:width,ignore:[],shots:[]};
  for(const screen of screens) for(const theme of map.config.themes.filter(t=>!args.theme||t===args.theme)) for(const state of screen.states.filter(s=>!args.state||s.id===args.state)){
-  const [lang,variant]=state.id.split('_'); const context=await browser.newContext({viewport:{width,height},deviceScaleFactor:1,colorScheme:theme,locale:lang==='en'?'en-US':'zh-CN',reducedMotion:'reduce'});
+  const [lang,variant]=state.id.split('_'); const context=await browser.newContext({viewport:{width,height},deviceScaleFactor:1,colorScheme:theme,locale:lang==='en'?'en-US':'zh-CN',reducedMotion:variant==='servers'?'no-preference':'reduce'});
   await context.addInitScript(t=>localStorage.setItem('theme',t),theme);
   // 动画、过渡、光标闪烁都在首次绘制前关掉：加载后再注入的话，已经画过的部分不会被重绘，
   // 同一页里新旧两种状态并存，同一构建连拍就对不上。
@@ -52,6 +52,24 @@ try{
   await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
   await expect(page.locator('html')).toHaveAttribute('lang',lang);
   await expect(page.locator('h1')).toBeVisible();
+  if(screen.id==='home'){
+   const guides=page.locator('#server-list');
+   await expect(page.locator('section[aria-labelledby="server-guides"] button')).toHaveCount(0);
+   await expect(guides.getByRole('link')).toHaveCount(11);
+   if(variant==='servers'){
+    await guides.hover();
+    await guides.evaluate(row=>{row.scrollLeft=row.scrollWidth/2-row.clientWidth;});
+    await expect(guides.getByRole('link').last()).toBeInViewport();
+   }
+   const player=page.locator('[data-playing]');
+   await expect(player).toHaveAttribute('data-playing','false');
+   if(variant==='playing'){
+    await player.locator('audio').evaluate(track=>{track.muted=true;});
+    await player.getByRole('button').click();
+    await expect(player).toHaveAttribute('data-playing','true');
+    await expect.poll(()=>player.locator('audio').evaluate(track=>track.currentTime)).toBeGreaterThan(0);
+   }
+  }
   if(screen.id==='download'){
    const [channel,platform]=variant.split('-'); const index=['android','harmony','apple','windows','linux','web'].indexOf(platform);
    const buttons=page.locator('button[class*="platformBtn"]'); await buttons.nth(index).click();
@@ -119,6 +137,8 @@ try{
   await page.evaluate(async()=>{
     await Promise.allSettled([...document.fonts].map(f=>f.load()));
     await document.fonts.ready;
+    // 整页截图包含视口外的懒加载图片，主动请求后再等待解码。
+    for (const image of document.images) image.loading="eager";
     await Promise.all([...document.images].map(i=>i.decode()));
     window.scrollTo(0,0);
   });

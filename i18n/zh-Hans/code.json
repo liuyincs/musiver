@@ -21,10 +21,10 @@
     "message": "音流：你的音乐，随处可听"
   },
   "homepage.hero.title": {
-    "message": "你的音乐，随处可听"
+    "message": "你的音乐，"
   },
   "homepage.hero.subtitle": {
-    "message": "把 NAS 里的整座曲库带到手机、电脑、电视和浏览器。支持多种音乐服务，连上就能听。"
+    "message": "把 NAS 或音乐服务器接入音流，用手机、电脑、电视或浏览器，听自己收藏的每一首歌。"
   },
   "homepage.hero.cta.download": {
     "message": "免费下载"
@@ -60,10 +60,10 @@
     "message": "为什么是音流"
   },
   "homepage.membership.text": {
-    "message": "免费版就能在线播放整座曲库。会员采用买断制，无套路，更放心。"
+    "message": "在线听完整曲库免费。一次买断，解锁离线下载、多服务器和沉浸歌词。"
   },
   "homepage.membership.link": {
-    "message": "看看会员有什么"
+    "message": "对比免费版与会员"
   },
   "homepage.footer": {
     "message": "© 2026 音流。保留所有权利。"
@@ -396,10 +396,10 @@
     "description": "The title of the tag list page"
   },
   "download.title": {
-    "message": "下载"
+    "message": "下载音流"
   },
   "download.subtitle": {
-    "message": "选择你的平台，立即开始使用这款优秀的 NAS 音乐播放器。"
+    "message": "选择设备，再选择正式版或测试版。"
   },
   "download.channel.stable": {
     "message": "稳定版"
@@ -412,9 +412,6 @@
   },
   "download.meta.desc": {
     "message": "下载音流 Android、鸿蒙、iOS、macOS、Apple TV、Windows、Linux 与 Web 客户端。"
-  },
-  "download.colophon": {
-    "message": "获取音流"
   },
   "download.platform.android": {
     "message": "Android"
@@ -620,14 +617,11 @@
   "pricing.meta.desc": {
     "message": "音流免费方案与终身会员"
   },
-  "pricing.header.badge": {
-    "message": "定价"
-  },
   "pricing.header.title": {
-    "message": "选择你的计划"
+    "message": "免费用，还是终身会员？"
   },
   "pricing.header.subtitle": {
-    "message": "连接你的服务器，自由探索与播放。会员可解锁听感、外观等能力。"
+    "message": "免费在线听完整曲库。一次买断，解锁离线下载、沉浸歌词等功能。"
   },
   "pricing.plan.free.name": {
     "message": "免费"
@@ -651,10 +645,7 @@
     "message": "¥"
   },
   "pricing.plan.pro.period": {
-    "message": "一次性 · 以付款时为准"
-  },
-  "pricing.plan.pro.desc": {
-    "message": "一次购买，全平台终身使用，包含后续更新。"
+    "message": "一次买断，实际价格以付款时为准"
   },
   "pricing.plan.pro.cta": {
     "message": "如何购买"
@@ -776,14 +767,11 @@
   "changelog.meta.desc": {
     "message": "音流正式版更新说明与版本历史。"
   },
-  "changelog.colophon": {
-    "message": "最新动态"
-  },
   "changelog.title": {
     "message": "更新日志"
   },
   "changelog.subtitle": {
-    "message": "查看音流各正式版本的更新内容。"
+    "message": "按版本和平台查看正式版更新。"
   },
   "changelog.download.title": {
     "message": "前往下载页"
@@ -2411,10 +2399,6 @@
   "download.platform.linux": {
     "message": "Linux"
   },
-  "homepage.membership.link.ariaLabel": {
-    "message": "比较免费版与会员功能",
-    "description": "Accessible label for homepage membership comparison link"
-  },
   "download.release.beta.2_0_1_build_30.d0c29db7d4449316": {
     "message": "新增飞牛音乐（fnOS Music）音乐源，完善收藏与专辑排序；Android 和 Android TV 也可直接添加。"
   },
@@ -2525,5 +2509,83 @@
   },
   "download.release.beta.2_0_2_build_34.bad24d8f4e3dba21": {
     "message": "Linux 支持系统媒体控件显示和控制当前播放。"
+  },
+  "homepage.hero.second": {
+    "message": "随处可听。"
+  },
+  "homepage.hero.category": {
+    "message": "私人音乐播放器"
+  },
+  "homepage.demo.play": {
+    "message": "试听片段"
+  },
+  "homepage.demo.pause": {
+    "message": "暂停试听"
+  },
+  "homepage.demo.error": {
+    "message": "音频暂时无法播放，请重试。"
+  },
+  "homepage.services": {
+    "message": "选择你的服务，查看连接指南"
+  },
+  "pricing.yes": {
+    "message": "包含"
+  },
+  "pricing.no": {
+    "message": "不包含"
+  },
+  "homepage.tour.title": {
+    "message": "在音流里听歌"
+  },
+  "homepage.setup.title": {
+    "message": "播放第一首歌"
+  },
+  "homepage.setup.body": {
+    "message": "在音流中选择「添加服务器」，登录后打开资料库，挑一张喜欢的专辑。"
+  },
+  "homepage.setup.link": {
+    "message": "查看连接指南"
+  },
+  "homepage.tour.discover.title": {
+    "message": "逛逛自己的曲库"
+  },
+  "homepage.tour.discover.desc": {
+    "message": "按专辑或艺术家浏览。服务器支持时，还能在发现页重温常听的歌，看看刚入库的专辑。"
+  },
+  "homepage.tour.player.title": {
+    "message": "安排下一首"
+  },
+  "homepage.tour.player.desc": {
+    "message": "听到一半想起另一首歌，把它排在下一首。睡前可以设置定时关闭，等这首歌放完再停。"
+  },
+  "homepage.tour.lyrics.title": {
+    "message": "跟着歌词唱"
+  },
+  "homepage.tour.lyrics.desc": {
+    "message": "缺少歌词时，直接在播放器里搜索、预览并选用。字号和对齐方式也可以自己调。"
+  },
+  "homepage.membership.title": {
+    "message": "终身会员"
+  },
+  "pricing.plan.pro.offline": {
+    "message": "离线下载，连接多个服务器"
+  },
+  "pricing.plan.pro.sound": {
+    "message": "沉浸歌词与均衡器"
+  },
+  "pricing.plan.pro.updates": {
+    "message": "全平台终身使用，包含后续更新"
+  },
+  "homepage.server.fnos": {
+    "message": "飞牛音乐"
+  },
+  "homepage.server.daoliyu": {
+    "message": "道理鱼音乐"
+  },
+  "homepage.server.songloft": {
+    "message": "Songloft（松阁）"
+  },
+  "homepage.services.invite": {
+    "message": "邀请测试"
   }
 }

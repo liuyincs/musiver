@@ -10,7 +10,12 @@
       "src/css/custom.css",
       "docusaurus.config.ts",
       "i18n/en",
-      "i18n/zh-Hans"
+      "i18n/zh-Hans",
+      "static/img/dusk.svg",
+      "static/dusk.mp3",
+      "static/img/docs/features",
+      "static/img/docs/zh-Hans/features",
+      "static/img/servers"
     ]
   },
   "states": [
@@ -21,6 +26,22 @@
     {
       "id": "zh-Hans_default",
       "name": "zh-Hans default"
+    },
+    {
+      "id": "en_playing",
+      "name": "en playing"
+    },
+    {
+      "id": "zh-Hans_playing",
+      "name": "zh-Hans playing"
+    },
+    {
+      "id": "en_servers",
+      "name": "en hover at end of server marquee"
+    },
+    {
+      "id": "zh-Hans_servers",
+      "name": "zh-Hans hover at end of server marquee"
     }
   ],
   "scores": [
@@ -37,7 +58,11 @@
         "特性 01 描述末行孤词（第一列描述第三行只剩「library.」） -0.2",
         "特性区右缘（「Why Musiver」右侧横线一直延伸到 x≈1399 的参考线，第三列文字只到 x≈1313） -0.1［个人偏好］"
       ],
-      "shot": "7b4e3a94d53c294dd1810683b0877e9aa041c4876ea2964e1db3cf15b5a150c2"
+      "shot": "7b4e3a94d53c294dd1810683b0877e9aa041c4876ea2964e1db3cf15b5a150c2",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-desktop",
@@ -53,7 +78,11 @@
         "特性区右缘（标题横线终点与第三列右缘错开约 86px） -0.1［个人偏好］",
         "左右装饰参考线（x≈76 和 x≈1399 的竖线，在深色背景上几乎看不见，框体收口感消失） -0.1"
       ],
-      "shot": "c4d0975fce8fe088c875ea38e25bbcf371fad007e4de58c7c9b1f1a7b4898bd3"
+      "shot": "c4d0975fce8fe088c875ea38e25bbcf371fad007e4de58c7c9b1f1a7b4898bd3",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-desktop",
@@ -68,7 +97,11 @@
         "会员说明区（居中的单行会员文案和「看看会员有什么 →」，与左对齐的特性区脱节） -0.2［个人偏好］",
         "特性区右缘（标题横线终点 x≈1399，与第三列文字右缘错开） -0.1［个人偏好］"
       ],
-      "shot": "c67830448c9c91679b5aefb5e7bb171dd320999e62bf8d55792f6839edbcd3d5"
+      "shot": "c67830448c9c91679b5aefb5e7bb171dd320999e62bf8d55792f6839edbcd3d5",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-desktop",
@@ -84,7 +117,11 @@
         "特性区右缘（标题横线终点与第三列右缘错开） -0.1［个人偏好］",
         "左右装饰参考线（x≈76 和 x≈1399 的竖线在深色背景上几乎看不见） -0.1"
       ],
-      "shot": "5c6345ac019b3ce7573606896e59c9ea72aa387ab5b19a02d9a6ba4d8a43287a"
+      "shot": "5c6345ac019b3ce7573606896e59c9ea72aa387ab5b19a02d9a6ba4d8a43287a",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-phone",
@@ -96,7 +133,11 @@
       "deductions": [
         "特性编号 01/02/03（\"Why Musiver\" 下三项特性的编号） -0.3"
       ],
-      "shot": "16afdafedc12c336cc982f8692408530a4046d0ed5b82079e70b84246b1f41df"
+      "shot": "16afdafedc12c336cc982f8692408530a4046d0ed5b82079e70b84246b1f41df",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-phone",
@@ -108,7 +149,11 @@
       "deductions": [
         "特性编号 01/02/03（三项特性的编号） -0.4"
       ],
-      "shot": "8e738cc59bdbf2df2cec2f63f0b9bc24fd822d5c239f407070d1a64194baaf59"
+      "shot": "8e738cc59bdbf2df2cec2f63f0b9bc24fd822d5c239f407070d1a64194baaf59",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-phone",
@@ -120,7 +165,11 @@
       "deductions": [
         "特性编号 01/02/03（\"Why Musiver\" 下三项特性的编号） -0.3"
       ],
-      "shot": "7ff921d8910731e36db881c99fb46fc81bd7460b47efa923e6f58215f33832ff"
+      "shot": "7ff921d8910731e36db881c99fb46fc81bd7460b47efa923e6f58215f33832ff",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-phone",
@@ -132,7 +181,11 @@
       "deductions": [
         "特性编号 01/02/03（三项特性的编号） -0.4"
       ],
-      "shot": "8d54bed576319b2bb7bb055b96381d9e51c13ac182adc647969e48f5161f11be"
+      "shot": "8d54bed576319b2bb7bb055b96381d9e51c13ac182adc647969e48f5161f11be",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-tablet",
@@ -145,7 +198,11 @@
         "特性编号 01/02/03（Why Musiver 区每项特性上方） -0.2",
         "特性列与会员说明（页面下半部左侧） -0.1［个人偏好］"
       ],
-      "shot": "9c61fe0cc5e67958cc8402e03411422e0a7bdaac8c71692a97ff7b8e7d486fc2"
+      "shot": "9c61fe0cc5e67958cc8402e03411422e0a7bdaac8c71692a97ff7b8e7d486fc2",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-tablet",
@@ -158,7 +215,11 @@
         "特性编号 01/02/03（Why Musiver 区每项特性上方） -0.3",
         "特性列与会员说明（页面下半部左侧） -0.1［个人偏好］"
       ],
-      "shot": "e97eb8aeb40d7e78d6a0569c7180afc2bbd5dcb33fd706e442f1e591a0d865b8"
+      "shot": "e97eb8aeb40d7e78d6a0569c7180afc2bbd5dcb33fd706e442f1e591a0d865b8",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-tablet",
@@ -172,7 +233,11 @@
         "特性编号 01/02/03（Why Musiver 区每项特性上方） -0.2",
         "特性列与会员说明（页面下半部左侧） -0.1［个人偏好］"
       ],
-      "shot": "335584a1d9a45e5fd0f8c66a2fea0f5910409e1787e0a4b2edbe75864c9630e4"
+      "shot": "335584a1d9a45e5fd0f8c66a2fea0f5910409e1787e0a4b2edbe75864c9630e4",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     },
     {
       "platform": "web-tablet",
@@ -186,7 +251,11 @@
         "特性短横线（第一项「九个平台，一个曲库」上方短横线） -0.3",
         "特性列与会员说明（页面下半部左侧） -0.1［个人偏好］"
       ],
-      "shot": "c17218d4568904b83e107bf02c7a5ef3908537bd5ca7ecc0ffa42b44921d96b3"
+      "shot": "c17218d4568904b83e107bf02c7a5ef3908537bd5ca7ecc0ffa42b44921d96b3",
+      "invalidated": {
+        "reason": "官网四页改版、首页新增试听并更新导航配色",
+        "date": "2026-12-12"
+      }
     }
   ]
 }

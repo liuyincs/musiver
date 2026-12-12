@@ -21,10 +21,10 @@
     "message": "Musiver: your music, everywhere you are"
   },
   "homepage.hero.title": {
-    "message": "Your music, everywhere you are"
+    "message": "Your music."
   },
   "homepage.hero.subtitle": {
-    "message": "Bring the whole library on your NAS to your phone, computer, TV and browser. Works with a range of music services: connect and play."
+    "message": "Connect Musiver to your NAS or music server and listen to your collection on your phone, computer, TV or browser."
   },
   "homepage.hero.cta.download": {
     "message": "Download free"
@@ -60,10 +60,10 @@
     "message": "Why Musiver"
   },
   "homepage.membership.text": {
-    "message": "The free version streams your whole library. Membership is a one-time purchase — no strings attached."
+    "message": "Stream your library for free. Buy once to listen offline, connect more servers and use immersive lyrics."
   },
   "homepage.membership.link": {
-    "message": "See what membership adds"
+    "message": "Compare plans"
   },
   "homepage.footer": {
     "message": "© 2026 Musiver. All rights reserved."
@@ -396,10 +396,10 @@
     "description": "The title of the tag list page"
   },
   "download.title": {
-    "message": "Download"
+    "message": "Download Musiver"
   },
   "download.subtitle": {
-    "message": "Choose your platform and get started with the best NAS music player."
+    "message": "Choose your device, then select a stable or beta release."
   },
   "download.channel.stable": {
     "message": "Stable"
@@ -412,9 +412,6 @@
   },
   "download.meta.desc": {
     "message": "Download Musiver for Android, HarmonyOS, iOS, macOS, Apple TV, Windows, Linux, and Web."
-  },
-  "download.colophon": {
-    "message": "Get Musiver"
   },
   "download.platform.android": {
     "message": "Android"
@@ -620,14 +617,11 @@
   "pricing.meta.desc": {
     "message": "Musiver free plan and lifetime membership"
   },
-  "pricing.header.badge": {
-    "message": "Pricing"
-  },
   "pricing.header.title": {
-    "message": "Choose your plan"
+    "message": "Free or lifetime?"
   },
   "pricing.header.subtitle": {
-    "message": "Connect your server and explore freely. Membership unlocks sound, look options, and more."
+    "message": "Stream your collection for free. Buy once for offline listening, immersive lyrics and more."
   },
   "pricing.plan.free.name": {
     "message": "Free"
@@ -651,10 +645,7 @@
     "message": "¥"
   },
   "pricing.plan.pro.period": {
-    "message": "One-time · price at payment prevails"
-  },
-  "pricing.plan.pro.desc": {
-    "message": "One purchase for lifetime access across platforms, including later updates."
+    "message": "One payment. Final price shown at checkout."
   },
   "pricing.plan.pro.cta": {
     "message": "How to Purchase"
@@ -776,14 +767,11 @@
   "changelog.meta.desc": {
     "message": "Release notes and version history for stable Musiver releases."
   },
-  "changelog.colophon": {
-    "message": "Updates"
-  },
   "changelog.title": {
     "message": "Release Notes"
   },
   "changelog.subtitle": {
-    "message": "See what changed in each stable release of Musiver."
+    "message": "Browse stable releases by version and platform."
   },
   "changelog.download.title": {
     "message": "Go to downloads"
@@ -2411,10 +2399,6 @@
   "download.platform.linux": {
     "message": "Linux"
   },
-  "homepage.membership.link.ariaLabel": {
-    "message": "Compare free and member features",
-    "description": "Accessible label for homepage membership comparison link"
-  },
   "download.release.beta.2_0_1_build_30.d0c29db7d4449316": {
     "message": "Added fnOS Music as a music source, with improved favorites and album sorting. You can also add it directly on Android and Android TV."
   },
@@ -2525,5 +2509,83 @@
   },
   "download.release.beta.2_0_2_build_34.bad24d8f4e3dba21": {
     "message": "Linux system media controls can now show and control playback."
+  },
+  "homepage.hero.second": {
+    "message": "Anywhere."
+  },
+  "homepage.hero.category": {
+    "message": "Personal music player"
+  },
+  "homepage.demo.play": {
+    "message": "Play preview"
+  },
+  "homepage.demo.pause": {
+    "message": "Pause preview"
+  },
+  "homepage.demo.error": {
+    "message": "Audio unavailable. Try again."
+  },
+  "homepage.services": {
+    "message": "Choose your server for setup instructions"
+  },
+  "pricing.yes": {
+    "message": "Included"
+  },
+  "pricing.no": {
+    "message": "Not included"
+  },
+  "homepage.tour.title": {
+    "message": "Inside Musiver"
+  },
+  "homepage.setup.title": {
+    "message": "Play your first song"
+  },
+  "homepage.setup.body": {
+    "message": "Choose Add Server in Musiver, sign in to your music server and pick an album from your library."
+  },
+  "homepage.setup.link": {
+    "message": "View setup guide"
+  },
+  "homepage.tour.discover.title": {
+    "message": "Explore your library"
+  },
+  "homepage.tour.discover.desc": {
+    "message": "Browse by album or artist. Find recent additions and old favorites on Discover when your server supports it."
+  },
+  "homepage.tour.player.title": {
+    "message": "Set the queue"
+  },
+  "homepage.tour.player.desc": {
+    "message": "Queue a song without interrupting the current track, or let the sleep timer stop playback when it ends."
+  },
+  "homepage.tour.lyrics.title": {
+    "message": "Follow the lyrics"
+  },
+  "homepage.tour.lyrics.desc": {
+    "message": "Search for missing lyrics in the player, preview a match and adjust the type size and alignment."
+  },
+  "homepage.membership.title": {
+    "message": "Lifetime membership"
+  },
+  "pricing.plan.pro.offline": {
+    "message": "Offline listening and multiple servers"
+  },
+  "pricing.plan.pro.sound": {
+    "message": "Immersive lyrics and equalizer"
+  },
+  "pricing.plan.pro.updates": {
+    "message": "Lifetime access across platforms, including updates"
+  },
+  "homepage.server.fnos": {
+    "message": "fnOS Music"
+  },
+  "homepage.server.daoliyu": {
+    "message": "Daoliyu Music"
+  },
+  "homepage.server.songloft": {
+    "message": "Songloft"
+  },
+  "homepage.services.invite": {
+    "message": "Invite only"
   }
 }

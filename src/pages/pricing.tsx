@@ -5,13 +5,13 @@ import Link from '@docusaurus/Link';
 import styles from './pricing.module.css';
 
 const CheckIcon = () => (
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className={styles.checkIcon}>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" role="img" aria-label={translate({ id: "pricing.yes", message: "Included" })} className={styles.checkIcon}>
     <polyline points="20 6 9 17 4 12"></polyline>
   </svg>
 );
 
 const MinusIcon = () => (
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={styles.crossIcon}>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" role="img" aria-label={translate({ id: "pricing.no", message: "Not included" })} className={styles.crossIcon}>
     <line x1="5" y1="12" x2="19" y2="12"></line>
   </svg>
 );
@@ -92,18 +92,13 @@ export default function Pricing() {
         message: 'Musiver free plan and lifetime membership',
       })}
     >
-      <div className={styles.wrapper}>
+      <div className={styles.wrapper} data-musiver="">
         <div className={styles.header}>
-          <div className={styles.colophon}>
-            <Translate id="pricing.header.badge">Pricing</Translate>
-          </div>
           <h1 className={styles.title}>
-            <Translate id="pricing.header.title">Choose your plan</Translate>
+            <Translate id="pricing.header.title">Free or lifetime?</Translate>
           </h1>
           <p className={styles.subtitle}>
-            <Translate id="pricing.header.subtitle">
-              Connect your server and explore freely. Membership unlocks sound, look options, and more.
-            </Translate>
+            <Translate id="pricing.header.subtitle">Stream your collection for free. Buy once for offline listening, immersive lyrics and more.</Translate>
           </p>
         </div>
 
@@ -121,7 +116,6 @@ export default function Pricing() {
             <span className={styles.planPeriod}>
               <Translate id="pricing.plan.free.period">Forever</Translate>
             </span>
-            <div style={{ height: '16px' }}></div>
             <p className={styles.planDesc}>
               <Translate id="pricing.plan.free.desc">
                 Browse the library, stream every song online, and connect one server. Includes multi-route auto switching, global hotkeys, and custom API.
@@ -132,7 +126,7 @@ export default function Pricing() {
             </Link>
           </div>
 
-          <div className={`${styles.card} ${styles.cardPro}`}>
+          <div className={`${styles.card} ${styles.cardPro} membership-art`}>
             <h2 className={styles.planName}>
               <Translate id="pricing.plan.pro.name">Lifetime Member</Translate>
             </h2>
@@ -143,14 +137,13 @@ export default function Pricing() {
               88
             </div>
             <span className={styles.planPeriod}>
-              <Translate id="pricing.plan.pro.period">One-time · price at payment prevails</Translate>
+              <Translate id="pricing.plan.pro.period">One payment. Final price shown at checkout.</Translate>
             </span>
-            <div style={{ height: '16px' }}></div>
-            <p className={styles.planDesc}>
-              <Translate id="pricing.plan.pro.desc">
-                One purchase for lifetime access across platforms, including later updates.
-              </Translate>
-            </p>
+            <ul className={styles.benefits}>
+              <li><CheckIcon /><Translate id="pricing.plan.pro.offline">Offline listening and multiple servers</Translate></li>
+              <li><CheckIcon /><Translate id="pricing.plan.pro.sound">Immersive lyrics and equalizer</Translate></li>
+              <li><CheckIcon /><Translate id="pricing.plan.pro.updates">Lifetime access across platforms, including updates</Translate></li>
+            </ul>
             <a href="#purchase-info" className={`${styles.actionBtn} ${styles.actionBtnPro}`}>
               <Translate id="pricing.plan.pro.cta">How to Purchase</Translate>
             </a>

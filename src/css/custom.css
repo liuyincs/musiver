@@ -1,81 +1,87 @@
 @import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Manrope:wght@300;400;500;600;700&display=swap");
 
 :root {
-  /* Design Tokens from Homepage */
-  --navy: #0f1b3d;
-  --navy-rgb: 15, 27, 61;
-  --azure: #2563eb;
-  --azure-rgb: 37, 99, 235;
-  --azure-light: #60a5fa;
-  --cream: #fafaf8;
-  --stone: #71717a;
-  --stone-rgb: 113, 113, 122;
-  --warm-white: #f8f7f4;
-  --card-bg: #ffffff;
-  --shadow-rgb: 15, 27, 61;
-
-  /* Infima Overrides */
+  --navy: #102e32;
+  --navy-rgb: 16, 46, 50;
+  --azure: #006961;
+  --azure-rgb: 0, 105, 97;
+  --stone: #506469;
+  --warm-white: #f7f8f4;
+  --card-bg: #fff;
+  --shadow-rgb: 16, 46, 50;
+  --wash: radial-gradient(ellipse 65% 580px at 74% 180px, #d4eae4, transparent);
   --ifm-font-family-base: "Manrope", sans-serif;
-
-  /* Primary Color: Azure (#2563eb) */
-  --ifm-color-primary: var(--azure);
-  --ifm-color-primary-dark: #1d4ed8;
-  --ifm-color-primary-darker: #1e40af;
-  --ifm-color-primary-darkest: #1e3a8a;
-  --ifm-color-primary-light: #3b82f6;
-  --ifm-color-primary-lighter: #60a5fa;
-  --ifm-color-primary-lightest: #93c5fd;
-
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
-
-  /* Backgrounds & Text */
+  --ifm-color-primary: var(--azure);
+  --ifm-color-primary-dark: #005e57;
+  --ifm-color-primary-darker: #005951;
+  --ifm-color-primary-darkest: #004943;
+  --ifm-color-primary-light: #00746b;
+  --ifm-color-primary-lighter: #007970;
+  --ifm-color-primary-lightest: #00897e;
+  --ifm-link-hover-color: var(--azure);
   --ifm-background-color: var(--warm-white);
   --ifm-font-color-base: var(--navy);
   --ifm-card-background-color: var(--card-bg);
-
-  /* Navbar */
   --ifm-navbar-background-color: var(--warm-white);
-  --ifm-navbar-shadow: 0 1px 0 0 rgba(var(--navy-rgb), 0.08);
+  --ifm-navbar-shadow: 0 1px 0 rgba(var(--navy-rgb), .12);
   --ifm-navbar-link-color: var(--navy);
   --ifm-navbar-link-hover-color: var(--azure);
 }
 
-[data-theme="dark"] {
-  /* Design Tokens for Dark Mode */
-  --navy: #e2e8f0;
-  --navy-rgb: 226, 232, 240;
-  --azure: #60a5fa;
-  --azure-rgb: 96, 165, 250;
-  --azure-light: #3b82f6;
-  --cream: #1e293b;
-  --stone: #cbd5e1;
-  --warm-white: #020617;
-  --card-bg: #0f172a;
+html[data-theme="dark"] {
+  --warm-white: #09171b;
+  --navy: #f3f7f4;
+  --navy-rgb: 243, 247, 244;
+  --stone: #b0c4c6;
+  --azure: #82dfcf;
+  --azure-rgb: 130, 223, 207;
+  --card-bg: #12262b;
   --shadow-rgb: 0, 0, 0;
-
-  /* Infima Overrides */
-  /* Primary Color: Azure Light (#60a5fa) */
-  --ifm-color-primary: var(--azure);
-  --ifm-color-primary-dark: #3b82f6;
-  --ifm-color-primary-darker: #2563eb;
-  --ifm-color-primary-darkest: #1d4ed8;
-  --ifm-color-primary-light: #93c5fd;
-  --ifm-color-primary-lighter: #bfdbfe;
-  --ifm-color-primary-lightest: #dbeafe;
-
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
-
-  /* Backgrounds & Text */
+  --wash: radial-gradient(ellipse 60% 560px at 75% 210px, #204648, transparent);
   --ifm-background-color: var(--warm-white);
+  --ifm-background-surface-color: var(--card-bg);
   --ifm-font-color-base: var(--navy);
-  --ifm-card-background-color: var(--card-bg);
+  --ifm-color-primary: var(--azure);
+  --ifm-color-primary-dark: #66d6c2;
+  --ifm-color-primary-darker: #58d3be;
+  --ifm-color-primary-darkest: #32bda7;
+  --ifm-color-primary-light: #9ae5d9;
+  --ifm-color-primary-lighter: #aaeadd;
+  --ifm-color-primary-lightest: #d6f5ef;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, .3);
+}
 
-  /* Navbar */
-  --ifm-navbar-background-color: var(--warm-white);
-  --ifm-navbar-shadow: 0 1px 0 0 rgba(var(--navy-rgb), 0.2);
-  --ifm-navbar-link-color: var(--navy);
-  --ifm-navbar-link-hover-color: var(--azure);
+html { scrollbar-gutter: stable; }
+
+.docs-wrapper {
+  --ifm-menu-color: var(--stone);
+  --ifm-toc-link-color: var(--stone);
+  --ifm-toc-border-color: rgba(var(--navy-rgb), .14);
+  --ifm-menu-color-background-active: rgba(var(--azure-rgb), .09);
+}
+
+.docs-wrapper .theme-doc-markdown h1 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.1rem, 4vw, 3.1rem);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+
+@media (min-width: 997px) {
+  html.docs-wrapper {
+    --doc-sidebar-width: 248px;
+  }
+
+  .theme-doc-sidebar-container .menu {
+    padding: 24px 12px;
+  }
+
+  .docs-wrapper main > .container {
+    padding-top: 28px !important;
+    padding-left: clamp(24px, 3vw, 44px);
+  }
 }
 
 /* Navbar Typography Polish */
@@ -160,7 +166,7 @@
   padding-right: 16px;
 }
 
-/* 当前页：蓝字加左侧 2px 指示条，不再整行灰底 */
+/* 当前页：主题色加左侧 2px 指示条，不再整行灰底 */
 .navbar-sidebar .menu__link--active:not(.menu__link--sublist) {
   background: none;
   color: var(--azure);
@@ -185,7 +191,7 @@
   padding-left: 28px;
 }
 
-/* 已选语言只保留蓝字，不再叠一层底色 */
+/* 已选语言只保留主题色，不再叠一层底色 */
 .navbar-sidebar .menu__list .menu__list .menu__link--active {
   box-shadow: none;
 }
@@ -252,7 +258,7 @@
 }
 
 [data-theme="dark"] .navbar__items--right .dropdown__menu {
-  background: #111a2e;
+  background: var(--card-bg);
   border-color: rgba(226, 232, 240, 0.12);
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
 }
@@ -266,4 +272,44 @@
 .navbar__items--right .dropdown__link--active {
   background: rgba(var(--azure-rgb), 0.14);
   color: var(--azure);
+}
+
+[data-musiver] {
+  background: var(--wash), var(--warm-white);
+  color: var(--navy);
+}
+
+[data-musiver] :focus-visible {
+  outline: 3px solid var(--azure);
+  outline-offset: 4px;
+}
+
+/* Shared record sleeve for the lifetime plan and its homepage link. */
+[data-musiver] .membership-art {
+  --navy: #f5fffc;
+  --stone: #c9e4df;
+  --azure: #a5edda;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--navy);
+  background: linear-gradient(120deg, #12383a, #085651);
+}
+
+.membership-art::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: var(--record-size, 260px);
+  aspect-ratio: 1;
+  top: 0;
+  right: 0;
+  transform: translate(29%, -29%);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, #114646 2%, #ffb07b 2.5% 15%, #ef8054 15.5% 19%, transparent 19.5%),
+    repeating-radial-gradient(circle, #adf9e429 0 1px, transparent 1.5px 6px),
+    conic-gradient(from 45deg, #082a2c, #2c6965, #052c30, #33746c, #082a2c);
+  mask-image: linear-gradient(220deg, #000 40%, transparent 81%);
+  pointer-events: none;
 }
