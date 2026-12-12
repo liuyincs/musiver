@@ -1,17 +1,22 @@
 ---
-title: "Local and remote connections"
+title: "Use Wi-Fi at home and a remote address away"
 sidebar_position: 11
 ---
 
-Save multiple routes when the same server has different addresses at home and away. A route must lead to the same server and account, not a different music server.
+Turn off Wi-Fi on your phone and open the remote music address in a browser. If it won’t load, set up remote access first. Musiver can only choose among addresses that already work.
 
-1. Open **Manage Server → Routes → Connection Routes**.
-2. Select **Add Route** and enter a complete address beginning with `http://` or `https://`. Include any required port and path.
-3. Arrange the routes in your preferred order. On desktop, use the move controls or **Set as Primary**.
-4. Check the **Current connection** label to see which route is actually in use.
+![A phone on home Wi-Fi and a phone on the internet reach the same music server by different routes](/img/docs/routes.svg)
 
-Musiver considers availability and your preferred order when choosing a route. The primary route is a preference, not a command to use an unreachable address. Network changes and connection failures can cause a different route to be selected.
+## Add a route to your existing server
 
-Test both situations: play a song on home Wi-Fi, then test from the network you use away from home. If remote access fails, verify that the remote address works from that device. Adding a route does not configure your router or make a private address accessible from the internet.
+1. Reconnect to a working network. Open **Manage Server → Routes → Connection Routes**.
+2. Choose **Add Route** and enter the full remote address, such as `https://music.example.com/navidrome`. Include any port and subpath the service needs.
+3. Put the home address first. On desktop, use **Move Up** or **Set as Primary**. You can also set [streaming quality](../features/player.md#quality) per route.
 
-Desktop route menus also offer **Online Audio Quality** for that route. See [audio quality settings](../features/player.md).
+Automatic switching for one account is free. The primary route is your preference. **Current Connection** shows which address is actually in use.
+
+## Check the handoff
+
+Play a track you haven’t downloaded on home Wi-Fi. Check the current route. Turn Wi-Fi off, play a different track you’ve never heard and check again. A song already buffered on the phone could keep playing even without a connection.
+
+If sign-in works but audio stalls, lower the remote bitrate. If neither address works, check [addresses and proxies](../help/connection.md).

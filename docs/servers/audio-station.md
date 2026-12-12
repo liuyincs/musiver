@@ -1,21 +1,19 @@
 ---
-title: "Audio Station"
+title: "Synology Audio Station"
 sidebar_position: 3
 ---
 
-Choose **Audio Station** when connecting to a Synology server running Audio Station. Your DSM account must have permission to use the service and access its music.
+Open Audio Station with the DSM account you’ll use to listen. Once you see your albums, choose **Add Server → Audio Station** in Musiver.
 
-1. Select **Add Server → Audio Station**.
-2. Choose an address connection or **QuickConnect ID**.
-3. For an address connection, enter the address, protocol, and port used by your NAS. For QuickConnect, enter its ID in the QuickConnect field.
-4. Enter your username and password, then complete any additional verification requested by the sign-in screen.
-5. Review the library and enter it to test playback.
+## Choose an address or a QuickConnect ID
 
-An address and a QuickConnect ID are different inputs. Do not paste the full QuickConnect website URL into the ID field.
+- **Address** works well for a first test at home. Include the scheme and port of the NAS service.
+- **QuickConnect ID** works with an existing QuickConnect setup. For `https://quickconnect.to/my-nas`, enter just `my-nas` in the ID field.
 
-If authentication succeeds but the music list is empty, check Audio Station access and music indexing on the NAS. If only remote access fails, check the selected [connection](connections.md) and remote-access configuration.
+Enter your DSM username and password. If two-step verification is on, enter a current code when prompted. Save and play an album.
 
-## Server setup
+## Signed in to an empty library?
 
-For server installation and administration, use the official guides: [Audio Station help](https://kb.synology.com/en-global/DSM/help/AudioStation/AudioStation2_desc?version=6). Choose the instructions for your server version.
+Check that the DSM account can use Audio Station and read the music folder. Verify that the folder has been indexed. If the address works but the ID fails, keep the working local setup and check QuickConnect on the NAS.
 
+[Audio Station help](https://kb.synology.com/en-global/DSM/help/AudioStation/AudioStation2_desc?version=6)

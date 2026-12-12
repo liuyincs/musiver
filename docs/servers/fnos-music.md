@@ -1,17 +1,22 @@
 ---
-title: fnOS Music
+title: "fnOS Music"
 sidebar_position: 7
 ---
 
-Open **Add Server → fnOS Music** in Musiver. First check that you can sign in to fnOS Music and see your collection there.
+fnOS Music has its own accounts. Sign in to the music service and check that your albums appear. Then choose **Add Server → fnOS Music** in Musiver.
 
-## Choose a connection mode
+## Connect at home
 
-- **LAN Address**. On the same network as your NAS, enter its address and port, for example `http://192.168.1.20:5666`. Substitute your own address, scheme and port.
-- **FN ID**. If you use FN Connect, enter the device’s FN ID. Fill in **Access Code** only if one is configured.
+Choose **LAN Address** and enter the NAS address and port, for example `http://192.168.1.20:5666`. Substitute your actual address, including any change to HTTPS or the port. Sign in with your fnOS Music username and password and play a track.
 
-## Sign in and play
+## Connect through FN Connect
 
-Use your **fnOS Music username and password**. The music service has its own accounts. The FN ID locates the device and the access code controls access to it. You still need your music credentials. After signing in, open an album and play a track.
+Choose **FN ID**. Three fields serve different purposes.
 
-If FN ID fails, try the LAN address at home. If that works, check FN Connect, the ID and the access code. If both fail, see [connection help](../help/connection.md).
+| Field | What to enter |
+| --- | --- |
+| FN ID | The ID of the device you want to reach |
+| Access Code | The code configured in FN Connect, or leave it blank if none is set |
+| Username and password | Your fnOS Music credentials, still required after device verification |
+
+If FN ID fails, try the home connection above. If that works, check FN Connect status, the ID and the access code. If both fail, check [sign-in and connectivity](../help/connection.md).

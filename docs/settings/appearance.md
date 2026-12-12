@@ -1,18 +1,16 @@
 ---
-title: "Appearance and personalization"
+title: "Adjust app appearance"
 sidebar_position: 1
 ---
 
-Open **Settings** and find the **Appearance** section to choose the available light/dark appearance and theme colors. Use **Personalization** for the layout and display options offered by your client.
+If the whole app is bright at night, start with light and dark mode. If only the player is hard to read, adjust its [background and lyrics](../features/appearance.md) separately.
 
-1. Choose the appearance you want to use.
-2. Open personalization and adjust the Discover page, playback bar, or player background as needed.
-3. Open lyric settings for lyric presentation, then play a song to check the result.
+## Follow the system theme
 
-The available controls differ between phone, desktop, and TV layouts. A desktop background option may not have an identical control on a phone.
+Open **Settings → Appearance**. Choose light, dark or the system option where available. Toggle the system theme once and check that lists and settings change together. Choose dark explicitly to keep it all day.
 
-If text or artwork becomes difficult to read, return to appearance settings and choose a simpler background or a different contrast. Change one option at a time so you can identify the setting responsible.
+## Personalize everyday views
 
-Appearance settings affect the client display. They do not edit album artwork or metadata stored on the server. For incorrect song information, check the server's library instead.
+Look under personalization for Discover, playback bar and layout options. If you usually play new arrivals, keep Recently Added easy to reach. After changing accent color, check that you can still spot the selected item.
 
-For feature-oriented notes (vinyl cover, dynamic backgrounds, membership), see [Appearance](../features/appearance.md).
+Accent colors, transparent themes and alternate iOS app icons are member options. Transparency and custom backgrounds depend on device support. If text becomes hard to read, turn off transparency before changing the background. These settings leave server artwork untouched.

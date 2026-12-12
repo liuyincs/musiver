@@ -1,30 +1,19 @@
 ---
-title: "Browse and discover"
+title: "Find tracks and organize favorites"
 sidebar_position: 1
 ---
 
-## What it is
+Search if you remember part of a title. For a particular live performance, open the artist and find the concert album. Searches stay within the [active server and library](../servers/switching.md).
 
-Browse songs, albums, artists, genres, and radios as your server exposes them. Discover surfaces include daily / random recommendations, recently added, and most played when the server supports them.
+## Start with what you remember
 
-![Discover](/img/docs/features/iphone-discover.png)
+- **An album you just added.** Check Recently Added in Discover. If it’s missing in the server’s web player too, let the scan finish. A release date can be decades earlier than the date you added it.
+- **Something you heard yesterday.** Look in Recently Played. Tap the heart to keep it in Favorites. Where available, sort favorites by date added, newest first.
+- **A folder on disk.** In builds that offer Folders, follow the directory tree provided by the server. You can skip the old full-library sync procedure.
+- **Something new.** Try Discover recommendations or look for similar tracks from a favorite song. Genres and radio also depend on server support.
 
-## How to use
+## Several copies of the same song
 
-1. Open Songs, Albums, or Artists for the current library.
-2. Use sort / filter controls offered by that view.
-3. Prefer Play Next / Add to Queue when you want to keep the current listening order.
-4. Open an artist page for albums and tracks returned by the server.
+In builds with duplicate detection, members can open an artist to review possible matches. Compare albums and durations, then listen to the opening. Live recordings, remasters and originals can share a title. To keep a preferred version handy, just favorite that track.
 
-![Artist page](/img/docs/features/iphone-artist.png)
-
-## Favorites and history
-
-- Favorites: heart a track from a list or the player bar; open Favorites in the sidebar to play them back.
-- Play history / recently played: shown when the server or client surfaces it (for example recently played sections on Discover). Exact labels vary by server type.
-
-![Favorites](/img/docs/features/iphone-favorites.png)
-
-## Membership / platform
-
-Browsing and online playback of the full library are free. A second server requires [membership](../membership/plans.md). Folder view from the old library mode is not implemented yet.
+Apple and Android builds with multi-select can favorite several tracks or add them to the [queue](player.md) or a [playlist](playlists.md) together. See [recent changes](../whats-new/overview.md) for availability.

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="275" viewBox="0 0 840 275" fill="none" font-family="system-ui, sans-serif">
+  <rect width="840" height="275" rx="26" fill="#eff4fa"/>
+  <text x="38" y="86" font-size="29" font-weight="600" fill="#183350">Play next</text>
+  <g transform="translate(307 76)">
+    <rect x="-50" y="-42" width="100" height="84" rx="18" fill="#2256b6"/>
+    <text x="10" y="12" font-size="34" font-weight="650" text-anchor="middle" fill="white">A</text>
+    <path d="M-32 -10v20l15-10z" fill="white"/>
+    <path d="M62 -8l9 8-9 8" stroke="#748aa4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(447 76)">
+    <rect x="-50" y="-42" width="100" height="84" rx="18" fill="#ffcb75"/>
+    <text x="0" y="12" font-size="34" font-weight="650" text-anchor="middle" fill="#183350">X</text>
+    <path d="M62 -8l9 8-9 8" stroke="#748aa4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(587 76)">
+    <rect x="-50" y="-42" width="100" height="84" rx="18" fill="white"/>
+    <text x="0" y="12" font-size="34" font-weight="650" text-anchor="middle" fill="#183350">B</text>
+    <path d="M62 -8l9 8-9 8" stroke="#748aa4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(727 76)">
+    <rect x="-50" y="-42" width="100" height="84" rx="18" fill="white"/>
+    <text x="0" y="12" font-size="34" font-weight="650" text-anchor="middle" fill="#183350">C</text>
+  </g>
+  <text x="38" y="209" font-size="29" font-weight="600" fill="#183350">Add to queue</text>
+  <g transform="translate(307 199)">
+    <rect x="-50" y="-42" width="100" height="84" rx="18" fill="#2256b6"/>
+    <text x="10" y="12" font-size="34" font-weight="650" text-anchor="middle" fill="white">A</text>
+    <path d="M-32 -10v20l15-10z" fill="white"/>
+    <path d="M62 -8l9 8-9 8" stroke="#748aa4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(447 199)">
+    <rect x="-50" y="-42" width="100" height="84" rx="18" fill="white"/>
+    <text x="0" y="12" font-size="34" font-weight="650" text-anchor="middle" fill="#183350">B</text>
+    <path d="M62 -8l9 8-9 8" stroke="#748aa4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(587 199)">
+    <rect x="-50" y="-42" width="100" height="84" rx="18" fill="white"/>
+    <text x="0" y="12" font-size="34" font-weight="650" text-anchor="middle" fill="#183350">C</text>
+    <path d="M62 -8l9 8-9 8" stroke="#748aa4" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(727 199)">
+    <rect x="-50" y="-42" width="100" height="84" rx="18" fill="#ffcb75"/>
+    <text x="0" y="12" font-size="34" font-weight="650" text-anchor="middle" fill="#183350">X</text>
+  </g>
+</svg>

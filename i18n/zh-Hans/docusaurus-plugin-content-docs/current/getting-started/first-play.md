@@ -1,23 +1,26 @@
 ---
-title: "连接并播放"
+title: "第一次播放"
 sidebar_position: 2
 ---
 
-1. 打开音流，按提示确认隐私说明。
+先在家里的 Wi-Fi 下试。用**准备听歌的那台设备**打开音乐服务的网页，登录后找一张专辑。稍后用同一张专辑检查音流能否读到曲库、能否播放。
 
-![隐私确认](/img/docs/zh-Hans/getting-started/iphone-welcome.png)
+## 第一步，认准地址
 
-2. 选择「添加服务器」。
+假设浏览器里的专辑地址是 `https://nas.example.com/music/album/42`，而音乐服务装在 `/music` 下。音流需要的是 **`https://nas.example.com/music`**。保留协议、端口和服务所在的路径，去掉专辑详情部分。换成你自己的地址。
 
-![添加服务器类型选择](/img/docs/zh-Hans/getting-started/iphone-add-server.png)
+如果平时通过 QuickConnect、FN ID 或 Plex 访问，直接看[各服务的登录方式](../servers/concepts.md)。
 
-3. 选择实际的服务器类型（Navidrome 请选 Navidrome，即使它兼容 Subsonic 协议）。
-4. 填写地址与账号（或完成 Plex 浏览器授权）。
+## 第二步，登录并保存
 
-![Navidrome 登录表单](/img/docs/zh-Hans/getting-started/iphone-server-config.png)
+1. 打开「添加服务器」。按实际服务选类型，例如 Navidrome 用户选「Navidrome」。
+2. 填入音乐服务的地址和账号。这里用的是平时在网页听歌的账号，会员邮箱只用于恢复购买。
+3. 验证通过后，核对服务器名称和资料库，按提示保存并进入。若列出了好几个库，先只选放着那张专辑的库。
 
-5. 选择资料库，打开发现页或专辑列表，开始播放。
+## 第三步，听到声音再换网络
 
-![登录后的发现页](/img/docs/zh-Hans/getting-started/iphone-discover.png)
+打开「专辑」，找到刚才的封面，点一首歌。点底部播放条进入完整播放页，试着拖动进度，再切到下一首。
 
-各服务器说明见[服务器](../servers/concepts.md)。登录失败见[连接帮助](../help/connection.md)。无法出声见[播放帮助](../help/playback.md)。
+- 没找到专辑？先看[当前资料库](../servers/switching.md)。
+- 看得到封面，进度却不走？检查[音频传输和输出](../help/playback.md)。
+- 在家已经能听？关掉 Wi-Fi 前，先准备好[外网线路](../servers/connections.md)或[离线下载](../features/offline.md)。

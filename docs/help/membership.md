@@ -1,15 +1,19 @@
 ---
-title: "Membership FAQ"
-sidebar_position: 1
+title: "Paid but asked to buy again?"
+sidebar_position: 4
 ---
 
-Primary docs: [Free vs membership](../membership/plans.md), [Purchase & restore](../membership/purchase-restore.md), and the [pricing page](/pricing).
+Go online and open the membership screen. Check whether the device shows the free plan or just one feature is missing.
 
-### Quick checks
+## The screen still shows the free plan
 
-1. Open the in-app membership screen — it is the source of truth on that client.
-2. Restore with email / order ID / App Store, Google Play, or Huawei restore as offered.
-3. Legacy buyers must bind email in the old app first.
-4. Web cannot purchase; Android TV restores only.
+1. For StreamMusic purchases, confirm the email was linked on the old membership screen. Your music server login email isn’t linked automatically.
+2. Check the store account and distribution. For instance, restore a Google Play purchase in the Play build. Use a linked email when changing platforms.
+3. For Alipay, copy the order number from the correct transaction. Choose the matching [restore method](../membership/purchase-restore.md).
+4. If you added a device recently, check registered devices. Exceeding seven removes membership from the earliest signed-in device.
 
-If restore fails, note the exact error, app version, and platform before [reporting](feedback.md).
+## Membership is active but a feature is missing
+
+Check [platform availability](../membership/plans.md). Web lacks downloads and Android TV lacks checkout. New features also depend on your platform’s app version.
+
+If restoration still fails, [report](feedback.md) the channel, restore method and error text. Keep full order numbers, verification codes and receipts out of public discussions.

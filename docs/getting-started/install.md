@@ -1,28 +1,20 @@
 ---
-title: "Install"
+title: "Choose and install an app"
 sidebar_position: 1
 ---
 
-Open the [download page](/download) and pick your platform package (stable or beta).
+Find your device on the [download page](/download). Start with the stable release. If a server or feature you need appears only in beta, read the notes for your platform before switching.
 
-| Device | Client |
-| --- | --- |
-| iPhone / iPad | iOS / iPadOS |
-| Mac | macOS |
-| Apple TV | tvOS |
-| Android phone / tablet | Android |
-| Android TV / Google TV | Android TV |
-| HarmonyOS | HarmonyOS |
-| Windows | Microsoft Store (stable) or setup.exe (beta) |
-| Linux | Desktop (AppImage) |
-| Browser | Web (self-hosted Docker image) |
+## Phones, tablets and watches
 
-Having a client does not mean every feature exists on that platform. Read [Web limitations](../devices/web.md) and [TV](../devices/tv.md) before choosing a primary device.
+- On iPhone or iPad, follow the App Store link. The download page explains how to request TestFlight access.
+- On Android phones and tablets, choose the mobile app. Keep access to the original Google Play account if you bought membership there.
+- Use the HarmonyOS listing for HarmonyOS devices. For a watch, see [Apple Watch](../devices/watch.md).
 
-![Welcome after install](/img/docs/getting-started/iphone-welcome.png)
+## Computers and TVs
 
-### Web (Docker)
+On Windows, use the Microsoft Store for stable releases or the installer for beta builds. Choose the Mac app on macOS. On Linux, download the AppImage, allow it to run as a program in file permissions and open it.
 
-Follow the [Docker Compose deployment guide](../devices/web.md#deploy-with-docker-compose) to self-host the Web client and connect to your music server.
+For a TV, choose [Android TV or Apple TV](../devices/tv.md). To listen through a browser, [host Musiver Web](../devices/web.md#deploy-with-docker-compose) on your own machine.
 
-After install, continue with [Connect and play](first-play.md).
+Read the privacy notice on first launch. When you see **Add Server**, you’re ready to [connect your library](first-play.md).

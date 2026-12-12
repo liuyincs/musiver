@@ -1,19 +1,22 @@
 ---
-title: "Audiobooks and podcasts"
+title: "Listen to books and podcasts"
 sidebar_position: 6
 ---
 
-## What it is
+At bedtime you may want to replay the last few seconds of narration. If one tap takes you back an entire chapter, check the library type and playback controls.
 
-Spoken-audio workflows for Audiobookshelf (and library-type handling on other servers): shelf / series / author browsing, resume, mark played, and remembered playback speed. Setting the library type shows the long-audio controls you need for chapters and skip.
+## Set up the book library
 
-## How to use
+1. Open **Manage Server → Libraries → Library Configuration** and select a specific book or podcast library. All Libraries has no single type.
+2. Under library types, choose Audiobook or Podcast. With [Audiobookshelf](../servers/audiobookshelf.md), you can also browse by shelf, author or series.
+3. In audiobook and podcast settings, set the transport buttons to skip forward and back, then choose each interval. Switch back to track changes for chapter navigation.
 
-1. Add an Audiobookshelf server or select the correct library on a media server.
-2. Set the [library type](../servers/concepts.md) so long-audio controls appear.
-3. Use shelf views, continue listening, and chapter / skip controls when provided.
-4. Adjust speed — Musiver can remember it for later sessions.
+## Pick up where you left off
 
-## Membership / platform
+Enable progress memory and, if you like, playback speed memory. Pause and open the same book from **Continue Listening**. Resume across devices also depends on server sync. Give the first device a chance to connect before switching.
 
-Spoken-audio browsing/playback is not sold as a separate membership tier. Old “long-audio preference” as a paid toggle is not in the new catalog.
+## Skip the opening of each episode
+
+In builds with intro and outro skipping, play up to the first words of narration. Open the skip settings in the player and mark the current position as the end of the intro. When the closing music starts, mark the start of the outro.
+
+Check the scope first. Apply a consistent intro to the whole book and customize just one episode if its opening is longer. Reset the markers if they cut into narration. Newer versions list automatic intro and outro skipping as a member benefit. Basic listening and manual seeking remain available.

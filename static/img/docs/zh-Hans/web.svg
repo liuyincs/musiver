@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="310" viewBox="0 0 840 310" fill="none" font-family="system-ui, sans-serif">
+  <rect width="840" height="310" rx="26" fill="#eff4fa"/>
+  <rect x="39" y="73" width="202" height="164" rx="19" fill="#183350"/>
+  <rect x="60" y="94" width="160" height="78" rx="8" fill="#fff"/>
+  <circle cx="101" cy="133" r="25" fill="#ffcb75"/>
+  <path d="M95 121v24l18-12z" fill="#183350"/>
+  <path d="M143 123h53m-53 20h32" stroke="#245dbb" stroke-linecap="round" stroke-width="7"/>
+  <g stroke-width="4" stroke-linecap="round">
+    <path d="M257 155h46q26 0 26-37t26-37h167m-13-12 13 12-13 12" stroke="#245dbb"/>
+    <path d="M257 155h46q26 0 26 37t26 37h167m-13-12 13 12-13 12" stroke="#12796d"/>
+  </g>
+  <rect x="550" y="24" width="258" height="114" rx="20" fill="white"/>
+  <rect x="550" y="172" width="258" height="114" rx="20" fill="white"/>
+  <g text-anchor="middle" font-weight="600" font-size="28" fill="#183350">
+    <text x="140" y="214" fill="white">浏览器</text>
+    <text x="431" y="64" fill="#245dbb">请求网页</text>
+    <text x="431" y="211" fill="#12796d">请求音频</text>
+    <text x="679" y="72">Musiver Web</text>
+    <text x="679" y="220">音乐服务器</text>
+    <g fill="#476380" font-size="24" font-weight="400">
+      <text x="679" y="108">listen.example.com</text>
+      <text x="679" y="256">music.example.com</text>
+    </g>
+  </g>
+</svg>

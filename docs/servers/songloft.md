@@ -1,12 +1,16 @@
 ---
-title: Songloft
+title: "Songloft"
 sidebar_position: 9
 ---
 
-Use **Songloft 2.13.0 or later**. Musiver checks the server version when connecting.
+Musiver checks the Songloft version when connecting. Use **Songloft 2.13.0 or later**.
 
-1. Open **Add Server → Songloft** and enter the server address. The default port is `58091`, for example `http://192.168.1.20:58091`.
-2. If you use a reverse proxy, include the scheme, domain and any required base path. Remove any album or track detail path.
-3. Enter your Songloft username and password. After signing in, open the music library, choose an album from an artist page and play a track.
+1. Choose **Add Server → Songloft**. The default port is `58091`. In `http://192.168.1.20:58091`, replace the IP with your host address.
+2. Behind a reverse proxy, use the public hostname and service path. If Songloft lives at `https://nas.example.com/songloft`, stop there. Remove album IDs and detail page paths.
+3. Sign in with your Songloft username and password. Save, open an artist and try an album.
 
-If Musiver reports an older version, update the Songloft server. If it cannot read the version, check that the address opens Songloft and the proxy forwards requests to the right service. See [multiple connections](connections.md) to save both local and remote addresses.
+## What does the version warning mean?
+
+**Version too old** means Musiver read the version and you need to update Songloft. **Unable to read version** calls for a different check. Open the address in a browser. If the LAN address works but the domain fails, check that the proxy also forwards service requests to Songloft.
+
+Once both addresses work, [keep them as separate routes](connections.md).

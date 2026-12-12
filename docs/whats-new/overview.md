@@ -1,51 +1,18 @@
 ---
-title: "New version overview"
+title: "Recent changes"
 sidebar_position: 1
 ---
 
-The new Musiver uses native technology on most platforms for better performance and experience.
+Coming from StreamMusic? Start with the [migration checklist](migrate.md). Already using Musiver? Find the task below. Releases vary by platform. Check the device, version and stable or beta channel on the [download page](/download).
 
-### New platforms
+## In the 2.0.2 beta series
 
-Adds tvOS, Linux, HarmonyOS, and self-hosted Web — from the living-room TV to the browser.
+- **Listen on another device.** Apple Watch can import servers and membership from a paired iPhone or add servers independently. [Watch setup](../devices/watch.md)
+- **Select tracks in batches.** Apple and Android can favorite multiple songs or add them to a queue or playlist. Sort favorites by date added. [Organize music](../features/library.md)
+- **Follow a series.** Set intro and outro skips in the player for books and podcasts. Sleep timers also accept custom durations. [Spoken audio settings](../features/spoken-audio.md)
+- **Manage downloads.** Pause or resume one song and adjust concurrent tasks. [Download help](../help/downloads.md)
+- **Connect more services.** Try [Daoliyu Music](../servers/daoliyu.md) and [Songloft](../servers/songloft.md). [fnOS Music](../servers/fnos-music.md) also has improved FN ID route selection.
 
-![Platforms](/img/docs/illustrations/platforms.svg)
+## Where the controls are available
 
-See [TV](../devices/tv.md) and [Web](../devices/web.md).
-
-### Word-by-word lyrics
-
-Lyrics sweep across word by word in time with the melody.
-
-![Word-by-word lyrics](/img/docs/features/iphone-lyrics.png)
-
-See [Lyrics](../features/lyrics.md).
-
-### Equalizer
-
-A 10-band equalizer built into the player — together with ReplayGain and music roaming, a new sound toolkit (membership).
-
-![Equalizer](/img/docs/features/iphone-equalizer.png)
-
-See [Player](../features/player.md).
-
-### Plex OAuth
-
-Plex servers now sign in with official OAuth authorization, including Plex Home members and PIN switching.
-
-![Plex OAuth sign-in](/img/docs/features/iphone-plex-oauth.png)
-
-See [Plex](../servers/plex.md).
-
-### Audiobookshelf
-
-New audiobook server support: bookshelf / series / author browsing, synced progress and resume, chapters and playback-speed memory.
-
-![Audiobookshelf](/img/docs/features/iphone-audiobookshelf.png)
-
-See [Audiobookshelf](../servers/audiobookshelf.md).
-
-## Also read
-
-- [New vs old](old-vs-new.md) — detailed comparison table
-- [Migrating from the old version](migrate.md) — restore purchases and re-add servers
+Newer clients are adding [LAN pairing](../devices/pairing.md), [Navidrome M3U import](../features/playlists.md#import), [client certificates](../settings/network-proxy.md) and [end-of-queue autoplay](../features/player.md). If these menus haven’t reached your build, you can still add servers, create playlists and arrange the queue manually.

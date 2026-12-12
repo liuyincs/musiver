@@ -1,17 +1,43 @@
 ---
-title: "Custom API"
+title: "Connect a custom lyrics or artwork API"
 sidebar_position: 2
 ---
 
-Custom API settings let a supported installed client request artwork or lyrics from an additional service. The Web app does not expose these settings. You need endpoint details from the service you intend to use.
+If your library is missing lyrics or artwork, Musiver can query an extra service. Ask the provider for endpoints and authentication details. Queries may contain track titles, artists, albums and file paths. Choose a provider you trust. These settings are unavailable on Web.
 
-1. Open **Settings → Custom API**.
-2. Fill in the cover URL, lyric URL, or lyric-confirmation URL required by that service. Add an Authorization header only if the service requires one.
-3. Choose whether to **Prefer Server API**, and configure the available album/artist artwork options.
-4. Open **Test API** before relying on the service.
+## Test with one song
 
-## Test a configuration
+1. In **Settings → Custom API**, start with just the lyrics URL. Set the `Authorization` header if required. Turn on **Prefer Server API** to keep your music server first.
+2. Open **Test API**. Use the current track or enter a title, artist and album. Inspect the status, response body and parsed lyrics.
+3. Once the preview matches, choose the source in [lyrics search](../features/lyrics.md). Test artwork separately and check that the image renders before enabling album or artist covers.
 
-Enter a song title, album, and artist, or use the currently playing song. Run the test and inspect the status code, response, and available artwork or lyric preview. A response arriving successfully does not necessarily mean it contains a usable match.
+## A minimal endpoint
 
-If a test fails, check the URL and credentials against the provider's configuration. Do not share Authorization values in a screenshot or public issue. Once the source works, it can be selected in [lyric search](../features/lyrics.md).
+Enter a base URL such as `https://example.com/lyrics`. Musiver sends song information as GET query parameters. This example shows the three basic fields.
+
+```http
+GET /lyrics?title=Dawn&artist=Harbor&album=Tide HTTP/1.1
+Host: example.com
+```
+
+Return plain lyrics or a JSON object containing `lyrics`. For multiple candidates, return an array like this one.
+
+```json
+[{"id":"42","title":"Dawn","artist":"Harbor","lyrics":"[00:03.00]Morning light"}]
+```
+
+If a 200 response has no preview, look for a sign-in page or a missing lyrics field. Artwork endpoints should return a decodable image such as JPEG or PNG.
+
+## Check artwork parameters
+
+The cover URL receives different query parameters depending on the image you request. If track covers work but artist portraits fail, test with the artist name alone.
+
+| Image | Query parameters |
+| --- | --- |
+| Track | `artist`, `title`, `album`, `path` (may be empty) |
+| Album | `artist`, `album` |
+| Artist | `artist` |
+
+## When do I need a confirmation URL?
+
+Only configure one if your service accepts match confirmations. A confirmation sends a POST containing `title`, `artist`, `album` and `lyrics`, optionally including `path` and `lyricsId`. If you cancel a test, check the server before submitting again. Hide authorization headers and private paths in reports.

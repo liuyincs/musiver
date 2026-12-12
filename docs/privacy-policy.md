@@ -4,24 +4,35 @@ sidebar_position: 99
 
 # Privacy Policy
 
-We highly value user privacy and are committed to protecting your personal information. Please read this policy carefully before using Musiver.
+This policy explains what stays on your device, when Musiver contacts its services and how to turn off anonymous statistics. Please read it before using Musiver.
 
-## Information Collection and Use
+## Your library account and membership email
 
-### 1. Information You Provide
+Sign in with your own music server account. Its credentials are stored locally on your device.
 
-- You sign in with the account of your self-hosted music library.
-- Account credentials are stored locally on your device.
-- If you choose to activate membership, we may collect your email address to restore membership status across devices.
-- Email-based restoration is optional. You can still restore membership using your order number.
+If you activate membership, we may collect an email address to help restore it on other devices. Email restoration is optional. You can still restore with an order number.
 
-### 2. Information Collected Automatically
+## Anonymous usage statistics
 
-When you use the app, we may automatically collect the following information:
+**Your choice.** Musiver sends statistics only after you agree to this policy. You can turn off **Send Anonymous Usage Statistics** in Settings at any time.
 
-- **Anonymous usage statistics**: when the app launches, returns to the foreground, or starts playing a track, it may send a counting request to our statistics service (musiver.cn). The service counts each installation at most once per day. The request includes the app name and counting unit, a random identifier generated for the app installation, the platform, version and build number, system language and region, the date and cohort of the last count when available, and whether you upgraded from an earlier version. The server stores a keyed hash of the installation identifier for deduplication and retains aggregated daily counts long-term. It does not record IP addresses, and the request contains no hardware identifier, account information, or membership information. The app sends statistics only after you accept this policy. You can turn off "Send Anonymous Usage Statistics" in Settings at any time.
-- **Membership device registration**: when you purchase or restore membership, and during membership online checks, the app sends the order identifier, purchase channel, membership entitlement marker, an app-generated device identifier, the device name, the device model, and the operating system version to the payment service (pay.aqzscn.cn), used to verify your membership online and to show you the registered devices on the membership device management page.
-- **Log information**: app usage, crash logs, and error reports, used to diagnose problems and improve app performance.
+**When a count is sent.** Launching Musiver, returning to the foreground or starting a track may trigger a request to musiver.cn. Each installation counts at most once a day.
+
+**What the request contains**
+
+- App name and counting unit, a random identifier generated for this installation, platform, version and build number.
+- System language and region, the previous count’s date and cohort when available, and whether you upgraded from an earlier version.
+
+The request excludes hardware identifiers, account details and membership information. The statistics server does not record IP addresses. It stores a keyed hash of the installation identifier to prevent duplicate counts and retains aggregated daily counts long-term.
+
+## Membership verification and diagnostics
+
+When you buy or restore membership or the app verifies membership online, Musiver sends the following to pay.aqzscn.cn to verify eligibility and show registered devices in membership management.
+
+- Order identifier, purchase channel and membership entitlement marker.
+- App-generated device identifier, device name, model and operating system version.
+
+We may also collect usage logs, crash logs and error reports to diagnose problems and improve performance.
 
 ## Purposes of Processing
 

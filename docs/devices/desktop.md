@@ -1,20 +1,11 @@
 ---
-title: "Desktop (Windows / Linux / macOS)"
+title: "Keyboard controls on desktop"
 sidebar_position: 1
 ---
 
-| Feature | Availability |
-| --- | --- |
-| Desktop / floating lyrics | Windows and macOS — membership (not on Linux) |
-| Mini player | Windows / macOS — membership |
-| Global playback shortcuts | Installed Windows / Linux / macOS client (not Web); off by default |
-| Purchase | Windows / Linux: Alipay; macOS: App Store |
+Play a song, click outside the search field and press Space to pause. If the cursor is still in a text field, Space types a character. To control music from another app, enable global shortcuts in settings. They’re free and off by default.
 
-### Keyboard shortcuts
-
-Defaults below are from the Windows / Linux (Tauri) desktop client. In-app shortcuts work when the window is focused and you are not typing in a field. Global shortcuts need Settings → enable global shortcuts (off by default on Windows / Linux).
-
-macOS shortcuts are provided by the macOS client and are not listed in the Windows / Linux table below.
+## Windows and Linux defaults
 
 | Action | Windows / Linux (in-app) | Global (Windows / Linux) |
 | --- | --- | --- |
@@ -24,3 +15,11 @@ macOS shortcuts are provided by the macOS client and are not listed in the Windo
 | Volume up | Ctrl+↑ | Ctrl+Shift+↑ |
 | Volume down | Ctrl+↓ | Ctrl+Shift+↓ |
 | Favorite | Ctrl+L | Ctrl+Shift+L |
+
+If shortcuts work only in the app, check the global switch and look for another program using the same keys. On macOS, use the combinations shown in the Mac app’s menus and settings. Musiver Web can’t register these global shortcuts.
+
+## Keep lyrics visible while you work
+
+On Windows and macOS, members can open floating lyrics or keep artwork and controls in the mini player. Recent Windows builds also offer taskbar lyrics and playback controls. On Linux, use global shortcuts alongside in-player lyrics.
+
+For office networks, see [proxy settings](../settings/network-proxy.md). Moving computers? See [device import](pairing.md).

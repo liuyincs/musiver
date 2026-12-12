@@ -1,21 +1,20 @@
 ---
-title: "Migrating from the old version"
+title: "Migrate from StreamMusic"
 sidebar_position: 3
 ---
 
-Musiver and the old StreamMusic are two different apps: the package name changed from `cn.aqzscn.stream_music` to `cn.musiver.app`, and both can be installed side by side without affecting each other.
+**Keep the old app installed for now.** StreamMusic and Musiver are separate apps and can coexist. Musiver starts without the old app’s downloaded audio, cache, preferences or server configuration.
 
-Treat Musiver as a **fresh install** — the old app's servers, preferences, downloads, and cache cannot be imported. The only thing that carries over is your **membership identity** (bind an email in the old app, then restore the purchase in the new one).
+## While you still have StreamMusic
 
-## Before you switch
+- Check that the old membership screen shows an email where you can receive codes. If you need to link one, choose a long-term address. It can’t be changed later.
+- Note the service type, account, complete route addresses and favorite libraries. Check that you can still sign in to the server.
+- Check important playlists and favorites in the server’s web player. For a queue saved only on the old device, record the tracks and order.
 
-1. Record server type, addresses, and account details.
-2. In the old app, bind an email to your membership before you consider removing that app.
+## In Musiver
 
-## Set up Musiver
+1. [Install Musiver](../getting-started/install.md). In membership, choose **Restore Purchase** and request a code at the linked address. Restore first if you need multiple servers.
+2. [Add the server again](../getting-started/first-play.md) with the same account and library. Check the playlists you saw on the web and play a song.
+3. Recreate remote routes, playback preferences and automatic download rules. [Download and test offline](../features/offline.md) before traveling.
 
-1. [Install](../getting-started/install.md) and [add your server](../getting-started/first-play.md).
-2. Verify browsing and playback on the same library.
-3. Open Restore purchase and use the email + verification code bound in the old app to move your membership over.
-
-The two versions can coexist; keep the old app until the new setup meets your needs. Membership migration details: [purchase & restore](../membership/purchase-restore.md).
+Once both apps work, decide whether to keep StreamMusic. [Device pairing](../devices/pairing.md) between Musiver clients can’t read StreamMusic settings. See [membership help](../help/membership.md) if restoration fails.

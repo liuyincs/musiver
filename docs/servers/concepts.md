@@ -1,27 +1,27 @@
 ---
-title: "Servers, libraries, and connections"
+title: "Choose a music service"
 sidebar_position: 1
 ---
 
-These terms describe different parts of your setup:
+Look in your NAS app list for the service that scans tracks and displays albums. Select that name when adding a server. If you only know the NAS brand, ask the administrator for the music service’s sign-in address.
 
-| Term | Meaning |
+## Find your setup
+
+| How you listen | Connection guide |
 | --- | --- |
-| Server | One saved server connection and its account. You can save multiple servers, with one active at a time. |
-| Library | A collection provided by a server, such as Music or Audiobooks. A server can have several libraries. |
-| Connection | An address used to reach the same server, such as a home-network address or a remote address. |
+| Dedicated music server or Subsonic-compatible app | [Navidrome and Subsonic](navidrome-subsonic.md) |
+| Synology account or QuickConnect | [Audio Station](audio-station.md) |
+| Music in a video and audio collection | [Emby and Jellyfin](emby-jellyfin.md) · [Plex](plex.md) |
+| Books and podcasts | [Audiobookshelf](audiobookshelf.md) |
+| fnOS Music account or FN ID | [fnOS Music](fnos-music.md) |
+| Separate music app on your host | [Daoliyu Music](daoliyu.md) · [Songloft](songloft.md) · [Tag My Audio invitation test](../experimental/tag-my-audio.md) |
 
-**All libraries** combines the libraries available in that server. It does not combine different servers. Choose a specific library when configuring its type or when an operation needs a destination library.
+Starting from scratch? Several guides link to installation instructions. Add your music folder on the server and check that your everyday account can see albums there before opening Musiver.
 
-## Choose your setup guide
+## How many servers should I add?
 
-- [Navidrome and Subsonic](navidrome-subsonic.md)
-- [Audio Station](audio-station.md)
-- [Emby and Jellyfin](emby-jellyfin.md)
-- [Plex](plex.md)
-- [Audiobookshelf](audiobookshelf.md)
-- [fnOS Music](fnos-music.md)
-- [Daoliyu Music](daoliyu.md)
-- [Songloft](songloft.md)
+Imagine Jellyfin holds Music and Bedtime Stories. You use a local address at home and a domain when away. That’s **one server, two libraries and two routes**.
 
-Use [multiple connections](connections.md) for different routes to the same server. Use [server switching](switching.md) for separate servers or accounts. Tag My Audio is an [invitation-only preview](../experimental/tag-my-audio.md).
+- Switch [libraries](switching.md) to go from songs to stories. Search follows that choice.
+- Switch [routes](connections.md) when leaving home. Your account and favorites stay the same.
+- A separate Navidrome installation on the same NAS or a different account needs another server entry. Multiple entries require [membership](../membership/plans.md).

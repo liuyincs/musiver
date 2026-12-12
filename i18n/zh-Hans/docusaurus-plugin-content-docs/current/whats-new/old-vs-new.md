@@ -1,31 +1,20 @@
 ---
-title: "新旧对比"
+title: "旧版用法在新版哪里找？"
 sidebar_position: 2
 ---
 
-对比旧版音流 StreamMusic 与新版音流 Musiver。
+如果你习惯了 StreamMusic 的「媒体库模式」，打开新版后可以先登录，直接查找一张专辑。过去先同步全库才能做的事，在新版里有了各自的入口。
 
-![架构对比](/img/docs/illustrations/zh-Hans/architecture-old-vs-new.svg)
+| 旧版习惯 | 新版怎么做 |
+| --- | --- |
+| 等歌曲、专辑和艺术家全部同步 | 在线直接浏览。断网看到的曲目记录不代表音频也在本机，出门前请[下载](../features/offline.md) |
+| 用媒体库模式按文件夹找歌、查重 | 支持目录的服务可从文件夹浏览。较新版本在[艺术家页查看疑似重复](../features/library.md) |
+| 配一条会员备用线路 | 同一服务器可免费配置[多条线路](../servers/connections.md)，并按可用性切换 |
+| 在 Plex 登录框填密码 | 通过[浏览器授权](../servers/plex.md)，再选择 Plex Home 成员 |
+| 给长音频单独设偏好 | 按[资料库类型](../features/spoken-audio.md)区分音乐、有声书和播客 |
+| 依靠自动下载免费留存歌曲 | 新版手动和自动下载均需会员，播放缓存可能被清理 |
+| 扫码导入旧设备数据 | 两代应用之间请[手动迁移](migrate.md)。两台新版设备之间可用[配对](../devices/pairing.md) |
 
-| 项目 | 旧版 StreamMusic | 新版 Musiver |
-| --- | --- | --- |
-| 技术 | Flutter | Rust 核心 + 各端原生（桌面 / Web：Tauri + React） |
-| 平台 | Android、iOS、macOS、Windows | + tvOS、Linux、鸿蒙、Web |
-| 服务器 | Subsonic/Navidrome、Emby、Jellyfin、Audio Station、Plex | + Audiobookshelf、飞牛音乐、道理鱼音乐、Songloft（松阁）；Tag My Audio（实验） |
-| 登录 | 密码 / OTP（Plex、Audio Station） | 密码、API 密钥、双因素、Plex OAuth、Plex Home 切换 |
-| 网络 | 备用线路（会员） | 多线路自动切换（免费）、局域网发现、HTTP 代理 |
-| 同步 / 媒体库模式 | 媒体库模式 + 直连模式 | 目前只有直连；媒体库模式尚未实现 |
-| 歌词 | 显示编辑 + 桌面 / 状态栏 / 画中画 | 逐词、沉浸式、通知栏 / 悬浮、内置搜索 |
-| 音质 | 回放增益 | 无损 / 转码、均衡器、回放增益、格式筛选 |
-| 有声书 | 长音频偏好（会员） | Audiobookshelf 书架、继续收听、倍速记忆、资料库类型 |
-| 歌单 | 服务器歌单 | 跨服务器搬运仅限 Tag My Audio（实验） |
-| 设备迁移 | 扫码同步数据 | 不能导入旧版配置 |
-| 会员 | 买断、7 设备 | 终身、7 设备、含后续更新 |
-| 免费范围 | 含自动下载、边听边存、扫码同步等 | 浏览资料库、在线播放全部、一台服务器 |
-| 下载 | 手动下载会员；自动下载免费 | 手动与自动下载均为会员 |
-| DLNA | 会员 | 会员 |
-| 购买 | iOS App Store、安卓支付宝 | + Google Play、华为 IAP、桌面支付宝；邮箱 / 订单恢复 |
+## 哪些习惯可以保留？
 
-:::note 媒体库模式
-旧版的同步模式 / 媒体库模式（把歌曲、专辑、艺术家完整同步到本地，用于文件夹视图与重复检测）在新版中尚未实现。目前音流使用直连：在线从服务器读取资料库。
-:::
+仍然可以用同一服务器账号访问保存在服务端的歌单和收藏，使用睡眠定时，或从播放条查看歌词。原终身会员可恢复，仍支持同时使用 7 台设备。[核对会员权益](../membership/plans.md)。

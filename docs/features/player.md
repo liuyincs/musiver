@@ -1,39 +1,33 @@
 ---
-title: "Player, queue, and sound"
+title: "Control what plays next"
 sidebar_position: 2
 ---
 
-## What it is
+You’re listening to A, with B and C still to come. A friend asks for X. Open the menu beside X and choose **Play Next**. A finishes, X plays, then the album picks up with B and C.
 
-From the player bar and full player you can control playback, the queue, and audio quality, open the equalizer, ReplayGain, and sleep timer, and cast to a DLNA device (membership).
+![In order, Play Next inserts X after A. Add to Queue puts X after C.](/img/docs/queue.svg)
 
-![Full player](/img/docs/features/iphone-player.png)
+## When should I use Add to Queue?
 
-## How to use
+To save X for after the album, choose **Add to Queue**. Open the queue from the playback bar and check that X follows C. Playing X directly from another album can replace the whole queue. You can [save the order as a playlist](playlists.md).
 
-1. Start a song, then open the full player from the playback bar.
-2. Build order with Play Next / Add to Queue; starting another list may replace the queue.
-3. Choose online quality: lossless or 320 / 256 / 192 / 128 kbps transcode (server permitting).
-4. Open equalizer / ReplayGain / music roaming from the player menu or settings where shown.
-5. Set a sleep timer (optionally finish the current track first).
+This example assumes sequential playback. Check shuffle and repeat-one if the order surprises you. To start the album over after the last track, turn on list repeat.
 
-![Equalizer](/img/docs/features/iphone-equalizer.png)
+## Why did a song I didn’t pick start playing?
 
-## Sleep timer
+- **Music Roaming** mixes related songs into the queue. Try enabling it in playback settings and shuffling Favorites.
+- **Autoplay** finds similar songs when the queue ends. In builds with this option, turn off both autoplay and list repeat to stop at the end of the album.
 
-Use the sleep timer when you want playback to stop after a set time, or after the current track ends. It is available from the player controls on supported clients.
+Both features require membership. For the original running order, disable roaming and play sequentially from track one.
 
-## DLNA casting
+## Listen for half an hour before bed {#timer}
 
-DLNA requires membership. From the playback bar, open Cast, refresh the device list, pick a DLNA device on your LAN, then switch back to local output when you are done. Equalizer is unavailable while casting. Web has no DLNA.
+Open the full player’s menu, choose **Sleep Timer** and select 30 minutes. To avoid cutting a song short, choose to finish the current track. Builds with custom timers also accept a number of minutes. The timer is free.
 
-![DLNA casting](/img/docs/features/iphone-dlna.png)
+## Save data or keep the original quality? {#quality}
 
-## Membership / platform
+Start with original quality at home. If audio stalls away from home, try Standard (192 kbps) in streaming quality. Low uses 128 kbps, High uses 256 kbps and Very High uses 320 kbps. Transcoding requires server support. Original quality preserves the source, including any compression already in it.
 
-| Feature | Access |
-| --- | --- |
-| Basic playback, queue, sleep timer | Free |
-| DLNA | Membership |
-| Equalizer, ReplayGain, music roaming | Membership |
-| Desktop mini player | Membership (macOS / Windows) |
+If volume jumps between albums, try ReplayGain first. It relies on gain information in the tracks. To change the tone of bass or vocals, adjust the equalizer. Both require membership.
+
+[Listen on a living room speaker](output.md) · [Albums load but won’t play](../help/playback.md)

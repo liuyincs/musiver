@@ -1,21 +1,19 @@
 ---
-title: "Audio Station"
+title: "群晖 Audio Station"
 sidebar_position: 3
 ---
 
-连接运行 Audio Station 的群晖服务器时，选择“Audio Station”。你的 DSM 账号需要有权使用该服务并访问音乐。
+先用准备听歌的 DSM 账号打开 Audio Station。确认能看到专辑后，在音流选「添加服务器 → Audio Station」。
 
-1. 选择“添加服务器 → Audio Station”。
-2. 选择地址连接或“QuickConnect ID”。
-3. 使用地址连接时，填写 NAS 对应的地址、协议和端口。使用 QuickConnect 时，在专用输入框中填写 ID。
-4. 填写用户名和密码，并按登录页提示完成额外验证。
-5. 检查资料库，进入后测试播放。
+## 地址和 QuickConnect ID 二选一
 
-服务器地址和 QuickConnect ID 是不同的输入项，请勿把完整的 QuickConnect 网页链接填入 ID 输入框。
+- **地址连接**适合先在家里试。填 NAS 提供服务的完整地址，保留协议和端口。
+- **QuickConnect ID** 适合已经启用 QuickConnect 的设备。假设分享的地址是 `https://quickconnect.to/my-nas`，在 ID 栏只填 `my-nas`。
 
-认证成功但看不到音乐时，请检查 NAS 上的 Audio Station 权限及音乐索引。只有外网连接失败时，请检查所选[线路](connections.md)及远程访问配置。
+接下来输入 DSM 用户名和密码。如果账号启用了两步验证，等验证码输入框出现再填当前验证码。保存后打开专辑试听。
 
-## 服务端准备
+## 登录后看不到歌
 
-安装和管理服务器请参考官方说明：[Audio Station 帮助](https://kb.synology.cn/zh-cn/DSM/help/AudioStation/AudioStation2_desc)。请按实际服务端版本选择相应教程。
+在 DSM 检查该账号能否使用 Audio Station、能否读取音乐目录，再确认目录已被索引。若地址连接能听而 ID 连接失败，先检查 NAS 的 QuickConnect 状态，保留可用的本地配置。
 
+[Audio Station 帮助](https://kb.synology.cn/zh-cn/DSM/help/AudioStation/AudioStation2_desc)

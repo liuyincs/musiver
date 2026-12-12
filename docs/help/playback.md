@@ -1,22 +1,22 @@
 ---
-title: "Playback and background issues"
-sidebar_position: 3
+title: "Artwork loads but audio won’t play"
+sidebar_position: 2
 ---
 
-If browsing works but playback does not, test one known song before changing several settings.
+Artwork and audio load separately. Pick a familiar track, select local playback and watch whether the progress bar moves.
 
-1. Try another track. A single failure can be caused by that file or its format.
-2. Check the selected output device and its volume.
-3. Compare original quality with an available transcoded format. If only transcoding fails, inspect the server's transcoding configuration.
-4. If casting, switch to local playback. If local playback works, check whether the cast device can reach the audio address.
-5. Record the exact error and time if the problem persists.
+## The bar moves but there’s silence
 
-## Playback stops when the screen locks
+Check media volume and output, especially recently used headphones or speakers. Disconnect external devices and retry. If only casting is silent, check [speaker access to the server](../features/output.md).
 
-Check the system's battery and background restrictions for Musiver. On Android, vendor power-management settings can affect a background player. Also check whether your network changed from Wi-Fi to a metered connection and playback is waiting for confirmation.
+## Stuck at the start or buffering
 
-On Web, browser and tab lifecycle rules apply; use an installed client when you need native background behavior.
+1. Keep quality unchanged and play something from another album. If one file fails, try it in the server’s own player.
+2. Return to the original song and compare [original quality and a lower bitrate](../features/player.md#quality). If only transcoding fails, check the server transcoder. If original audio alone stalls, try home Wi-Fi.
+3. For offline failures, [check the local copy](downloads.md).
 
-## Wrong controls or missing lyrics
+## Playback stops when the screen locks {#background}
 
-For books that show music-style controls, check the [library type](../features/spoken-audio.md) settings. For missing or mismatched lyrics, use [lyric search](../features/lyrics.md). Attach these observations when [reporting a problem](feedback.md).
+Check the sleep timer first. With the screen on, switch between Wi-Fi and mobile data and look for a data confirmation prompt. If playback stops on an unchanged network, review background and battery restrictions for Musiver. On Web, browser tab suspension also matters.
+
+When [reporting](feedback.md), include progress bar behavior, quality, output and how long the device was locked.

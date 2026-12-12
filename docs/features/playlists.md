@@ -1,21 +1,34 @@
 ---
-title: "Playlists"
+title: "Create, export and import playlists"
 sidebar_position: 4
 ---
 
-## What it is
+Use the [queue](player.md) for tonight’s listening. To play the same set tomorrow, open the queue menu, choose **Save as Playlist** and give it a memorable name.
 
-Create and edit server playlists, and experimentally import or transfer playlists through Tag My Audio.
+## Build a commute mix
 
-![Playlist](/img/docs/features/iphone-playlist.png)
+1. Create a playlist called Commute under Playlists. Or open a track’s menu, choose **Add to Playlist** and select an existing list.
+2. Open Commute and check the order. With edit access you can reorder tracks, rename the list or remove entries. Check that you’re removing a playlist entry before confirming any deletion.
+3. If you can only play the list, check who owns it and whether your account can edit it. Editing your own server playlists is free.
+4. For subway rides, set up [automatic downloads](offline.md). Saving a playlist stores the selection and order only.
 
-## How to use
+## Why can’t I remove a song?
 
-1. Create a playlist from the playlists menu; add songs from a track’s action menu.
-2. Rename or reorder where the server allows edits.
-3. Use Save as Playlist from the queue when offered.
-4. Cross-server transfer currently uses Tag My Audio workflows.
+Look for a smart playlist badge. A list such as “Added in the last 30 days” gets its contents from server rules. Check the rule summary where available. To keep a fixed selection, add the tracks you want to an ordinary playlist.
 
-## Membership / platform
+## Choose an export format
 
-Playlist create/edit follows server permissions (not a membership feature by itself). TV / CarPlay do not offer file export. Cross-server transfer is available only through Tag My Audio and remains experimental.
+Go online on a phone or computer, open the playlist menu and choose **Export**. Use **TXT** to review titles and artists. Use **M3U** when another service can locate files by path. Check the first few lines in a text editor against the destination server. Neither format contains audio.
+
+## Import an M3U into Navidrome {#import}
+
+This feature appears in newer builds. Connect to Navidrome online. If you see **Import → From File** under Playlists, select a `.m3u` or `.m3u8` file. Use one **absolute path as seen by the server** per line.
+
+```text
+/music/Harbor/01 Dawn.flac
+/music/Harbor/02 Tide.flac
+```
+
+If your PC sees `D:\Music` but the server container mounts it at `/music`, use the container path. Compare imported and skipped counts. If zero tracks matched, check the paths and look for an empty playlist. If Musiver can’t locate the new list, refresh Playlists before retrying.
+
+For matching by title or transferring from another server, see the [Tag My Audio worksheet](../experimental/tag-my-audio.md).

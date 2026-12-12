@@ -1,25 +1,20 @@
 ---
-title: "Lyrics"
+title: "Match lyrics to the recording"
 sidebar_position: 3
 ---
 
-## What it is
+A live take might open with thirty seconds of applause. If the first line is already off, check which recording the lyrics belong to before adjusting the display.
 
-Lyrics can come from the file, the server, or a [custom API](../settings/custom-api.md). When timing is available, lyrics highlight word by word as the song plays. Musiver also supports immersive lyrics, plus desktop, floating, status bar, and picture-in-picture display modes, and built-in lyric search.
+## Choose a better match
 
-## How to use
+1. Open the full player from the playback bar and view lyrics. Musiver can read embedded lyrics, server lyrics and a configured [custom source](../settings/custom-api.md).
+2. Open **Lyrics Search** in the player menu. Search by title and artist. Add an album or version if results look alike.
+3. Preview the first line, then seek to the chorus and compare again. Apply the match once both line up. The selection stays on this device, so you may need to repeat it elsewhere.
 
-1. Open the full player to view lyrics when available.
-2. Use lyric search from the player menu; preview a candidate and apply it (saved locally).
-3. Adjust font and alignment in player Preferences → Lyrics.
-4. Enable platform overlays (notification, status bar, floating, PiP) where your client offers them.
+## Why doesn’t each word light up?
 
-![Lyrics view](/img/docs/features/iphone-lyrics.png)
+Plain text provides words alone. Line timestamps tell the player when to advance a line. Highlighting individual words requires timing for each word. Font settings and membership can’t supply missing timing data.
 
-![Lyric search](/img/docs/features/iphone-lyric-search.png)
+## Read outside the player
 
-![Lyrics settings](/img/docs/features/iphone-lyrics-settings.png)
-
-## Membership / platform
-
-Viewing and searching lyrics in the player, and player bar lyrics, are free. Immersive, notification, status bar, floating, and PiP lyrics require membership per [plans](../membership/plans.md).
+Adjust font and alignment in playback preferences under Lyrics. In-player lyrics, search and playback bar lyrics are free. Immersive lyrics, notification and status bar displays, floating windows and iPhone picture-in-picture require membership and system support. For computers see [desktop lyrics](../devices/desktop.md).

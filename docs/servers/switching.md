@@ -1,18 +1,18 @@
 ---
-title: "Switching servers and libraries"
+title: "Switch accounts or libraries"
 sidebar_position: 10
 ---
 
-Use the server selector to activate a saved server. Its account, available libraries, and content become the current browsing context. Connecting a second or additional server requires membership; follow the message shown in your client.
+Can’t find a book? Check the active library first. A search in Music can miss a title in Audiobooks even when you’re on the right server.
 
-## Choose a library
+## Change libraries under one account
 
-1. Open **Manage Server → Libraries → Library Configuration**.
-2. Under **Current Library**, choose a specific library or **All Libraries** when offered.
-3. Return to browsing and check that the expected albums or books appear.
+1. Open **Manage Server → Libraries → Library Configuration** and check **Current Library**.
+2. Choose a library. If you’re unsure where a title lives, try **All Libraries** when available and search again.
+3. Once you find the book, select its library alone and set its [library type](../features/spoken-audio.md) to Audiobook. Your music libraries keep their usual controls.
 
-Settings in server management are saved as you change them. During first setup, use **Enter** or **Get Started** after finishing configuration.
+All Libraries includes only libraries shared with the current account. If a whole library is missing, check access on the server.
 
-Selecting **All Libraries** stays within the active server. Search also follows the current server and library; it does not search every saved server.
+## Change servers
 
-For audiobooks, select a specific library before changing its [library type](../features/spoken-audio.md). If the expected library is missing, check the server account's permissions rather than adding the same server repeatedly.
+Select a saved entry in the server list and check its active library. Identical albums can have different favorites and playlists on each server. Keeping multiple accounts requires [membership](../membership/plans.md). To change just the address, [add a route](connections.md).

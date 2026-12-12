@@ -4,7 +4,7 @@
     "description": "The label for version current"
   },
   "sidebar.tutorialSidebar.category.What's new": {
-    "message": "What's new",
+    "message": "Updates and migration",
     "description": "The label for category What's new in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Membership": {
@@ -20,11 +20,11 @@
     "description": "The label for category Servers in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Features": {
-    "message": "Features",
+    "message": "Listening and playlists",
     "description": "The label for category Features in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Devices": {
-    "message": "Devices",
+    "message": "Device guides",
     "description": "The label for category Devices in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Settings": {
@@ -32,11 +32,11 @@
     "description": "The label for category Settings in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Help": {
-    "message": "Help",
+    "message": "Troubleshooting",
     "description": "The label for category Help in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Experimental": {
-    "message": "Experimental",
+    "message": "Early access",
     "description": "The label for category Experimental in sidebar tutorialSidebar"
   }
 }

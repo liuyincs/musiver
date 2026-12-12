@@ -3,20 +3,18 @@ title: "Navidrome 与 Subsonic"
 sidebar_position: 2
 ---
 
-此方式适用于 Navidrome，或提供 Subsonic API 的服务器。在“添加服务器”中选择对应类型。
+运行 Navidrome 时，直接选「Navidrome」。只有服务没有独立入口、但明确提供 Subsonic API 时，才选通用的「Subsonic」。这会影响音流能识别的功能，例如歌单导入。
 
-1. 填写服务器地址，确认 HTTP 或 HTTPS 协议、端口及必要的路径。
-2. 填写管理员提供的用户名和密码。
-3. 登录并检查可用的资料库。
-4. 进入资料库，播放一首歌曲，确认浏览和音频传输都能正常工作。
+## 地址填到哪里？
 
-请使用服务器基础地址，不要填写单首歌曲或管理页面的链接。如果服务部署在 `/music` 等子路径下，配置线路时需要保留该路径。
+如果网页播放器的地址是 `https://nas.example.com/music/app/#/album/42`，而管理员把服务挂在 `/music`，填写 `https://nas.example.com/music`。不用补上网页播放器的路径或单个 API 的地址。
 
-兼容程度取决于服务器实现的 API。不同 Subsonic 兼容服务的共享歌单、电台、文件夹等能力可能不同，缺少某个操作入口不一定表示连接失败。
+1. 在「添加服务器」选好类型，填入上述基础地址。
+2. 用服务端用户名和密码登录，验证后保存。打开「艺术家」，找一张专辑试听。
+3. 如果通用 Subsonic 能播放但没有电台、文件夹或共享歌单，先核对该服务实现了哪些功能。
 
-如果在家可用、外出不可用，请配置[内外网线路](connections.md)。
+## 带回已有歌单
 
-## 服务端准备
+在提供导入功能的音流版本中，连接 Navidrome 后可以[按路径导入 M3U](../features/playlists.md#import)。如果只看到导出，先检查添加时选的类型和当前应用版本。
 
-安装和管理服务器请参考官方说明：[Navidrome 安装说明](https://www.navidrome.org/docs/installation/)和 [Subsonic 安装说明](https://www.subsonic.org/pages/installation.jsp)。请按实际服务端版本选择相应教程。
-
+服务端安装参考 [Navidrome 安装说明](https://www.navidrome.org/docs/installation/) · [Subsonic 安装说明](https://www.subsonic.org/pages/installation.jsp)

@@ -1,13 +1,16 @@
 ---
-title: Daoliyu Music
+title: "Daoliyu Music"
 sidebar_position: 8
 ---
 
-Musiver supports **Daoliyu Music 1.0.6 or later**. Check that you can sign in to Daoliyu Music and browse your library there.
+Use **Daoliyu Music 1.0.6 or later**. Open the service in a browser on your listening device. If you see the NAS dashboard, look up the music app’s own port.
 
-1. Choose **Add Server → Daoliyu Music**.
-2. Enter your music server address. The default port is `42120`, for example `http://192.168.1.20:42120`. If you mapped a different port for the container, use the port your device connects to.
-3. Enter your Daoliyu username or sign-in email in the username field, then enter your password and sign in.
-4. Open a library and play an album. For audiobooks, select the corresponding [library](switching.md).
+## Find the service address
 
-If you can reach the NAS dashboard but cannot connect, verify that the address opens Daoliyu Music itself. If the credentials are rejected, try the same account in Daoliyu Music. See [connection help](../help/connection.md) for further checks.
+The default port is `42120`. For a NAS at `192.168.1.20` with the default mapping, try `http://192.168.1.20:42120`. If container port 42120 maps to host port 9000, use `http://192.168.1.20:9000` from your device.
+
+## Sign in and pick a library
+
+Choose **Add Server → Daoliyu Music** and enter the address you tested. The username field accepts a Daoliyu username or sign-in email. Enter your password and save. If authentication fails, test the same email in Daoliyu’s web player.
+
+Select the music library for songs. To resume a book, [switch to its library](switching.md) and check [resume settings](../features/spoken-audio.md).

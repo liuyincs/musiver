@@ -1,31 +1,20 @@
 ---
-title: "New vs old"
+title: "Find familiar StreamMusic features"
 sidebar_position: 2
 ---
 
-Comparison of StreamMusic (old) and Musiver (new).
+If you used Library Mode in StreamMusic, sign in and look up an album right away. Tasks that once depended on a full library sync now have separate entry points.
 
-![Architecture comparison](/img/docs/illustrations/architecture-old-vs-new.svg)
+| In StreamMusic | In Musiver |
+| --- | --- |
+| Wait for songs, albums and artists to sync | Browse online immediately. Offline listings can be metadata only, so [download audio](../features/offline.md) before leaving |
+| Use Library Mode for folders and duplicates | Browse folders on supported servers. In newer builds, review [possible duplicates on artist pages](../features/library.md) |
+| Configure a paid backup address | Use free [multiple routes](../servers/connections.md) for one server with automatic switching |
+| Enter a Plex password in the app | [Authorize in a browser](../servers/plex.md) and choose a Plex Home member |
+| Set long-audio preferences | Assign a [library type](../features/spoken-audio.md) for music, books or podcasts |
+| Rely on free automatic downloads | Both manual and automatic downloads require membership. Streaming cache can be cleared |
+| Scan to import old app data | [Migrate manually](migrate.md) across generations. Use [pairing](../devices/pairing.md) between supported Musiver apps |
 
-| Topic | StreamMusic (old) | Musiver (new) |
-| --- | --- | --- |
-| Tech | Flutter | Rust core + native clients (desktop/Web: Tauri + React) |
-| Platforms | Android, iOS, macOS, Windows | + tvOS, Linux, HarmonyOS, Web |
-| Servers | Subsonic/Navidrome, Emby, Jellyfin, Audio Station, Plex | + Audiobookshelf, fnOS Music, Daoliyu Music, Songloft; Tag My Audio (experimental) |
-| Sign-in | Password / OTP (Plex, Audio Station) | Password, API key, 2FA, Plex OAuth, Plex Home switch |
-| Network | Backup routes (member) | Multi-route auto switching (free), LAN discovery, HTTP proxy |
-| Sync / library mode | Library mode + direct mode | Direct mode only; library mode not implemented yet |
-| Lyrics | Display/edit + desktop/status/PiP overlays | Word-by-word, immersive, notification/floating, built-in search |
-| Sound | ReplayGain | Lossless/transcode tiers, equalizer, ReplayGain, format filters |
-| Spoken audio | Long-audio preference (member) | Audiobookshelf shelf, resume, speed memory, library types |
-| Playlists | Basic server playlists | Cross-server move only via Tag My Audio (experimental) |
-| Device migration | QR data sync | Cannot import old app config |
-| Membership | Lifetime buyout, 7 devices | Lifetime, 7 devices, includes future updates |
-| Free scope | Included auto-download, listen-and-save, QR sync, etc. | Browse library, stream all songs, one server |
-| Downloads | Manual download member; auto-download free | Manual and auto-download are membership |
-| DLNA | Membership | Membership |
-| Purchase | iOS App Store, Android Alipay | + Google Play, Huawei IAP, desktop Alipay; email / order restore |
+## What stays familiar?
 
-:::note Library mode
-The old app’s sync mode / library mode (full local mirror of songs/albums/artists for folder view and duplicate detection) is not yet implemented. Musiver currently uses direct mode: it reads the library online from your server.
-:::
+Sign in with the same server account to access server playlists and favorites. Sleep timers and playback bar lyrics are still available. Restore your lifetime membership for up to seven simultaneous devices. [Check benefits](../membership/plans.md).

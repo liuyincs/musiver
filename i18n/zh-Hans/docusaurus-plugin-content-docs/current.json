@@ -4,7 +4,7 @@
     "description": "The label for version current"
   },
   "sidebar.tutorialSidebar.category.What's new": {
-    "message": "新版本介绍",
+    "message": "新版与迁移",
     "description": "The label for category What's new in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Membership": {
@@ -20,11 +20,11 @@
     "description": "The label for category Servers in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Features": {
-    "message": "功能介绍",
+    "message": "听歌、听书与歌单",
     "description": "The label for category Features in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Devices": {
-    "message": "设备",
+    "message": "设备指南",
     "description": "The label for category Devices in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Settings": {
@@ -32,11 +32,11 @@
     "description": "The label for category Settings in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Help": {
-    "message": "帮助",
+    "message": "问题排查",
     "description": "The label for category Help in sidebar tutorialSidebar"
   },
   "sidebar.tutorialSidebar.category.Experimental": {
-    "message": "实验性功能",
+    "message": "邀请测试",
     "description": "The label for category Experimental in sidebar tutorialSidebar"
   }
 }

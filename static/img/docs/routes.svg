@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="286" viewBox="0 0 840 286" fill="none" font-family="system-ui, sans-serif">
+  <rect width="840" height="286" rx="26" fill="#eff4fa"/>
+  <defs>
+    <g id="phone" stroke="#183350" stroke-width="5">
+      <rect x="-25" y="-42" width="50" height="84" rx="10" fill="white"/>
+      <path d="M-7 31H7" stroke-linecap="round"/>
+      <path d="M-8 -17v29L13 -3z" stroke="none" fill="#245dbb"/>
+    </g>
+  </defs>
+  <use href="#phone" x="77" y="76"/>
+  <use href="#phone" x="77" y="211"/>
+  <g stroke-width="4" stroke-linecap="round">
+    <path d="M127 76h370q42 0 42 34t42 34h44" stroke="#245dbb"/>
+    <path d="M127 211h370q42 0 42-34t42-33h44" stroke="#12796d" stroke-dasharray="7 11"/>
+    <path d="M613 132l14 12-14 12" stroke="#183350"/>
+  </g>
+  <g fill="#183350" font-size="28" font-weight="600" text-anchor="middle">
+    <text x="307" y="55">Home Wi-Fi</text>
+    <text x="307" y="190">Remote access</text>
+    <text x="723" y="235">Server</text>
+  </g>
+  <g transform="translate(654 78)">
+    <rect width="138" height="118" rx="20" fill="#183350"/>
+    <g stroke="#a9c8ff" stroke-width="7" stroke-linecap="round">
+      <path d="M24 27h62M24 59h62M24 91h62"/>
+    </g>
+    <g fill="#ffcb75"><circle cx="111" cy="27" r="6"/><circle cx="111" cy="59" r="6"/><circle cx="111" cy="91" r="6"/></g>
+  </g>
+</svg>

@@ -1,36 +1,30 @@
 ---
-title: "Purchase and restore"
+title: "Buy, restore or request a refund"
 sidebar_position: 3
 ---
 
-## Price
+After reinstalling or changing devices, start with **Restore Purchase** on the membership screen. If you paid in StreamMusic, [check the email linked there](../whats-new/migrate.md) before paying again.
 
-- Reference price: ¥88 lifetime.
-- The amount shown at payment time prevails (stores / regions may differ).
+## First purchase
 
-## Where to buy
+Lifetime membership has a reference price of ¥88. Check the checkout amount for your store and region. [Review benefits](/pricing).
 
-| Platform | Channel |
+| Device or distribution | Payment method |
 | --- | --- |
-| iOS / macOS / tvOS | App Store (StoreKit) |
-| Android (China / direct) | Alipay |
-| Android (Play) | Google Play Billing |
-| HarmonyOS | Huawei IAP |
-| Windows / Linux desktop | Alipay |
-| Android TV | No in-app payment — buy on phone, then restore |
-| Web | No purchase UI |
+| iPhone, iPad, Mac, Apple TV | App Store |
+| Android direct in China, Windows, Linux | Alipay |
+| Google Play build | Google Play |
+| HarmonyOS | Huawei in-app purchases |
 
-![iOS membership page](/img/docs/membership/iphone-membership.png)
+On Android TV, buy on your phone and restore on the TV. Web has no checkout. After purchase, consider linking a long-term email address. **You can’t change it later.**
 
-## Restore
+## Restore with what you have
 
-Use Restore purchase in an installed client:
+- **Linked email.** Enter the address linked after purchase and request a verification code. This works well across platforms.
+- **Alipay receipt.** Open the payment in Alipay, copy its order number and choose order restoration in Musiver.
+- **Store purchase.** Sign in to the original store account. Restore the App Store, Google Play or Huawei purchase in the corresponding build.
 
-- Email verification code (bind email after purchase; binding cannot be changed — avoid temporary addresses)
-- Alipay order ID
-- Restore App Store, Google Play, or Huawei AppGallery purchases (same restore flow as Apple)
-
-Legacy StreamMusic members: bind email in the old app first, then restore by email in Musiver.
+Return to the membership screen to check the result. Musiver verifies membership online and may check on launch. See [restoration help](../help/membership.md) if benefits are missing.
 
 ## Refunds
 
@@ -45,7 +39,3 @@ Refunds for purchases made through these stores are handled by the store under i
 ### Alipay (Android direct / desktop)
 
 For membership bought with Alipay on Android (China / direct) or Windows / Linux desktop, contact the developer within 6 months at `aqzscn@qq.com` with the Alipay order number.
-
-## Online verification
-
-Membership uses online checks (randomly on launch). Keep the device able to reach the internet when possible.

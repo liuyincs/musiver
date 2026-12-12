@@ -3,21 +3,16 @@ title: "Emby and Jellyfin"
 sidebar_position: 4
 ---
 
-Choose **Emby** or **Jellyfin** to match your server. Musiver uses its audio libraries; it is not a video player for the server's movie or TV collection.
+If you usually watch movies with this account, check that a music library exists and the owner has shared it with you. Musiver lists audio content. Movies and TV shows won’t appear here.
 
-1. Open **Add Server** and choose your service.
-2. Enter the server address, including its port and base path where required.
-3. Sign in with an account on that server.
-4. Review the available audio libraries and select the one you want to use.
-5. Open an album and play a track.
+1. Choose the actual product, **Emby** or **Jellyfin**, under **Add Server**.
+2. Enter its service address. For a web player at `https://nas.example.com/jellyfin/web/` with a base path of `/jellyfin`, keep that path and drop `/web/`.
+3. Sign in with your media server account and save. Choose your music library under **Current Library** and play an album.
 
-If no library appears, check that the server has an audio library and that your account can access it. An account that can sign in is not necessarily allowed to see every library.
+## Keep books separate from music
 
-Music metadata and covers come from the server. Correct missing or incorrect server metadata there, then refresh the view in Musiver.
+[Select the book library](switching.md) and set its type to Audiobook. If songs and stories share a library, separate them on the server first so songs keep their music controls.
 
-If albums are visible but streaming fails, check [playback troubleshooting](../help/playback.md), including server transcoding and network access.
+If the web player also shows the wrong cover, correct the album on the server and refresh. If only playback fails, check [transcoding and output](../help/playback.md).
 
-## Server setup
-
-For server installation and administration, use the official guides: [Emby installation](https://emby.media/support/articles/Installation.html) and [Jellyfin installation](https://jellyfin.org/docs/general/installation/). Choose the instructions for your server version.
-
+[Emby installation](https://emby.media/support/articles/Installation.html) · [Jellyfin installation](https://jellyfin.org/docs/general/installation/)

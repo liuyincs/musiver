@@ -1,13 +1,14 @@
 ---
-title: "Android TV and Apple TV"
+title: "Listen on TV"
 sidebar_position: 3
 ---
 
-Musiver ships TV UIs for **Android TV** and **Apple TV (tvOS)**.
+Choose Android TV or Apple TV (tvOS) on the [download page](/download). The TV needs its own connection to the music server. A guest Wi-Fi network may isolate it from your NAS even when the phone works.
 
-1. Install from the [download page](/download).
-2. Add a server with the remote (QR / OAuth flows when shown).
-3. Browse and play; use focus navigation and Back to leave menus.
-4. Immersive lyrics can appear after idle time during lyric playback.
+## Type less with the remote
 
-Neither Android TV nor tvOS supports offline download or auto-download. Android TV has no in-app purchase UI — buy on a phone, then restore.
+1. Connect the phone and TV to the same LAN. If the TV offers **Import from Another Device**, [send the configuration](pairing.md) from a working Musiver app.
+2. Alternatively, select **Add Server** with the remote and enter your service address and account. If Plex shows an authorization QR code, open it on your phone, authorize and return to the TV to select a server.
+3. Pick a library. Move focus with the arrow keys, press Select to open an album and play, and use Back to leave menus. With timed lyrics and immersive lyrics available, leave the remote idle to enter the lyrics view.
+
+Both TV apps stream online without offline or automatic downloads. Android TV has no checkout. Buy on a phone and [restore membership](../membership/purchase-restore.md) on the TV.

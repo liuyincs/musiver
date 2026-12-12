@@ -1,20 +1,22 @@
 ---
-title: "Downloads and offline"
+title: "Prepare music for offline listening"
 sidebar_position: 5
 ---
 
-## What it is
+A song you played at home might keep going for a while outside. That audio could be in the streaming cache. For a whole album on a flight, **download it and test it offline** before you leave.
 
-Manual downloads, auto-download rules, and stream cache for browsing previously cached items offline. The Web client cannot download — use the app or desktop client.
+## Pack one album
 
-![Download manager](/img/docs/features/iphone-downloads.png)
+1. Connect to Wi-Fi, open the album and choose **Download** from the album or track menu. If you only see track actions, select tracks individually or use multi-select.
+2. Open download management and wait for completion. Check the last few tracks for paused or failed tasks. Newer builds let you resume individual tracks or reduce the number of simultaneous downloads.
+3. Turn off Wi-Fi and mobile data. Play the first track from Downloads, then seek into the middle of the last one. Once both work, reconnect.
 
-## How to use
+## Keep up with a changing playlist
 
-1. Choose Download on a track; watch progress in Downloads (pause / retry / clean on desktop).
-2. Configure Auto Download (favorites, playlists, quality, network policy) on supported clients.
-3. Download tracks before you travel: clearing cache can remove stream cache, but downloads stay.
+In settings, open **Auto Download**, pick Favorites or specific playlists and choose download quality and permitted background networks. Add a song to the playlist and look for a new task. With **Unmetered only**, tasks wait on networks the device marks as metered, even on some Wi-Fi hotspots.
 
-## Membership / platform
+## What can I clear?
 
-Offline download and auto-download require membership. tvOS and Android TV do not support offline download or auto-download. Web has no offline downloads.
+Streaming cache holds temporary copies you can fetch again. Clearing it leaves completed downloads intact. To free more space, remove finished albums in download management. Leave the originals in your server library.
+
+Manual and automatic downloads require membership. Web, Android TV and Apple TV have no offline downloads. [Troubleshoot a stalled task](../help/downloads.md).
