@@ -17,7 +17,8 @@ Windows and Linux use a cross-platform Tauri implementation; all other clients a
 
 ## Supported servers
 
-- Music: Navidrome, Subsonic, Synology Audio Station
+- Music: Navidrome, Subsonic, [Synology Audio Station](servers/audio-station.md)
+- More music servers: [fnOS Music](servers/fnos-music.md), [Daoliyu Music](servers/daoliyu.md), [Songloft](servers/songloft.md)
 - Media: Emby, Jellyfin, Plex
 - Spoken audio: Audiobookshelf
 - Experimental: Tag My Audio

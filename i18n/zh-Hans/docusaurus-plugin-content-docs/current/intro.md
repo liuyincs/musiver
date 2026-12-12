@@ -17,7 +17,8 @@ Windows 与 Linux 采用 Tauri 跨平台方案，其余端均为原生实现。
 
 ## 支持的服务器
 
-- 音乐：Navidrome、Subsonic、群晖 Audio Station
+- 音乐：Navidrome、Subsonic、[群晖 Audio Station](servers/audio-station.md)
+- 更多音乐服务：[飞牛音乐](servers/fnos-music.md)、[道理鱼音乐](servers/daoliyu.md)、[Songloft（松阁）](servers/songloft.md)
 - 多媒体：Emby、Jellyfin、Plex
 - 有声书：Audiobookshelf
 - 实验性：Tag My Audio

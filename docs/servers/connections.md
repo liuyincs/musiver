@@ -1,6 +1,6 @@
 ---
 title: "Local and remote connections"
-sidebar_position: 8
+sidebar_position: 11
 ---
 
 Save multiple routes when the same server has different addresses at home and away. A route must lead to the same server and account, not a different music server.

@@ -20,5 +20,8 @@ sidebar_position: 1
 - [Emby 与 Jellyfin](emby-jellyfin.md)
 - [Plex](plex.md)
 - [Audiobookshelf](audiobookshelf.md)
+- [飞牛音乐](fnos-music.md)
+- [道理鱼音乐](daoliyu.md)
+- [Songloft（松阁）](songloft.md)
 
 同一服务器的不同访问地址用[多线路](connections.md)管理；不同服务器或账号用[服务器切换](switching.md)管理。Tag My Audio 属于[邀请测试功能](../experimental/tag-my-audio.md)。

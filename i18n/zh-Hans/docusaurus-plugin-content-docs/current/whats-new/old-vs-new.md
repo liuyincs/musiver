@@ -11,7 +11,7 @@ sidebar_position: 2
 | --- | --- | --- |
 | 技术 | Flutter | Rust 核心 + 各端原生（桌面 / Web：Tauri + React） |
 | 平台 | Android、iOS、macOS、Windows | + tvOS、Linux、鸿蒙、Web |
-| 服务器 | Subsonic/Navidrome、Emby、Jellyfin、Audio Station、Plex | + Audiobookshelf；Tag My Audio（实验） |
+| 服务器 | Subsonic/Navidrome、Emby、Jellyfin、Audio Station、Plex | + Audiobookshelf、飞牛音乐、道理鱼音乐、Songloft（松阁）；Tag My Audio（实验） |
 | 登录 | 密码 / OTP（Plex、Audio Station） | 密码、API 密钥、双因素、Plex OAuth、Plex Home 切换 |
 | 网络 | 备用线路（会员） | 多线路自动切换（免费）、局域网发现、HTTP 代理 |
 | 同步 / 媒体库模式 | 媒体库模式 + 直连模式 | 目前只有直连；媒体库模式尚未实现 |

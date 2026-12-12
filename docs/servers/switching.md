@@ -1,6 +1,6 @@
 ---
 title: "Switching servers and libraries"
-sidebar_position: 7
+sidebar_position: 10
 ---
 
 Use the server selector to activate a saved server. Its account, available libraries, and content become the current browsing context. Connecting a second or additional server requires membership; follow the message shown in your client.

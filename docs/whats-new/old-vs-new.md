@@ -11,7 +11,7 @@ Comparison of StreamMusic (old) and Musiver (new).
 | --- | --- | --- |
 | Tech | Flutter | Rust core + native clients (desktop/Web: Tauri + React) |
 | Platforms | Android, iOS, macOS, Windows | + tvOS, Linux, HarmonyOS, Web |
-| Servers | Subsonic/Navidrome, Emby, Jellyfin, Audio Station, Plex | + Audiobookshelf; Tag My Audio (experimental) |
+| Servers | Subsonic/Navidrome, Emby, Jellyfin, Audio Station, Plex | + Audiobookshelf, fnOS Music, Daoliyu Music, Songloft; Tag My Audio (experimental) |
 | Sign-in | Password / OTP (Plex, Audio Station) | Password, API key, 2FA, Plex OAuth, Plex Home switch |
 | Network | Backup routes (member) | Multi-route auto switching (free), LAN discovery, HTTP proxy |
 | Sync / library mode | Library mode + direct mode | Direct mode only; library mode not implemented yet |

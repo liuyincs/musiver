@@ -20,5 +20,8 @@ These terms describe different parts of your setup:
 - [Emby and Jellyfin](emby-jellyfin.md)
 - [Plex](plex.md)
 - [Audiobookshelf](audiobookshelf.md)
+- [fnOS Music](fnos-music.md)
+- [Daoliyu Music](daoliyu.md)
+- [Songloft](songloft.md)
 
 Use [multiple connections](connections.md) for different routes to the same server. Use [server switching](switching.md) for separate servers or accounts. Tag My Audio is an [invitation-only preview](../experimental/tag-my-audio.md).
