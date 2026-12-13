@@ -2587,5 +2587,59 @@
   },
   "homepage.services.invite": {
     "message": "邀请测试"
+  },
+  "download.release.beta.2_0_2_build_35.59bda3f8ee98128d": {
+    "message": "可在应用内查看已提交的反馈和回复，并在原对话中继续留言。"
+  },
+  "download.release.beta.2_0_2_build_35.4f5e7f17533e1da4": {
+    "message": "专辑列表会在本机记住你上次选择的排序方式。"
+  },
+  "download.release.beta.2_0_2_build_35.42e93b9bb77d8a73": {
+    "message": "长音频跳过片头片尾现为会员功能，可通过两条刻度滑轨分别调整跳过时长。"
+  },
+  "download.release.beta.2_0_2_build_35.d7439bee24773bcb": {
+    "message": "连接 Navidrome 时，选择原始音质会明确请求原文件，避免服务器仍按默认设置转码。"
+  },
+  "download.release.beta.2_0_2_build_35.b878a6801d9a9e68": {
+    "message": "下载新歌曲时，不再因应用内的容量限制自动清理已下载的歌曲。"
+  },
+  "download.release.beta.2_0_2_build_35.42e1eb95ac3ebc90": {
+    "message": "界面语言新增日语。"
+  },
+  "download.release.beta.2_0_2_build_35.546c2801d4e1c4bc": {
+    "message": "可从首页的歌单菜单进入批量删除页面，一次选择多个歌单。"
+  },
+  "download.release.beta.harmonyAvailability": {
+    "message": "此链接打开鸿蒙测试群组，可安装版本以华为应用市场显示为准。"
+  },
+  "download.release.beta.2_0_2_build_35.e98c26642007e4bd": {
+    "message": "修复部分 AAC 转码音频的时长显示和拖动定位异常。"
+  },
+  "download.release.beta.2_0_2_build_35.bc51e9e65d79e1c9": {
+    "message": "同一列表中的曲目会按窗口宽度统一切换布局，避免行与行之间错位。"
+  },
+  "download.release.beta.2_0_2_build_35.43385991f0be5fed": {
+    "message": "修复部分带主屏幕按钮的 iPhone 上迷你播放栏与底部标签栏重叠的问题。"
+  },
+  "download.release.beta.2_0_2_build_35.a46e5d2bbe2d3b05": {
+    "message": "重新安排电视端页面，设置页改为左右两栏，方便用遥控器浏览。"
+  },
+  "download.release.beta.2_0_2_build_35.d440a8ababd8c68e": {
+    "message": "新增任务栏歌词，可调整最大宽度、显示封面，鼠标悬停时可控制播放。"
+  },
+  "download.release.beta.2_0_2_build_35.9dc181083af047b3": {
+    "message": "修复桌面歌词窗口最小化后无法再次显示的问题。"
+  },
+  "download.release.beta.2_0_2_build_35.a828d1db82af60f9": {
+    "message": "修复暂停期间蓝牙耳机断开并重连后，继续播放可能无声的问题。"
+  },
+  "download.release.beta.2_0_2_build_35.66dd231befc8120d": {
+    "message": "修复歌曲开头的一小段音频未应用回放增益的问题。"
+  },
+  "download.release.beta.2_0_2_build_35.ce52652f0e2a2a8e": {
+    "message": "缩小播放窗口时，收藏按钮不再遮挡歌曲信息。"
+  },
+  "download.release.beta.2_0_2_build_35.d9747b8346b44840": {
+    "message": "修复网页版播放 Audiobookshelf 有声书时同步进度可能导致崩溃的问题。"
   }
 }

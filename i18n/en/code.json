@@ -2587,5 +2587,59 @@
   },
   "homepage.services.invite": {
     "message": "Invite only"
+  },
+  "download.release.beta.2_0_2_build_35.59bda3f8ee98128d": {
+    "message": "View your feedback and replies in the app, and follow up in the same conversation."
+  },
+  "download.release.beta.2_0_2_build_35.4f5e7f17533e1da4": {
+    "message": "Album lists now remember your preferred sort order on this device."
+  },
+  "download.release.beta.2_0_2_build_35.42e93b9bb77d8a73": {
+    "message": "Intro and outro skipping for long-form audio is now a member feature. Set each duration with its own slider."
+  },
+  "download.release.beta.2_0_2_build_35.d7439bee24773bcb": {
+    "message": "When you select original quality, Musiver explicitly requests the original file from Navidrome to avoid default transcoding."
+  },
+  "download.release.beta.2_0_2_build_35.b878a6801d9a9e68": {
+    "message": "Downloading new tracks no longer removes older downloads to meet an in-app storage limit."
+  },
+  "download.release.beta.2_0_2_build_35.42e1eb95ac3ebc90": {
+    "message": "Japanese is now available as an interface language."
+  },
+  "download.release.beta.2_0_2_build_35.546c2801d4e1c4bc": {
+    "message": "Select multiple playlists to delete at once from the Playlists menu on the home screen."
+  },
+  "download.release.beta.harmonyAvailability": {
+    "message": "This link opens the HarmonyOS beta group. Check AppGallery for the version available to install."
+  },
+  "download.release.beta.2_0_2_build_35.e98c26642007e4bd": {
+    "message": "Fixed incorrect durations and seeking for some transcoded AAC streams."
+  },
+  "download.release.beta.2_0_2_build_35.bc51e9e65d79e1c9": {
+    "message": "Track rows now switch layouts together as the window resizes, keeping columns aligned."
+  },
+  "download.release.beta.2_0_2_build_35.43385991f0be5fed": {
+    "message": "Fixed an overlap between the mini player and tab bar on some iPhones with a Home button."
+  },
+  "download.release.beta.2_0_2_build_35.a46e5d2bbe2d3b05": {
+    "message": "The redesigned two-column settings screen is easier to browse with the remote."
+  },
+  "download.release.beta.2_0_2_build_35.d440a8ababd8c68e": {
+    "message": "Show lyrics and artwork on the taskbar, set a maximum width, and hover to access playback controls."
+  },
+  "download.release.beta.2_0_2_build_35.9dc181083af047b3": {
+    "message": "Fixed an issue that prevented desktop lyrics from reopening after the window was minimized."
+  },
+  "download.release.beta.2_0_2_build_35.a828d1db82af60f9": {
+    "message": "Fixed silent playback after Bluetooth headphones disconnected and reconnected while playback was paused."
+  },
+  "download.release.beta.2_0_2_build_35.66dd231befc8120d": {
+    "message": "ReplayGain now applies from the start of a track."
+  },
+  "download.release.beta.2_0_2_build_35.ce52652f0e2a2a8e": {
+    "message": "The favorite button no longer overlaps track details in smaller player windows."
+  },
+  "download.release.beta.2_0_2_build_35.d9747b8346b44840": {
+    "message": "Fixed a crash when syncing playback progress for Audiobookshelf titles on the web."
   }
 }
