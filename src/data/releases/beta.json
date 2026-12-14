@@ -1,8 +1,20 @@
 {
   "channel": "beta",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "platforms": {
     "android": [
+      {
+        "version": "2.0.2-build.36",
+        "date": "2026-12-14",
+        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.36/musiver-2.0.2-build.36-cn-release.apk",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_36.07191d260e800840",
+          "download.release.beta.2_0_2_build_36.03d66dd08835c1ca",
+          "download.release.beta.2_0_2_build_36.428821350e969149",
+          "download.release.beta.2_0_2_build_36.9dd198e5fff6c45d",
+          "download.release.beta.2_0_2_build_36.a8e2451c1d4a30de"
+        ]
+      },
       {
         "version": "2.0.2-build.35",
         "date": "2026-12-13",
@@ -361,6 +373,17 @@
     ],
     "harmony": [
       {
+        "version": "2.0.2-build.36",
+        "date": "2026-12-14",
+        "downloadUrl": "https://appgallery.huawei.com/apptest/2q6RxFIYijm",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_36.9dd198e5fff6c45d",
+          "download.release.beta.2_0_2_build_36.04f6a016380a06bb",
+          "download.release.beta.2_0_2_build_36.4d93045a1371a193",
+          "download.release.beta.harmonyAvailability"
+        ]
+      },
+      {
         "version": "2.0.2-build.35",
         "date": "2026-12-13",
         "downloadUrl": "https://appgallery.huawei.com/apptest/2q6RxFIYijm",
@@ -632,6 +655,17 @@
       }
     ],
     "apple": [
+      {
+        "version": "2.0.2-build.36",
+        "date": "2026-12-14",
+        "downloadUrl": "",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_36.ac3b91360a0bd843",
+          "download.release.beta.2_0_2_build_36.b5f90a96e680140d",
+          "download.release.beta.2_0_2_build_36.cd18b496cf548152",
+          "download.release.beta.2_0_2_build_36.42e1eb95ac3ebc90"
+        ]
+      },
       {
         "version": "2.0.2-build.35",
         "date": "2026-12-13",
@@ -1021,6 +1055,18 @@
     ],
     "windows": [
       {
+        "version": "2.0.2-build.36",
+        "date": "2026-12-14",
+        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.36/musiver-2.0.2-build.36-x64-setup.exe",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_36.9dd198e5fff6c45d",
+          "download.release.beta.2_0_2_build_36.4c3280c17f9d982c",
+          "download.release.beta.2_0_2_build_36.66802ceb38b29439",
+          "download.release.beta.2_0_2_build_36.de6023491adad8d3",
+          "download.release.beta.2_0_2_build_36.acd928eaf94c093d"
+        ]
+      },
+      {
         "version": "2.0.2-build.35",
         "date": "2026-12-13",
         "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.35/musiver-2.0.2-build.35-x64-setup.exe",
@@ -1359,6 +1405,17 @@
     ],
     "linux": [
       {
+        "version": "2.0.2-build.36",
+        "date": "2026-12-14",
+        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.36/musiver-2.0.2-build.36-linux-x86_64.AppImage",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_36.9dd198e5fff6c45d",
+          "download.release.beta.2_0_2_build_36.4c3280c17f9d982c",
+          "download.release.beta.2_0_2_build_36.de6023491adad8d3",
+          "download.release.beta.2_0_2_build_36.acd928eaf94c093d"
+        ]
+      },
+      {
         "version": "2.0.2-build.35",
         "date": "2026-12-13",
         "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.35/musiver-2.0.2-build.35-linux-x86_64.AppImage",
@@ -1448,6 +1505,17 @@
       }
     ],
     "web": [
+      {
+        "version": "2.0.2-build.36",
+        "date": "2026-12-14",
+        "downloadUrl": "https://web.musiver.cn",
+        "changelogI18nKeys": [
+          "download.release.beta.2_0_2_build_36.9dd198e5fff6c45d",
+          "download.release.beta.2_0_2_build_36.4c3280c17f9d982c",
+          "download.release.beta.2_0_2_build_36.de6023491adad8d3",
+          "download.release.beta.2_0_2_build_36.acd928eaf94c093d"
+        ]
+      },
       {
         "version": "2.0.2-build.35",
         "date": "2026-12-13",

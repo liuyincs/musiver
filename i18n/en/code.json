@@ -2641,5 +2641,50 @@
   },
   "download.release.beta.2_0_2_build_35.d9747b8346b44840": {
     "message": "Fixed a crash when syncing playback progress for Audiobookshelf titles on the web."
+  },
+  "download.release.beta.2_0_2_build_36.07191d260e800840": {
+    "message": "Lyrics and progress now pause with the audio during buffering and resume from the same position."
+  },
+  "download.release.beta.2_0_2_build_36.03d66dd08835c1ca": {
+    "message": "You can trust a self-signed certificate for an individual manual connection. Certificate errors are no longer reported as unreachable ports."
+  },
+  "download.release.beta.2_0_2_build_36.428821350e969149": {
+    "message": "If server sign-in fails, you can send feedback with redacted logs from the error screen."
+  },
+  "download.release.beta.2_0_2_build_36.9dd198e5fff6c45d": {
+    "message": "The app is now available in Swedish."
+  },
+  "download.release.beta.2_0_2_build_36.a8e2451c1d4a30de": {
+    "message": "Android TV now has improved Home and artist layouts and a two-column Settings screen."
+  },
+  "download.release.beta.2_0_2_build_36.04f6a016380a06bb": {
+    "message": "Choose whether to allow untrusted certificates for each server connection. PFX import errors now explain what went wrong."
+  },
+  "download.release.beta.2_0_2_build_36.4d93045a1371a193": {
+    "message": "Faster cold starts and smoother playback screens."
+  },
+  "download.release.beta.2_0_2_build_36.ac3b91360a0bd843": {
+    "message": "Name filters now wait for you to submit the full query, making Chinese and multiword searches easier."
+  },
+  "download.release.beta.2_0_2_build_36.b5f90a96e680140d": {
+    "message": "Playback progress no longer runs past the end of a track."
+  },
+  "download.release.beta.2_0_2_build_36.cd18b496cf548152": {
+    "message": "A mini player is now available on Macs with a Touch Bar."
+  },
+  "download.release.beta.2_0_2_build_36.42e1eb95ac3ebc90": {
+    "message": "The app now supports Japanese and can follow your system language."
+  },
+  "download.release.beta.2_0_2_build_36.4c3280c17f9d982c": {
+    "message": "The app is now available in Italian."
+  },
+  "download.release.beta.2_0_2_build_36.66802ceb38b29439": {
+    "message": "Reduced the wait when opening the app."
+  },
+  "download.release.beta.2_0_2_build_36.de6023491adad8d3": {
+    "message": "Smoother backgrounds, artwork and lyrics on the playback screen."
+  },
+  "download.release.beta.2_0_2_build_36.acd928eaf94c093d": {
+    "message": "Playlists you created in FN Music now appear in the sidebar."
   }
 }

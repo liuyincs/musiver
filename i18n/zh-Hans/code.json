@@ -2641,5 +2641,50 @@
   },
   "download.release.beta.2_0_2_build_35.d9747b8346b44840": {
     "message": "修复网页版播放 Audiobookshelf 有声书时同步进度可能导致崩溃的问题。"
+  },
+  "download.release.beta.2_0_2_build_36.07191d260e800840": {
+    "message": "网络缓冲时，歌词和进度会随声音一起暂停，恢复后从中断处继续播放。"
+  },
+  "download.release.beta.2_0_2_build_36.03d66dd08835c1ca": {
+    "message": "手动添加服务器线路时，可单独信任自签名证书。证书错误不再误报为端口不通。"
+  },
+  "download.release.beta.2_0_2_build_36.428821350e969149": {
+    "message": "登录服务器失败时，可直接提交反馈并附上脱敏日志。"
+  },
+  "download.release.beta.2_0_2_build_36.9dd198e5fff6c45d": {
+    "message": "新增瑞典语界面。"
+  },
+  "download.release.beta.2_0_2_build_36.a8e2451c1d4a30de": {
+    "message": "优化 Android TV 首页和艺术家详情排版，设置页改用双栏布局。"
+  },
+  "download.release.beta.2_0_2_build_36.04f6a016380a06bb": {
+    "message": "可按服务器线路选择是否允许不受信任的证书。导入 PFX 证书失败时会提示具体原因。"
+  },
+  "download.release.beta.2_0_2_build_36.4d93045a1371a193": {
+    "message": "缩短冷启动等待时间，减少播放页卡顿。"
+  },
+  "download.release.beta.2_0_2_build_36.ac3b91360a0bd843": {
+    "message": "按名称筛选时，输入完整名称后再提交查询，方便输入中文和多个单词。"
+  },
+  "download.release.beta.2_0_2_build_36.b5f90a96e680140d": {
+    "message": "修复曲尾播放进度可能超过歌曲时长的问题。"
+  },
+  "download.release.beta.2_0_2_build_36.cd18b496cf548152": {
+    "message": "配备触控栏的 Mac 可在触控栏上使用迷你播放器。"
+  },
+  "download.release.beta.2_0_2_build_36.42e1eb95ac3ebc90": {
+    "message": "新增日语界面，可跟随系统语言。"
+  },
+  "download.release.beta.2_0_2_build_36.4c3280c17f9d982c": {
+    "message": "新增意大利语界面。"
+  },
+  "download.release.beta.2_0_2_build_36.66802ceb38b29439": {
+    "message": "缩短应用启动时的等待时间。"
+  },
+  "download.release.beta.2_0_2_build_36.de6023491adad8d3": {
+    "message": "优化播放页的背景、封面和歌词显示，减少卡顿。"
+  },
+  "download.release.beta.2_0_2_build_36.acd928eaf94c093d": {
+    "message": "修复侧栏不显示飞牛音乐自建歌单的问题。"
   }
 }
