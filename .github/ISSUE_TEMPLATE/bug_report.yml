@@ -20,12 +20,14 @@ body:
       description: Select all that apply / 可多选
       options:
         - label: Android
-        - label: Android TV
         - label: iOS
         - label: HarmonyOS
+        - label: watchOS
         - label: macOS
-        - label: Apple TV
         - label: Windows
+        - label: Linux
+        - label: Android TV
+        - label: Apple TV
         - label: Web
     validations:
       required: true
