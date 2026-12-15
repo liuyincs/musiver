@@ -63,6 +63,10 @@ body:
         - label: Emby
         - label: Audio Station
         - label: Audiobookshelf
+        - label: Tag My Audio
+        - label: fnOS Music / 飞牛音乐
+        - label: Daoliyu Music / 道理鱼音乐
+        - label: Songloft
     validations:
       required: false
 
