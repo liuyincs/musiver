@@ -4,7 +4,7 @@ import Link from "@docusaurus/Link";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import useBaseUrl from "@docusaurus/useBaseUrl";
 import Translate, { translate } from "@docusaurus/Translate";
-import { FiDownload, FiPlay, FiPause, FiBookOpen, FiMonitor, FiWifi, FiMusic, FiArrowRight } from "react-icons/fi";
+import { FiDownload, FiPlay, FiPause, FiBookOpen, FiMonitor, FiWifi, FiMusic, FiRadio, FiMoon, FiWatch, FiArrowRight } from "react-icons/fi";
 import s from "./index.module.css";
 
 const services = [
@@ -55,18 +55,37 @@ function ServerGuides() {
     const row = viewport.current;
     if (!row || !visible || reduced || manual || hovered || focused) return;
     let frame: number;
+    let resume: number | undefined;
     let last = performance.now();
     let offset = row.scrollLeft;
+    let width = row.scrollWidth / 2;
+    const resize = new ResizeObserver(() => { width = row.scrollWidth / 2; });
+    resize.observe(row.firstElementChild!);
     const advance = (time: number) => {
       // Keep subpixel progress even when scrollLeft rounds to whole pixels.
-      const width = row.scrollWidth / 2;
-      offset = (offset + Math.min(time - last, 64) * 0.036) % width;
+      if (width > 0) offset = (offset + Math.min(time - last, 64) * 0.036) % width;
       row.scrollLeft = offset;
       last = time;
       frame = requestAnimationFrame(advance);
     };
+    // Leave the compositor free to scroll the page without moving the strip too.
+    const pauseForPageScroll = () => {
+      cancelAnimationFrame(frame);
+      window.clearTimeout(resume);
+      resume = window.setTimeout(() => {
+        offset = row.scrollLeft;
+        last = performance.now();
+        frame = requestAnimationFrame(advance);
+      }, 180);
+    };
+    window.addEventListener("scroll", pauseForPageScroll, { passive: true });
     frame = requestAnimationFrame(advance);
-    return () => cancelAnimationFrame(frame);
+    return () => {
+      window.removeEventListener("scroll", pauseForPageScroll);
+      window.clearTimeout(resume);
+      cancelAnimationFrame(frame);
+      resize.disconnect();
+    };
   }, [visible, reduced, manual, hovered, focused]);
 
   const images = useBaseUrl("/img/servers");
@@ -115,12 +134,12 @@ const features = [
     Icon: FiMonitor,
     title: translate({
       id: "homepage.features.crossPlatform.title",
-      message: "Nine platforms, one library",
+      message: "Ten platforms, one library",
     }),
     desc: translate({
       id: "homepage.features.crossPlatform.desc",
       message:
-        "iOS, Android, Android TV, macOS, tvOS, Windows, Linux, HarmonyOS and Web. Switch devices and it's still your library.",
+        "iOS, Android, HarmonyOS, macOS, Windows, Linux, Android TV, tvOS, watchOS and Web. From your wrist to your living room, it’s the same library.",
     }),
   },
   {
@@ -175,6 +194,45 @@ const tour = [
     desc: translate({
       id: "homepage.tour.lyrics.desc",
       message: "Search for missing lyrics in the player, preview a match and adjust the type size and alignment.",
+    }),
+  },
+];
+
+const listeningScenes = [
+  {
+    Icon: FiWatch,
+    path: "/docs/devices/watch",
+    title: translate({ id: "homepage.scenes.watch.title", message: "Start your run with Apple Watch" }),
+    desc: translate({
+      id: "homepage.scenes.watch.desc",
+      message: "Leave your phone at home. If your watch can reach your server over Wi-Fi or cellular, you can stream music straight from your library.",
+    }),
+  },
+  {
+    Icon: FiDownload,
+    path: "/docs/features/offline",
+    title: translate({ id: "homepage.scenes.offline.title", message: "Take an album on your commute" }),
+    desc: translate({
+      id: "homepage.scenes.offline.desc",
+      message: "Download an album before you leave. Even underground, find it in your library and play the tracks saved on your device.",
+    }),
+  },
+  {
+    Icon: FiRadio,
+    path: "/docs/features/player",
+    title: translate({ id: "homepage.scenes.discover.title", message: "Keep the music going at work" }),
+    desc: translate({
+      id: "homepage.scenes.discover.desc",
+      message: "On supported servers, members can turn on autoplay to hear similar tracks from their library when the queue ends.",
+    }),
+  },
+  {
+    Icon: FiMoon,
+    path: "/docs/features/spoken-audio",
+    title: translate({ id: "homepage.scenes.sleep.title", message: "Wind down with a book or podcast" }),
+    desc: translate({
+      id: "homepage.scenes.sleep.desc",
+      message: "Pick up where you left off and set a sleep timer. Members can skip intros and outros for a whole book or just one episode.",
     }),
   },
 ];
@@ -252,6 +310,7 @@ export default function Home(): ReactNode {
         <ServerGuides />
         <section className={s.features}>
           <img src={useBaseUrl("/img/devices/musiver-devices.png")}
+            width="1600" height="1200" decoding="async"
             alt={translate({ id: "homepage.devices.image.alt", message: "Musiver devices preview" })} />
           <div>
             <h2><Translate id="homepage.features.title">Why Musiver</Translate></h2>
@@ -270,12 +329,26 @@ export default function Home(): ReactNode {
               <article key={image}>
                 <Link to={path}>
                   <div className={s.preview}>
-                    <img src={`${screenshots}/iphone-${image}.png`} alt="" loading="lazy" />
+                    <img src={`${screenshots}/iphone-${image}.png`} alt="" loading="lazy" decoding="async" />
                   </div>
                   <h3>{title}</h3>
                 </Link>
                 <p>{desc}</p>
               </article>
+            ))}
+          </div>
+        </section>
+        <section className={s.scenes} aria-labelledby="listening-scenes">
+          <div className={s.sceneCover}>
+            <h2 id="listening-scenes"><Translate id="homepage.scenes.title">From morning to night</Translate></h2>
+          </div>
+          <div>
+            {listeningScenes.map(({ Icon, path, title, desc }) => (
+              <Link key={path} to={path} className={s.scene}>
+                <Icon aria-hidden="true" />
+                <div><h3>{title}</h3><p>{desc}</p></div>
+                <FiArrowRight aria-hidden="true" />
+              </Link>
             ))}
           </div>
         </section>

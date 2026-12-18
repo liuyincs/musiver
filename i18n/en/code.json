@@ -1,9 +1,9 @@
 {
   "homepage.features.crossPlatform.title": {
-    "message": "Nine platforms, one library"
+    "message": "Ten platforms, one library"
   },
   "homepage.features.crossPlatform.desc": {
-    "message": "iOS, Android, Android TV, macOS, tvOS, Windows, Linux, HarmonyOS and Web. Switch devices and it's still your library."
+    "message": "iOS, Android, HarmonyOS, macOS, Windows, Linux, Android TV, tvOS, watchOS and Web. From your wrist to your living room, it’s the same library."
   },
   "homepage.features.multiSource.title": {
     "message": "Home or away, it switches for you"
@@ -508,6 +508,36 @@
   },
   "download.release.stable.upcoming": {
     "message": "A brand-new version is coming soon!"
+  },
+  "download.release.stable.2_0_2.common.autoplay": {
+    "message": "On servers that support similar tracks, members can turn on autoplay to keep listening when the queue ends."
+  },
+  "download.release.stable.2_0_2.common.offline": {
+    "message": "Browse locally saved album and playlist details offline and play tracks stored on this device."
+  },
+  "download.release.stable.2_0_2.common.pairing": {
+    "message": "Pair devices on the same local network to transfer selected server settings and membership."
+  },
+  "download.release.stable.2_0_2.common.library": {
+    "message": "Members can review possible duplicates on an artist’s page. Navidrome users can also import and export M3U playlists."
+  },
+  "download.release.stable.2_0_2.common.spoken": {
+    "message": "Members can set intro and outro skips for an entire audiobook and override them for individual episodes."
+  },
+  "download.release.stable.2_0_2.common.servers": {
+    "message": "Added support for Daoliyu Music and Songloft servers."
+  },
+  "download.release.stable.2_0_2.apple.watch": {
+    "message": "Where the watch app is available, Apple Watch can import settings from a paired iPhone or connect to a server and play music independently."
+  },
+  "download.release.stable.2_0_2.windows.lyrics": {
+    "message": "See lyrics and cover art on the Windows taskbar. Hover to access playback controls."
+  },
+  "download.release.stable.2_0_2.desktop.output": {
+    "message": "Switch audio output devices from the volume menu in the playback bar."
+  },
+  "download.release.stable.2_0_2.linux.media": {
+    "message": "Pause or skip tracks using Linux system media controls (MPRIS)."
   },
   "download.release.stable.2_0_2.android.announce": {
     "message": "Hear the song title and artist when tracks change. Filter by duration when playing a selection or using autoplay."
@@ -2342,6 +2372,33 @@
   "pricing.features.basics.sleep": {
     "message": "Sleep timer"
   },
+  "pricing.features.library.category": {
+    "message": "Music discovery and library"
+  },
+  "pricing.features.library.autoplay": {
+    "message": "Autoplay similar tracks"
+  },
+  "pricing.features.library.support": {
+    "message": "Requires a server that supports similar tracks."
+  },
+  "pricing.features.library.duplicates": {
+    "message": "Detect duplicate tracks"
+  },
+  "pricing.features.spoken.category": {
+    "message": "Audiobooks and podcasts"
+  },
+  "pricing.features.spoken.controls": {
+    "message": "Listen, rewind and fast-forward"
+  },
+  "pricing.features.spoken.skip": {
+    "message": "Automatically skip intros and outros"
+  },
+  "pricing.features.lyrics.taskbar": {
+    "message": "Taskbar lyrics (Windows)"
+  },
+  "pricing.features.sound.announce": {
+    "message": "Announce track and artist (Android)"
+  },
   "pricing.features.sound.category": {
     "message": "Sound"
   },
@@ -2391,7 +2448,7 @@
     "message": "App icon (iOS)"
   },
   "pricing.features.anywhere.category": {
-    "message": "More scenarios"
+    "message": "Devices and offline listening"
   },
   "pricing.features.anywhere.multiServer": {
     "message": "Multi-server (2+)"
@@ -2566,6 +2623,33 @@
   },
   "pricing.no": {
     "message": "Not included"
+  },
+  "homepage.scenes.title": {
+    "message": "From morning to night"
+  },
+  "homepage.scenes.watch.title": {
+    "message": "Start your run with Apple Watch"
+  },
+  "homepage.scenes.watch.desc": {
+    "message": "Leave your phone at home. If your watch can reach your server over Wi-Fi or cellular, you can stream music straight from your library."
+  },
+  "homepage.scenes.offline.title": {
+    "message": "Take an album on your commute"
+  },
+  "homepage.scenes.offline.desc": {
+    "message": "Download an album before you leave. Even underground, find it in your library and play the tracks saved on your device."
+  },
+  "homepage.scenes.discover.title": {
+    "message": "Keep the music going at work"
+  },
+  "homepage.scenes.discover.desc": {
+    "message": "On supported servers, members can turn on autoplay to hear similar tracks from their library when the queue ends."
+  },
+  "homepage.scenes.sleep.title": {
+    "message": "Wind down with a book or podcast"
+  },
+  "homepage.scenes.sleep.desc": {
+    "message": "Pick up where you left off and set a sleep timer. Members can skip intros and outros for a whole book or just one episode."
   },
   "homepage.tour.title": {
     "message": "Inside Musiver"

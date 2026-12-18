@@ -11,6 +11,8 @@
       "downloadUrl": "https://wwapa.lanzouq.com/b00jftic6b",
       "changelogI18nKeys": [
         "download.release.stable.2_0_2.android.announce",
+        "download.release.stable.2_0_2.common.offline",
+        "download.release.stable.2_0_2.common.autoplay",
         "download.release.stable.2_0_2.android.download",
         "download.release.stable.2_0_2.android.artist"
       ]
@@ -29,6 +31,8 @@
       "downloadUrl": "https://apps.apple.com/cn/app/%E9%9F%B3%E6%B5%81-2/id6811009568",
       "changelogI18nKeys": [
         "download.release.stable.2_0_2.apple.availability",
+        "download.release.stable.2_0_2.apple.watch",
+        "download.release.stable.2_0_2.common.pairing",
         "download.release.stable.2_0_2.apple.player",
         "download.release.stable.2_0_2.apple.language"
       ]
@@ -40,7 +44,9 @@
       },
       "downloadUrl": "https://apps.microsoft.com/detail/9ng5zw78qc1s",
       "changelogI18nKeys": [
+        "download.release.stable.2_0_2.windows.lyrics",
         "download.release.stable.2_0_2.windows.start",
+        "download.release.stable.2_0_2.desktop.output",
         "download.release.stable.2_0_2.desktop.player",
         "download.release.stable.2_0_2.desktop.languages"
       ]
@@ -53,6 +59,8 @@
       "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.36/musiver-2.0.2-build.36-linux-x86_64.AppImage",
       "changelogI18nKeys": [
         "download.release.stable.2_0_2.linux.update",
+        "download.release.stable.2_0_2.linux.media",
+        "download.release.stable.2_0_2.desktop.output",
         "download.release.stable.2_0_2.desktop.player",
         "download.release.stable.2_0_2.desktop.languages"
       ]
@@ -65,6 +73,8 @@
       "downloadUrl": "https://hub.docker.com/r/gitbobobo/musiver/tags?name=2.0.2",
       "changelogI18nKeys": [
         "download.release.stable.2_0_2.web.docker",
+        "download.release.stable.2_0_2.common.autoplay",
+        "download.release.stable.2_0_2.common.servers",
         "download.release.stable.2_0_2.desktop.player",
         "download.release.stable.2_0_2.desktop.languages"
       ]

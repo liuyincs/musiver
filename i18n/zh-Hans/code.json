@@ -1,9 +1,9 @@
 {
   "homepage.features.crossPlatform.title": {
-    "message": "九个平台，一个曲库"
+    "message": "十个平台，一个曲库"
   },
   "homepage.features.crossPlatform.desc": {
-    "message": "iOS、Android、Android TV、macOS、tvOS、Windows、Linux、鸿蒙，还有 Web。换一台设备，还是你熟悉的那座曲库。"
+    "message": "iOS、Android、鸿蒙、macOS、Windows、Linux、Android TV、tvOS、watchOS 和 Web。从手腕到客厅，都是你熟悉的那座曲库。"
   },
   "homepage.features.multiSource.title": {
     "message": "在家出门，自动换线"
@@ -508,6 +508,36 @@
   },
   "download.release.stable.upcoming": {
     "message": "全新版本，即将登场！"
+  },
+  "download.release.stable.2_0_2.common.autoplay": {
+    "message": "在支持相似歌曲的服务器上，会员开启自动续播后，队列播完会接着播放相似歌曲。"
+  },
+  "download.release.stable.2_0_2.common.offline": {
+    "message": "断网后仍可浏览本机保存的专辑和歌单信息，播放已有本地副本的歌曲。"
+  },
+  "download.release.stable.2_0_2.common.pairing": {
+    "message": "通过局域网配对，将选中的服务器配置和会员身份导入新设备。"
+  },
+  "download.release.stable.2_0_2.common.library": {
+    "message": "会员可在艺术家详情页检查疑似重复的歌曲。Navidrome 用户还可导入和导出 M3U 歌单。"
+  },
+  "download.release.stable.2_0_2.common.spoken": {
+    "message": "会员可为整本有声书设置跳过片头和片尾的时间，也可单独调整某一集。"
+  },
+  "download.release.stable.2_0_2.common.servers": {
+    "message": "新增道理鱼音乐和松阁（Songloft）服务器支持。"
+  },
+  "download.release.stable.2_0_2.apple.watch": {
+    "message": "在提供手表端的版本中，Apple Watch 可从配对的 iPhone 导入配置，也可独立添加服务器并播放音乐。"
+  },
+  "download.release.stable.2_0_2.windows.lyrics": {
+    "message": "在 Windows 任务栏查看歌词和封面，悬停即可控制播放。"
+  },
+  "download.release.stable.2_0_2.desktop.output": {
+    "message": "在播放条的音量菜单中直接切换音频输出设备。"
+  },
+  "download.release.stable.2_0_2.linux.media": {
+    "message": "支持通过 Linux 系统媒体控件（MPRIS）暂停播放和切歌。"
   },
   "download.release.stable.2_0_2.android.announce": {
     "message": "切歌时可朗读歌名和歌手。批量播放和自动续播时，可按歌曲时长筛选。"
@@ -2342,6 +2372,33 @@
   "pricing.features.basics.sleep": {
     "message": "睡眠定时"
   },
+  "pricing.features.library.category": {
+    "message": "音乐发现与曲库管理"
+  },
+  "pricing.features.library.autoplay": {
+    "message": "自动续播相似歌曲"
+  },
+  "pricing.features.library.support": {
+    "message": "需服务器支持相似歌曲。"
+  },
+  "pricing.features.library.duplicates": {
+    "message": "重复歌曲检测"
+  },
+  "pricing.features.spoken.category": {
+    "message": "有声书与播客"
+  },
+  "pricing.features.spoken.controls": {
+    "message": "收听、快进和快退"
+  },
+  "pricing.features.spoken.skip": {
+    "message": "自动跳过片头片尾"
+  },
+  "pricing.features.lyrics.taskbar": {
+    "message": "任务栏歌词（Windows）"
+  },
+  "pricing.features.sound.announce": {
+    "message": "切歌语音报幕（Android）"
+  },
   "pricing.features.sound.category": {
     "message": "听感"
   },
@@ -2391,7 +2448,7 @@
     "message": "应用图标（iOS）"
   },
   "pricing.features.anywhere.category": {
-    "message": "更多场景"
+    "message": "多设备与离线收听"
   },
   "pricing.features.anywhere.multiServer": {
     "message": "多服务器（第二台起）"
@@ -2566,6 +2623,33 @@
   },
   "pricing.no": {
     "message": "不包含"
+  },
+  "homepage.scenes.title": {
+    "message": "从早听到晚"
+  },
+  "homepage.scenes.watch.title": {
+    "message": "晨跑时，轻装出发"
+  },
+  "homepage.scenes.watch.desc": {
+    "message": "戴上 Apple Watch，手机就能留在家里。只要手表能通过无线局域网或蜂窝网络访问服务器，就能直接播放曲库里的歌。"
+  },
+  "homepage.scenes.offline.title": {
+    "message": "通勤路上，断网也能听"
+  },
+  "homepage.scenes.offline.desc": {
+    "message": "出门前下载好专辑。地铁里没信号时，照样能从熟悉的专辑和歌单里找到下载过的歌。"
+  },
+  "homepage.scenes.discover.title": {
+    "message": "专心工作，让音乐接着放"
+  },
+  "homepage.scenes.discover.desc": {
+    "message": "服务器支持相似歌曲时，会员可以开启自动续播。队列播完，音流会从你的曲库里接着选歌。"
+  },
+  "homepage.scenes.sleep.title": {
+    "message": "睡前，接着听昨晚那一章"
+  },
+  "homepage.scenes.sleep.desc": {
+    "message": "从上次停下的地方继续听，睡前设好定时。会员还能为整本书设置跳过片头片尾，也能单独调整某一集。"
   },
   "homepage.tour.title": {
     "message": "在音流里听歌"

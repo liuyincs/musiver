@@ -40,10 +40,26 @@ const features: { category: ReactNode; items: FeatureItem[] }[] = [
     ],
   },
   {
+    category: <Translate id="pricing.features.library.category">Music discovery and library</Translate>,
+    items: [
+      { name: <Translate id="pricing.features.anywhere.roaming">Music roaming</Translate>, free: false, pro: true },
+      { name: <Translate id="pricing.features.library.autoplay">Autoplay similar tracks</Translate>, note: <Translate id="pricing.features.library.support">Requires a server that supports similar tracks.</Translate>, free: false, pro: true },
+      { name: <Translate id="pricing.features.library.duplicates">Detect duplicate tracks</Translate>, free: false, pro: true },
+    ],
+  },
+  {
+    category: <Translate id="pricing.features.spoken.category">Audiobooks and podcasts</Translate>,
+    items: [
+      { name: <Translate id="pricing.features.spoken.controls">Listen, rewind and fast-forward</Translate>, free: true, pro: true },
+      { name: <Translate id="pricing.features.spoken.skip">Automatically skip intros and outros</Translate>, free: false, pro: true },
+    ],
+  },
+  {
     category: <Translate id="pricing.features.sound.category">Sound</Translate>,
     items: [
       { name: <Translate id="pricing.features.sound.equalizer">Equalizer</Translate>, free: false, pro: true },
       { name: <Translate id="pricing.features.sound.replayGain">ReplayGain</Translate>, free: false, pro: true },
+      { name: <Translate id="pricing.features.sound.announce">Announce track and artist (Android)</Translate>, free: false, pro: true },
     ],
   },
   {
@@ -55,6 +71,7 @@ const features: { category: ReactNode; items: FeatureItem[] }[] = [
       { name: <Translate id="pricing.features.lyrics.notification">Notification lyrics</Translate>, free: false, pro: true },
       { name: <Translate id="pricing.features.lyrics.statusBar">Status bar lyrics</Translate>, free: false, pro: true },
       { name: <Translate id="pricing.features.lyrics.desktop">Floating / desktop lyrics</Translate>, free: false, pro: true },
+      { name: <Translate id="pricing.features.lyrics.taskbar">Taskbar lyrics (Windows)</Translate>, free: false, pro: true },
       { name: <Translate id="pricing.features.lyrics.pip">PiP lyrics (iOS)</Translate>, free: false, pro: true },
     ],
   },
@@ -69,7 +86,7 @@ const features: { category: ReactNode; items: FeatureItem[] }[] = [
     ],
   },
   {
-    category: <Translate id="pricing.features.anywhere.category">More scenarios</Translate>,
+    category: <Translate id="pricing.features.anywhere.category">Devices and offline listening</Translate>,
     items: [
       { name: <Translate id="pricing.features.anywhere.multiServer">Multi-server (2+)</Translate>, free: false, pro: true },
       { name: <Translate id="pricing.features.anywhere.download">Offline download</Translate>, free: false, pro: true },
@@ -78,7 +95,6 @@ const features: { category: ReactNode; items: FeatureItem[] }[] = [
       { name: <Translate id="pricing.features.anywhere.shortcuts">Shortcuts (iOS)</Translate>, free: false, pro: true },
       { name: <Translate id="pricing.features.anywhere.miniPlayer">Mini player (macOS / Windows)</Translate>, free: false, pro: true },
       { name: <Translate id="pricing.features.anywhere.dlna">DLNA cast</Translate>, free: false, pro: true },
-      { name: <Translate id="pricing.features.anywhere.roaming">Music roaming</Translate>, free: false, pro: true },
     ],
   },
 ];
