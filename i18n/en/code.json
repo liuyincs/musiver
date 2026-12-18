@@ -509,6 +509,39 @@
   "download.release.stable.upcoming": {
     "message": "A brand-new version is coming soon!"
   },
+  "download.release.stable.2_0_2.android.announce": {
+    "message": "Hear the song title and artist when tracks change. Filter by duration when playing a selection or using autoplay."
+  },
+  "download.release.stable.2_0_2.android.download": {
+    "message": "Pause and resume individual downloads, set the number of simultaneous downloads, and choose a custom sleep timer."
+  },
+  "download.release.stable.2_0_2.android.artist": {
+    "message": "Fixed a crash when opening artist pages and playback failures for some tracks. Updated the Android TV home screen and settings layout."
+  },
+  "download.release.stable.2_0_2.apple.availability": {
+    "message": "Version 2.0.2 is available on macOS and tvOS. The iOS update is under review, and 2.0.1 remains available."
+  },
+  "download.release.stable.2_0_2.apple.player": {
+    "message": "Control playback from the Touch Bar on supported Macs. Fixed an issue where playback progress could exceed the track length."
+  },
+  "download.release.stable.2_0_2.apple.language": {
+    "message": "Added a Japanese interface. You can now finish typing a name before applying a filter."
+  },
+  "download.release.stable.2_0_2.windows.start": {
+    "message": "Reduced startup time."
+  },
+  "download.release.stable.2_0_2.linux.update": {
+    "message": "AppImage users can now get 2.0.2 through the stable update channel."
+  },
+  "download.release.stable.2_0_2.web.docker": {
+    "message": "The Docker image supports amd64 and arm64. Pin version 2.0.2 or use latest to follow stable releases."
+  },
+  "download.release.stable.2_0_2.desktop.player": {
+    "message": "Smoother backgrounds, cover art, and lyrics during playback. Fixed missing user-created fnOS Music playlists in the sidebar."
+  },
+  "download.release.stable.2_0_2.desktop.languages": {
+    "message": "Added Italian and Swedish interfaces."
+  },
   "download.release.stable.2_0_1.android.rebuiltPlayer": {
     "message": "Musiver 2 brings a rebuilt music player to Android phones, tablets, and TVs."
   },

@@ -4,18 +4,6 @@
   "platforms": {
     "android": [
       {
-        "version": "2.0.2-build.36",
-        "date": "2026-12-14",
-        "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.36/musiver-2.0.2-build.36-cn-release.apk",
-        "changelogI18nKeys": [
-          "download.release.beta.2_0_2_build_36.07191d260e800840",
-          "download.release.beta.2_0_2_build_36.03d66dd08835c1ca",
-          "download.release.beta.2_0_2_build_36.428821350e969149",
-          "download.release.beta.2_0_2_build_36.9dd198e5fff6c45d",
-          "download.release.beta.2_0_2_build_36.a8e2451c1d4a30de"
-        ]
-      },
-      {
         "version": "2.0.2-build.35",
         "date": "2026-12-13",
         "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.35/musiver-2.0.2-build.35-cn-release.apk",

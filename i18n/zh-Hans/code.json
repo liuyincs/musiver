@@ -509,6 +509,39 @@
   "download.release.stable.upcoming": {
     "message": "全新版本，即将登场！"
   },
+  "download.release.stable.2_0_2.android.announce": {
+    "message": "切歌时可朗读歌名和歌手。批量播放和自动续播时，可按歌曲时长筛选。"
+  },
+  "download.release.stable.2_0_2.android.download": {
+    "message": "可单独暂停和继续下载，设置同时下载的歌曲数量，还能自定义睡眠定时器的时长。"
+  },
+  "download.release.stable.2_0_2.android.artist": {
+    "message": "修复打开艺术家详情页时闪退和部分歌曲无法播放的问题。优化 Android TV 首页和设置布局。"
+  },
+  "download.release.stable.2_0_2.apple.availability": {
+    "message": "macOS 和 tvOS 已可更新至 2.0.2。iOS 版仍在审核中，当前可下载 2.0.1。"
+  },
+  "download.release.stable.2_0_2.apple.player": {
+    "message": "配备触控栏的 Mac 可在触控栏上控制播放。修复曲尾进度可能超过歌曲时长的问题。"
+  },
+  "download.release.stable.2_0_2.apple.language": {
+    "message": "新增日语界面。按名称筛选时，可输入完整名称后再提交查询。"
+  },
+  "download.release.stable.2_0_2.windows.start": {
+    "message": "缩短启动等待时间。"
+  },
+  "download.release.stable.2_0_2.linux.update": {
+    "message": "AppImage 现在可以通过稳定版更新通道获取 2.0.2。"
+  },
+  "download.release.stable.2_0_2.web.docker": {
+    "message": "Docker 镜像支持 amd64 和 arm64。可用 2.0.2 标签固定版本，或用 latest 跟随稳定版。"
+  },
+  "download.release.stable.2_0_2.desktop.player": {
+    "message": "优化播放页背景、封面和歌词显示，减少卡顿。修复侧栏不显示飞牛音乐自建歌单的问题。"
+  },
+  "download.release.stable.2_0_2.desktop.languages": {
+    "message": "新增意大利语和瑞典语界面。"
+  },
   "download.release.stable.2_0_1.android.rebuiltPlayer": {
     "message": "音流 2 带来全新打造的音乐播放器，支持 Android 手机、平板和电视。"
   },

@@ -5,13 +5,14 @@
   "platforms": {
     "android": {
       "release": {
-        "version": "2.0.1",
-        "date": "2026-11-28"
+        "version": "2.0.2",
+        "date": "2026-12-18"
       },
-      "downloadUrl": "https://wwapa.lanzouq.com/b00jfrkgmb",
+      "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.36/musiver-2.0.2-build.37-cn-release.apk",
       "changelogI18nKeys": [
-        "download.release.stable.2_0_1.android.rebuiltPlayer",
-        "download.release.stable.2_0_1.android.moreServers"
+        "download.release.stable.2_0_2.android.announce",
+        "download.release.stable.2_0_2.android.download",
+        "download.release.stable.2_0_2.android.artist"
       ]
     },
     "harmony": {
@@ -22,45 +23,50 @@
     },
     "apple": {
       "release": {
-        "version": "2.0.1",
-        "date": "2026-11-28"
+        "version": "2.0.2",
+        "date": "2026-12-18"
       },
       "downloadUrl": "https://apps.apple.com/cn/app/%E9%9F%B3%E6%B5%81-2/id6811009568",
       "changelogI18nKeys": [
-        "download.release.stable.2_0_1.apple.rebuiltPlayer",
-        "download.release.stable.2_0_1.apple.longAudio"
+        "download.release.stable.2_0_2.apple.availability",
+        "download.release.stable.2_0_2.apple.player",
+        "download.release.stable.2_0_2.apple.language"
       ]
     },
     "windows": {
       "release": {
-        "version": "2.0.1",
-        "date": "2026-11-25"
+        "version": "2.0.2",
+        "date": "2026-12-18"
       },
       "downloadUrl": "https://apps.microsoft.com/detail/9ng5zw78qc1s",
       "changelogI18nKeys": [
-        "download.release.stable.2_0_1.desktop.rebuiltPlayer",
-        "download.release.stable.2_0_1.desktop.moreServers"
+        "download.release.stable.2_0_2.windows.start",
+        "download.release.stable.2_0_2.desktop.player",
+        "download.release.stable.2_0_2.desktop.languages"
       ]
     },
     "linux": {
       "release": {
-        "version": "2.0.1",
-        "date": "2026-11-28"
+        "version": "2.0.2",
+        "date": "2026-12-18"
       },
-      "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.1-build.30/musiver-2.0.1-build.30-linux-x86_64.AppImage",
+      "downloadUrl": "https://github.com/liuyincs/musiver/releases/download/v2.0.2-build.36/musiver-2.0.2-build.36-linux-x86_64.AppImage",
       "changelogI18nKeys": [
-        "download.release.stable.2_0_1.linux.appImage",
-        "download.release.stable.2_0_1.desktop.moreServers"
+        "download.release.stable.2_0_2.linux.update",
+        "download.release.stable.2_0_2.desktop.player",
+        "download.release.stable.2_0_2.desktop.languages"
       ]
     },
     "web": {
       "release": {
-        "version": "2.0.1",
-        "date": "2026-11-28"
+        "version": "2.0.2",
+        "date": "2026-12-18"
       },
-      "downloadUrl": "https://hub.docker.com/r/gitbobobo/musiver/tags?name=2.0.1-build.30",
+      "downloadUrl": "https://hub.docker.com/r/gitbobobo/musiver/tags?name=2.0.2",
       "changelogI18nKeys": [
-        "download.release.stable.2_0_1.web.docker"
+        "download.release.stable.2_0_2.web.docker",
+        "download.release.stable.2_0_2.desktop.player",
+        "download.release.stable.2_0_2.desktop.languages"
       ]
     }
   }

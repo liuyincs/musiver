@@ -1,5 +1,16 @@
 [
   {
+    "version": "2.0.2",
+    "date": "2026-12-18",
+    "platforms": {
+      "android": ["download.release.stable.2_0_2.android.announce", "download.release.stable.2_0_2.android.download", "download.release.stable.2_0_2.android.artist"],
+      "apple": ["download.release.stable.2_0_2.apple.availability", "download.release.stable.2_0_2.apple.player", "download.release.stable.2_0_2.apple.language"],
+      "windows": ["download.release.stable.2_0_2.windows.start", "download.release.stable.2_0_2.desktop.player", "download.release.stable.2_0_2.desktop.languages"],
+      "linux": ["download.release.stable.2_0_2.linux.update", "download.release.stable.2_0_2.desktop.player", "download.release.stable.2_0_2.desktop.languages"],
+      "web": ["download.release.stable.2_0_2.web.docker", "download.release.stable.2_0_2.desktop.player", "download.release.stable.2_0_2.desktop.languages"]
+    }
+  },
+  {
     "version": "2.0.1",
     "date": "2026-11-28",
     "platforms": {
