@@ -22,3 +22,9 @@ sidebar_position: 1
 | 换手机后提示开通会员 | [恢复已有购买](membership/purchase-restore.md) |
 
 如果已经卡在某一步，直接按现象查找[连接](help/connection.md)、[播放](help/playback.md)或[下载](help/downloads.md)问题。
+
+## 接收版本更新通知
+
+用微信扫描下方二维码，或搜索公众号 **音流 - 连接你的音乐**，即可收到新版本发布通知。
+
+<img src="/img/wechat-official.png" width="520" alt="微信公众号「音流 - 连接你的音乐」二维码" />
