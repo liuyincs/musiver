@@ -1,5 +1,7 @@
 ---
-title: "选择音乐服务"
+title: "用音流连接 NAS 私人音乐库"
+description: "从群晖、飞牛、Navidrome 等服务中选择合适的连接方式，了解如何添加音乐库，以及在家和外出时如何切换地址。"
+sidebar_label: "选择音乐服务"
 sidebar_position: 1
 ---
 
@@ -16,7 +18,11 @@ sidebar_position: 1
 | 用飞牛音乐账号或 FN ID | [飞牛音乐](fnos-music.md) |
 | 单独部署了音乐应用 | [道理鱼音乐](daoliyu.md) · [松阁](songloft.md) · [Tag My Audio 邀请测试](../experimental/tag-my-audio.md) |
 
-还没有服务？上面的连接说明附有常用服务的安装文档。先在服务端添加音乐目录，用普通听歌账号确认能看到专辑，再回到音流。
+## 从 NAS 文件夹到播放第一张专辑
+
+1. 把音乐文件夹加入服务端的媒体库，等扫描完成。用平时听歌的账号打开服务端网页，确认能找到一张熟悉的专辑。
+2. 在音流中选择上表对应的服务，填写服务地址。NAS 上的文件夹路径不能用作连接地址。例如，在群晖上运行 Navidrome 时，应按 [Navidrome 连接教程](navidrome-subsonic.md) 设置。
+3. 先在家里的网络下[播放这张专辑](../getting-started/first-play.md)。如果网页里有专辑，音流里却找不到，先核对账号和[当前音乐库](switching.md)，再配置外网地址。
 
 ## 一台 NAS 要添加几次？
 

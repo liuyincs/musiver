@@ -17,8 +17,11 @@
   "homepage.features.quality.desc": {
     "message": "逐词歌词随旋律一个字一个字亮起，全屏时整面屏幕都是歌词。"
   },
+  "homepage.meta.desc": {
+    "message": "用音流播放 NAS 上的私人音乐库，连接 Navidrome、Subsonic、群晖 Audio Station、飞牛音乐或 Jellyfin，在手机、电脑、电视和浏览器上听歌。"
+  },
   "homepage.meta.title": {
-    "message": "音流：你的音乐，随处可听"
+    "message": "音流 - 跨平台 NAS 音乐播放器"
   },
   "homepage.hero.title": {
     "message": "你的音乐，"
@@ -408,10 +411,10 @@
     "message": "测试版"
   },
   "download.meta.title": {
-    "message": "下载音流"
+    "message": "音流下载 - Android、iOS、Windows 和 macOS 客户端"
   },
   "download.meta.desc": {
-    "message": "下载音流 Android、鸿蒙、iOS、macOS、Apple TV、Windows、Linux 与 Web 客户端。"
+    "message": "下载音流 NAS 音乐播放器，按设备选择 Android、鸿蒙、iOS、macOS、Windows、Linux 或 Apple TV 版本，也可直接打开网页版。"
   },
   "download.platform.android": {
     "message": "Android"
@@ -675,10 +678,10 @@
     "message": "优化循环播放按钮激活状态样式"
   },
   "pricing.meta.title": {
-    "message": "定价"
+    "message": "音流价格与永久会员权益"
   },
   "pricing.meta.desc": {
-    "message": "音流免费方案与终身会员"
+    "message": "对比音流免费版与永久会员的功能和价格，了解离线播放、多服务器连接和沉浸歌词等权益。"
   },
   "pricing.header.title": {
     "message": "免费用，还是终身会员？"

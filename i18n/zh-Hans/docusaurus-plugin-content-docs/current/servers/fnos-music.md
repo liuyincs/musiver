@@ -1,5 +1,7 @@
 ---
-title: "飞牛音乐"
+title: "飞牛 fnOS 音乐连接教程：局域网与 FN ID"
+description: "在音流中通过局域网地址或 FN ID 连接飞牛音乐，区分设备访问码和音乐账号，排查登录与连接问题。"
+sidebar_label: "飞牛音乐"
 sidebar_position: 7
 ---
 

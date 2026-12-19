@@ -102,10 +102,10 @@ const features: { category: ReactNode; items: FeatureItem[] }[] = [
 export default function Pricing() {
   return (
     <Layout
-      title={translate({ id: 'pricing.meta.title', message: 'Pricing' })}
+      title={translate({ id: 'pricing.meta.title', message: 'Free Plan and Lifetime Membership' })}
       description={translate({
         id: 'pricing.meta.desc',
-        message: 'Musiver free plan and lifetime membership',
+        message: 'Compare free streaming with lifetime membership for offline listening, multiple servers and immersive lyrics in Musiver.',
       })}
     >
       <div className={styles.wrapper} data-musiver="">

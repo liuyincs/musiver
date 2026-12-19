@@ -1,5 +1,7 @@
 ---
-title: "群晖 Audio Station"
+title: "群晖 NAS 音乐播放教程：连接 Audio Station"
+description: "用 DSM 账号在音流中访问群晖 NAS 音乐库，选择服务器地址或 QuickConnect ID，检查账号权限并测试播放。"
+sidebar_label: "群晖 Audio Station"
 sidebar_position: 3
 ---
 

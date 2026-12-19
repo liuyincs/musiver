@@ -1,5 +1,7 @@
 ---
-title: "Synology Audio Station"
+title: "Connect to Synology Audio Station on your NAS"
+description: "Play music from a Synology NAS in Musiver using a DSM account and a server address or QuickConnect ID."
+sidebar_label: "Synology Audio Station"
 sidebar_position: 3
 ---
 

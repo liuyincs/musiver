@@ -1,5 +1,7 @@
 ---
-title: "Navidrome and Subsonic"
+title: "Connect Musiver to Navidrome or Subsonic"
+description: "Choose the right server type, enter the base URL without the web player path and test playback in the Musiver client."
+sidebar_label: "Navidrome and Subsonic"
 sidebar_position: 2
 ---
 

@@ -1,5 +1,7 @@
 ---
-title: "Navidrome 与 Subsonic"
+title: "用音流连接 Navidrome 或 Subsonic 音乐服务器"
+description: "在音流客户端选择 Navidrome 或 Subsonic，用示例判断服务器地址该填到哪里，验证播放并了解如何导入歌单。"
+sidebar_label: "Navidrome 与 Subsonic"
 sidebar_position: 2
 ---
 

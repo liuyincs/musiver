@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://app.musiver.cn/sitemap.xml
+Sitemap: https://app.musiver.cn/zh-Hans/sitemap.xml

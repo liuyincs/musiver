@@ -17,8 +17,11 @@
   "homepage.features.quality.desc": {
     "message": "Word-by-word lyrics light up with the melody, and fill the screen in immersive mode."
   },
+  "homepage.meta.desc": {
+    "message": "Stream your private music library from Navidrome, Subsonic, Synology Audio Station or Jellyfin. Listen on your phone, computer, TV or browser with Musiver."
+  },
   "homepage.meta.title": {
-    "message": "Musiver: your music, everywhere you are"
+    "message": "Cross-platform NAS Music Player"
   },
   "homepage.hero.title": {
     "message": "Your music."
@@ -408,10 +411,10 @@
     "message": "Beta"
   },
   "download.meta.title": {
-    "message": "Download Musiver"
+    "message": "Download for Android, iOS, Windows and macOS"
   },
   "download.meta.desc": {
-    "message": "Download Musiver for Android, HarmonyOS, iOS, macOS, Apple TV, Windows, Linux, and Web."
+    "message": "Get Musiver for Android, HarmonyOS, iOS, macOS, Windows, Linux or Apple TV. Choose a release for your device or open the web player."
   },
   "download.platform.android": {
     "message": "Android"
@@ -675,10 +678,10 @@
     "message": "Improved loop/repeat button active state styling"
   },
   "pricing.meta.title": {
-    "message": "Pricing"
+    "message": "Free Plan and Lifetime Membership"
   },
   "pricing.meta.desc": {
-    "message": "Musiver free plan and lifetime membership"
+    "message": "Compare free streaming with lifetime membership for offline listening, multiple servers and immersive lyrics in Musiver."
   },
   "pricing.header.title": {
     "message": "Free or lifetime?"

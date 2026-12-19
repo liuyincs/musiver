@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import Head from "@docusaurus/Head";
 import Layout from "@theme/Layout";
 import Link from "@docusaurus/Link";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
@@ -276,12 +277,35 @@ function RecordPlayer() {
 }
 
 export default function Home(): ReactNode {
-  const { i18n } = useDocusaurusContext();
+  const { i18n, siteConfig } = useDocusaurusContext();
+  const description = translate({
+    id: "homepage.meta.desc",
+    message: "Stream your private music library from Navidrome, Subsonic, Synology Audio Station or Jellyfin. Listen on your phone, computer, TV or browser with Musiver.",
+  });
+  const homepage = new URL(siteConfig.baseUrl, siteConfig.url);
   const screenshots = useBaseUrl(
     i18n.currentLocale === "zh-Hans" ? "/img/docs/zh-Hans/features" : "/img/docs/features",
   );
   return (
-    <Layout title={translate({ id: "homepage.meta.title", message: "Musiver: your music, everywhere you are" })}>
+    <Layout
+      title={translate({ id: "homepage.meta.title", message: "Cross-platform NAS Music Player" })}
+      description={description}>
+      <Head>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "SoftwareApplication",
+            name: "Musiver",
+            alternateName: "音流",
+            url: homepage.href,
+            downloadUrl: new URL("download/", homepage).href,
+            description,
+            applicationCategory: "MultimediaApplication",
+            operatingSystem: ["Android", "HarmonyOS", "iOS", "macOS", "Windows", "Linux", "tvOS"],
+            offers: { "@type": "Offer", price: 0, priceCurrency: "USD" },
+          })}
+        </script>
+      </Head>
       <main className={s.wrapper} data-musiver="">
         <section className={s.hero}>
           <div>

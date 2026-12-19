@@ -181,12 +181,12 @@ export default function Download(): React.ReactNode {
     <Layout
       title={translate({
         id: "download.meta.title",
-        message: "Download Musiver",
+        message: "Download for Android, iOS, Windows and macOS",
       })}
       description={translate({
         id: "download.meta.desc",
         message:
-          "Download Musiver for Android, HarmonyOS, iOS, macOS, Apple TV, Windows, Linux, and Web.",
+          "Get Musiver for Android, HarmonyOS, iOS, macOS, Windows, Linux or Apple TV. Choose a release for your device or open the web player.",
       })}>
       <div className={s.wrapper} data-musiver="">
 

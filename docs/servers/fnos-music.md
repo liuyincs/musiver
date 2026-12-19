@@ -1,5 +1,7 @@
 ---
-title: "fnOS Music"
+title: "Connect to fnOS Music over LAN or FN Connect"
+description: "Set up Musiver with a local NAS address or FN ID and check your access code and fnOS Music credentials."
+sidebar_label: "fnOS Music"
 sidebar_position: 7
 ---
 

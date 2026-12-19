@@ -1,5 +1,7 @@
 ---
-title: "Choose a music service"
+title: "Set up a private music library on your NAS"
+description: "Choose a music server for your NAS, connect Musiver and learn when to add a library, a connection address or a separate server."
+sidebar_label: "Choose a music service"
 sidebar_position: 1
 ---
 
@@ -16,7 +18,11 @@ Look in your NAS app list for the service that scans tracks and displays albums.
 | fnOS Music account or FN ID | [fnOS Music](fnos-music.md) |
 | Separate music app on your host | [Daoliyu Music](daoliyu.md) · [Songloft](songloft.md) · [Tag My Audio invitation test](../experimental/tag-my-audio.md) |
 
-Starting from scratch? Several guides link to installation instructions. Add your music folder on the server and check that your everyday account can see albums there before opening Musiver.
+## From a music folder to your first album
+
+1. Add your music folder to the server’s library and let it finish scanning. Check that a familiar album appears in the server’s web player using your listening account.
+2. In Musiver, choose the service above. Enter the service address, not the path to a folder on the NAS. For example, a server running Navidrome uses the [Navidrome connection settings](navidrome-subsonic.md) even on Synology hardware.
+3. [Play the album](../getting-started/first-play.md) on your home network. If it appears in the web player but not in Musiver, check the account and [selected library](switching.md) before adding a remote address.
 
 ## How many servers should I add?
 
