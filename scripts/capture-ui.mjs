@@ -157,8 +157,13 @@ try{
    const box=await option.boundingBox();
    await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:30});
    await expect(option).toBeVisible();
+   const target=lang==='en'?'/zh-Hans/':'/';
+   await expect(option).toHaveAttribute('href',target+'?persistLocale=true');
    await option.click();
-   await expect(page).toHaveURL(new URL(lang==='en'?'/zh-Hans/?persistLocale=true':'/?persistLocale=true',page.url()).href);
+   await expect(page).toHaveURL(new URL(target,page.url()).href);
+   await expect(page.locator('html')).toHaveAttribute('data-has-hydrated','true');
+   const back=page.locator('.navbar__items--right .dropdown__link').getByText(lang==='en'?'English':'简体中文',{exact:true});
+   await expect(back).toHaveAttribute('href',(lang==='en'?'/':'/zh-Hans/')+'?persistLocale=true');
   }
   manifest.shots.push({screen:screen.id,theme,state:state.id,file}); await context.close();
  }
