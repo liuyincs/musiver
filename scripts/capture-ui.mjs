@@ -127,7 +127,9 @@ try{
    if(variant.startsWith('menu')){ await page.locator('.navbar__toggle').click(); await expect(page.locator('.navbar-sidebar')).toBeVisible(); }
    if(variant.includes('locale')){
     const scope=variant==='menu-locale'?page.locator('.navbar-sidebar'):page.locator('.navbar__items--right');
-    await scope.locator(variant==='menu-locale'?'.menu__link--sublist':'.navbar__link').filter({hasText:variant==='menu-locale'?(lang==='en'?'Languages':'语言'):(lang==='en'?'English':'简体中文')}).first().click();
+    const trigger=scope.locator(variant==='menu-locale'?'.menu__link--sublist':'.navbar__link').filter({hasText:variant==='menu-locale'?(lang==='en'?'Languages':'语言'):(lang==='en'?'English':'简体中文')}).first();
+    if(variant==='menu-locale') await trigger.click();
+    else await trigger.hover();
     await expect(scope.getByText(lang==='en'?'简体中文':'English',{exact:true}).last()).toBeVisible();
    }
   }
@@ -149,6 +151,15 @@ try{
   if(!fontState.total||fontState.bad.length)throw Error(`${screen.id}/${theme}/${state.id} 字体没有就位：${[...new Set(fontState.bad)].join('、')||'没有声明任何字体'}`);
   await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))));
   const file=`${screen.id}-${theme}-${state.id}.png`; await page.screenshot({path:resolve(out,file),fullPage:variant!=='beta-apple-application',animations:'disabled'});
+  if(screen.id==='navigation-desktop' && variant==='locale'){
+   // 截图后模拟逐步移入菜单，直接跳到选项会漏掉悬停断层。
+   const option=page.locator('.navbar__items--right .dropdown__link').getByText(lang==='en'?'简体中文':'English',{exact:true});
+   const box=await option.boundingBox();
+   await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:30});
+   await expect(option).toBeVisible();
+   await option.click();
+   await expect(page).toHaveURL(new URL(lang==='en'?'/zh-Hans/':'/',page.url()).href);
+  }
   manifest.shots.push({screen:screen.id,theme,state:state.id,file}); await context.close();
  }
  if(!manifest.shots.length)throw Error('没有匹配的格子');

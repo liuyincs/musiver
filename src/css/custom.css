@@ -245,11 +245,26 @@ html { scrollbar-gutter: stable; }
 }
 
 /* 桌面语言下拉：右缘对齐触发器，顶边贴着导航线，面板与选中项用主题表面色 */
+.navbar__items--right .dropdown {
+  --locale-menu-gap: 14px;
+  --locale-menu-width: 156px;
+}
+
+/* 仅在悬停时覆盖触发器与面板之间的空隙，避免鼠标移入选项前菜单收起。 */
+.navbar__items--right .dropdown:hover::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: var(--locale-menu-width);
+  height: var(--locale-menu-gap);
+}
+
 .navbar__items--right .dropdown__menu {
   right: 0;
   left: auto;
-  min-width: 156px;
-  margin-top: 14px;
+  min-width: var(--locale-menu-width);
+  margin-top: var(--locale-menu-gap);
   padding: 4px;
   border-radius: 10px;
   border: 1px solid rgba(var(--navy-rgb), 0.12);
