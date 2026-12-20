@@ -104,6 +104,8 @@ const config: Config = {
         },
         {
           type: "localeDropdown",
+          // 让 Nginx 记住手动选择，避免英文首页被浏览器语言重定向回中文。
+          queryString: "?persistLocale=true",
           position: "right",
         },
         {

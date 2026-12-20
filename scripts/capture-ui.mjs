@@ -158,7 +158,7 @@ try{
    await page.mouse.move(box.x+box.width/2,box.y+box.height/2,{steps:30});
    await expect(option).toBeVisible();
    await option.click();
-   await expect(page).toHaveURL(new URL(lang==='en'?'/zh-Hans/':'/',page.url()).href);
+   await expect(page).toHaveURL(new URL(lang==='en'?'/zh-Hans/?persistLocale=true':'/?persistLocale=true',page.url()).href);
   }
   manifest.shots.push({screen:screen.id,theme,state:state.id,file}); await context.close();
  }
