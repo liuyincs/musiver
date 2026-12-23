@@ -2806,5 +2806,50 @@
   },
   "download.release.beta.2_0_2_build_36.acd928eaf94c093d": {
     "message": "修复侧栏不显示飞牛音乐自建歌单的问题。"
+  },
+  "download.release.beta.2_0_3_build_38.fb43db47e2654ee5": {
+    "message": "优化播放页沉浸封面的边缘过渡和前景可读性，并改善切歌和页面转场。"
+  },
+  "download.release.beta.2_0_3_build_38.2d65760cd2c897f2": {
+    "message": "艺术家专辑和参与专辑按服务器支持的字段提供排序，手表的艺术家专辑列表也可排序。"
+  },
+  "download.release.beta.2_0_3_build_38.161fd8417732d531": {
+    "message": "浏览页在网络变化时保留当前音乐库来源，手动刷新时按当前连接状态重新选择来源。"
+  },
+  "download.release.beta.2_0_3_build_38.2c78c7a7afd60a13": {
+    "message": "修复添加 IPv6 服务器线路时按钮无法使用的问题，改善服务器地址和端口的错误提示。"
+  },
+  "download.release.beta.2_0_3_build_38.f742351a1d954496": {
+    "message": "修复从 Emby 艺术家详情播放时歌词可能无法加载的问题，并避免跨库播放时使用错误的歌词缓存。"
+  },
+  "download.release.beta.2_0_3_build_38.f07b86763cdd27d9": {
+    "message": "恢复未发送的反馈草稿时可以继续编辑或删除草稿。"
+  },
+  "download.release.beta.2_0_3_build_38.40a4a188dd057037": {
+    "message": "改善歌曲时长筛选，并支持自定义睡眠定时。"
+  },
+  "download.release.beta.2_0_3_build_38.cde0fb0dec1400c5": {
+    "message": "优化设置页的分组、导航和会员页面。"
+  },
+  "download.release.beta.2_0_3_build_38.fde1bc6bb1d3c838": {
+    "message": "鸿蒙原生硬解播放支持回放增益与均衡器，并改进音效切换时的播放衔接。"
+  },
+  "download.release.beta.2_0_3_build_38.52beba3f8b52a34d": {
+    "message": "连接支持的 Navidrome 服务器时，专辑列表可按评分筛选。"
+  },
+  "download.release.beta.2_0_3_build_38.fa7fbae46e30ba30": {
+    "message": "改善连续播放的换曲衔接，修复部分后台音频中断后播放恢复的问题。"
+  },
+  "download.release.beta.2_0_3_build_38.e85d4e28911e4158": {
+    "message": "列表浮动按钮分别提供下一页和定位当前歌曲，手机详情页新增艺术字样式。"
+  },
+  "download.release.beta.2_0_3_build_38.0742bd68d2c8f8a7": {
+    "message": "修复部分带扩展 WAV 头的 DTS-WAV 文件在 Apple 设备上无法播放的问题。"
+  },
+  "download.release.beta.2_0_3_build_38.93cc26f8d86c5ac3": {
+    "message": "改善支持无缝播放的曲目之间的换曲衔接。"
+  },
+  "download.release.beta.2_0_3_build_38.430a2689f88940c2": {
+    "message": "Windows 播放器接入人声分离。"
   }
 }

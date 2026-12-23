@@ -2806,5 +2806,50 @@
   },
   "download.release.beta.2_0_2_build_36.acd928eaf94c093d": {
     "message": "Playlists you created in FN Music now appear in the sidebar."
+  },
+  "download.release.beta.2_0_3_build_38.fb43db47e2654ee5": {
+    "message": "Refined immersive artwork edges and foreground readability, and improved track and page transitions."
+  },
+  "download.release.beta.2_0_3_build_38.2d65760cd2c897f2": {
+    "message": "Artist albums and appearances can be sorted by fields supported by the server. Artist album sorting is also available on Apple Watch."
+  },
+  "download.release.beta.2_0_3_build_38.161fd8417732d531": {
+    "message": "Browse pages keep their current library source when the network changes. Refreshing manually reselects the source for the current connection."
+  },
+  "download.release.beta.2_0_3_build_38.2c78c7a7afd60a13": {
+    "message": "Fixed an issue that prevented adding IPv6 server endpoints and improved feedback for invalid server addresses and ports."
+  },
+  "download.release.beta.2_0_3_build_38.f742351a1d954496": {
+    "message": "Fixed missing lyrics when playing from Emby artist details and prevented playback across libraries from using the wrong lyrics cache."
+  },
+  "download.release.beta.2_0_3_build_38.f07b86763cdd27d9": {
+    "message": "Unsent feedback drafts can be reopened for editing or deleted."
+  },
+  "download.release.beta.2_0_3_build_38.40a4a188dd057037": {
+    "message": "Improved track duration filters and added custom sleep timer durations."
+  },
+  "download.release.beta.2_0_3_build_38.cde0fb0dec1400c5": {
+    "message": "Improved settings organization, navigation, and membership screens."
+  },
+  "download.release.beta.2_0_3_build_38.fde1bc6bb1d3c838": {
+    "message": "HarmonyOS native hardware-decoded playback now supports ReplayGain and equalization, with smoother playback when audio effects change."
+  },
+  "download.release.beta.2_0_3_build_38.52beba3f8b52a34d": {
+    "message": "Album lists can be filtered by rating on supported Navidrome servers."
+  },
+  "download.release.beta.2_0_3_build_38.fa7fbae46e30ba30": {
+    "message": "Improved gapless track transitions and fixed playback recovery after some background audio interruptions."
+  },
+  "download.release.beta.2_0_3_build_38.e85d4e28911e4158": {
+    "message": "The floating list controls offer separate actions for the next page and locating the current track. Phone detail pages gained decorative title styles."
+  },
+  "download.release.beta.2_0_3_build_38.0742bd68d2c8f8a7": {
+    "message": "Fixed playback of DTS-WAV files with extensible WAV headers on Apple devices."
+  },
+  "download.release.beta.2_0_3_build_38.93cc26f8d86c5ac3": {
+    "message": "Improved transitions between tracks that support gapless playback."
+  },
+  "download.release.beta.2_0_3_build_38.430a2689f88940c2": {
+    "message": "Added vocal separation to the Windows player."
   }
 }
