@@ -1,13 +1,21 @@
 ---
-title: "Set up a private music library on your NAS"
-description: "Choose a music server for your NAS, connect Musiver and learn when to add a library, a connection address or a separate server."
+title: "How to choose a NAS music player for your library"
+description: "Match a NAS music player to Navidrome, Synology Audio Station or fnOS Music. Test streaming at home, remote access and offline playback on your phone."
 sidebar_label: "Choose a music service"
 sidebar_position: 1
 ---
 
-Look in your NAS app list for the service that scans tracks and displays albums. Select that name when adding a server. If you only know the NAS brand, ask the administrator for the music service’s sign-in address.
+Your NAS stores the music files. A service such as Navidrome scans them into albums, and a player such as Musiver connects to that service on your phone or computer. If all you have is a shared folder, set up a music service on the NAS first.
+
+## What should I test before choosing a player?
+
+- **At home**, [install the player](../getting-started/install.md) and try a familiar album. Check that you can find it by artist and play the last track with your usual account.
+- **Away from home**, turn off Wi-Fi and play a track you have never streamed. If it only plays at home, check the [remote address](connections.md). Musiver lets you switch between two addresses for the same server for free.
+- **Without a signal**, you need [offline downloads](../features/offline.md). In Musiver this requires [membership](../membership/plans.md). Test a downloaded album in airplane mode before you travel.
 
 ## Find your setup
+
+Look for the app that lists your albums on the NAS. Choose its name in **Add Server**.
 
 | How you listen | Connection guide |
 | --- | --- |

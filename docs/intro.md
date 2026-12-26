@@ -1,5 +1,6 @@
 ---
 title: "Musiver guide"
+description: "Choose a NAS music player, connect Navidrome or Synology Audio Station and play your music on a phone, computer or TV with Musiver."
 sidebar_position: 1
 ---
 
@@ -15,6 +16,7 @@ Pick an album you know well. If you can find it in your server’s web player, y
 
 | Situation | Guide |
 | --- | --- |
+| Choosing a [NAS music player](servers/concepts.md) | Test [Navidrome](servers/navidrome-subsonic.md) or [Synology Audio Station](servers/audio-station.md) on your phone |
 | Music only plays at home | [Add a remote route](servers/connections.md) |
 | Fit a request into the middle of an album | [Play a track next](features/player.md) |
 | Get ready for a flight | [Download a playlist and test it offline](features/offline.md) |

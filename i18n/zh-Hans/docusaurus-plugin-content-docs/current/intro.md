@@ -1,5 +1,6 @@
 ---
 title: "音流使用指南"
+description: "选择 NAS 音乐播放器，用音流连接 Navidrome 或群晖 Audio Station，在手机、电脑和电视上播放自己的音乐。"
 sidebar_position: 1
 ---
 
@@ -15,6 +16,7 @@ sidebar_position: 1
 
 | 场景 | 从这里开始 |
 | --- | --- |
+| 想选一款 [NAS 音乐播放器](servers/concepts.md) | 在手机上试连 [Navidrome](servers/navidrome-subsonic.md) 或[群晖 Audio Station](servers/audio-station.md) |
 | 在家听得好好的，出门就连不上 | [给同一台服务器加一条外网线路](servers/connections.md) |
 | 想插播一首歌，又不想打断专辑 | [安排下一首](features/player.md) |
 | 准备坐飞机 | [下载歌单并断网试听](features/offline.md) |

@@ -1,11 +1,15 @@
 ---
-title: "群晖 NAS 音乐播放教程：连接 Audio Station"
-description: "用 DSM 账号在音流中访问群晖 NAS 音乐库，选择服务器地址或 QuickConnect ID，检查账号权限并测试播放。"
+title: "群晖 NAS 音乐播放器设置：用手机连接 Audio Station"
+description: "用音流在手机上播放群晖 NAS 音乐，选择局域网地址或 QuickConnect ID，排查 DSM 账号权限、音乐目录索引和专辑缺失问题。"
 sidebar_label: "群晖 Audio Station"
 sidebar_position: 3
 ---
 
-先用准备听歌的 DSM 账号打开 Audio Station。确认能看到专辑后，在音流选「添加服务器 → Audio Station」。
+## 群晖上应该选哪个音乐服务？
+
+如果你平时在 **Audio Station** 里浏览专辑，先用准备在手机上听歌的 DSM 账号打开它。确认能看到专辑后，在音流选「添加服务器 → Audio Station」。
+
+如果你在群晖上安装了 **Navidrome**，按 [Navidrome 客户端教程](navidrome-subsonic.md)填写它自己的地址和账号。如果目前只能在 File Station 里看到文件，先[选择音乐服务](concepts.md)，让它扫描音乐目录。
 
 ## 地址和 QuickConnect ID 二选一
 
@@ -16,6 +20,10 @@ sidebar_position: 3
 
 ## 登录后看不到歌
 
-在 DSM 检查该账号能否使用 Audio Station、能否读取音乐目录，再确认目录已被索引。若地址连接能听而 ID 连接失败，先检查 NAS 的 QuickConnect 状态，保留可用的本地配置。
+用同一个账号，分别在 Audio Station 和音流里搜索同一张专辑。
+
+- **两边都找不到**。在 DSM 检查账号是否有权使用 Audio Station、读取音乐目录，再确认目录已完成索引。
+- **只有音流找不到**。核对当前服务器和登录账号。如果添加过多个服务，先[切回 Audio Station](switching.md)。
+- **填地址能听，填 ID 连不上**。保留可用的本地地址，检查群晖上的 QuickConnect 状态，确认 ID 栏里只填了标识符。
 
 [Audio Station 帮助](https://kb.synology.cn/zh-cn/DSM/help/AudioStation/AudioStation2_desc)
