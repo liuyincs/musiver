@@ -3,6 +3,8 @@ title: "Host Musiver Web with Docker"
 sidebar_position: 2
 ---
 
+Open the [Web beta](https://web.musiver.cn) to try Musiver without deploying it. You can also reach the beta from **Web → Stable → Try Now** on the [download page](/download). To host the stable release yourself, select **Deploy with Docker** to see the available image tags.
+
 Your browser needs two addresses. One serves the Musiver page, the other serves your music. Docker delivers the page. Once it loads, **the browser requests albums and audio directly from your music server**.
 
 ![The browser requests the page from Docker and audio from the music service directly](/img/docs/web.svg)
@@ -14,13 +16,13 @@ Start with a host that runs `docker compose` and a [working music service](../se
 ```yaml
 services:
   musiver:
-    image: gitbobobo/musiver:2.0.1-build.30
+    image: gitbobobo/musiver:2.0.2
     ports:
       - "9566:9566"
     restart: unless-stopped
 ```
 
-This example pins an image listed on the [download page](/download) for `linux/amd64` and `linux/arm64`. Run these commands in that directory.
+This example pins version `2.0.2` for `linux/amd64` and `linux/arm64`. Run these commands in that directory.
 
 ```bash
 docker compose up -d

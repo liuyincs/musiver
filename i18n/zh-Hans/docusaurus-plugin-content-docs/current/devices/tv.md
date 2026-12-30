@@ -3,7 +3,9 @@ title: "在电视上听歌"
 sidebar_position: 3
 ---
 
-在[下载页](/download)选择 Android TV 或 Apple TV（tvOS）。电视需要自己连接音乐服务。即使手机能播放，电视连的是访客 Wi-Fi 时，也可能访问不到 NAS。
+在[下载页](/download)，Android TV 用户选「Android」，Apple TV（tvOS）用户选「Apple」→「App Store」。
+
+电视需要自己连接音乐服务。即使手机能播放，电视连的是访客 Wi-Fi 时，也可能访问不到 NAS。
 
 ## 少用遥控器打字
 

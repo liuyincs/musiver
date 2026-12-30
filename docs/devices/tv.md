@@ -3,7 +3,9 @@ title: "Listen on TV"
 sidebar_position: 3
 ---
 
-Choose Android TV or Apple TV (tvOS) on the [download page](/download). The TV needs its own connection to the music server. A guest Wi-Fi network may isolate it from your NAS even when the phone works.
+On the [download page](/download), select **Android** for Android TV or **Apple → App Store** for Apple TV (tvOS).
+
+The TV needs its own connection to the music server. A guest Wi-Fi network may isolate it from your NAS even when the phone works.
 
 ## Type less with the remote
 

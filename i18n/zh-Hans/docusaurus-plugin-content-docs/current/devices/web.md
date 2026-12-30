@@ -3,6 +3,8 @@ title: "用 Docker 部署音流 Web 版"
 sidebar_position: 2
 ---
 
+想先试听，可以直接打开 [Web 测试版](https://web.musiver.cn)，无需部署。也可以在[下载页](/download)选择「网页」→「稳定版」→「立即体验」。要自行部署稳定版，请点「Docker 部署」查看可用的镜像标签。
+
 浏览器需要访问两个地址。第一个是音流网页，第二个是音乐服务。Docker 容器负责提供网页，打开网页后，**浏览器直接向音乐服务请求专辑和音频**。
 
 ![浏览器向 Docker 请求网页，向音乐服务直接请求音频](/img/docs/zh-Hans/web.svg)
@@ -14,13 +16,13 @@ sidebar_position: 2
 ```yaml
 services:
   musiver:
-    image: gitbobobo/musiver:2.0.1-build.30
+    image: gitbobobo/musiver:2.0.2
     ports:
       - "9566:9566"
     restart: unless-stopped
 ```
 
-示例固定使用[下载页](/download)列出的镜像版本，支持 `linux/amd64` 和 `linux/arm64`。进入该目录运行：
+示例固定使用 `2.0.2` 镜像，支持 `linux/amd64` 和 `linux/arm64`。进入该目录运行：
 
 ```bash
 docker compose up -d
