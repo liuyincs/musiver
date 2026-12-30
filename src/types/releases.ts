@@ -96,6 +96,9 @@ export interface StablePlatformInfo {
    */
   downloadUrl: string;
 
+  /** Android 和 Windows 正式版的可选蓝奏云安装包 */
+  lanzouUrl?: string;
+
   /**
    * 更新日志国际化键名数组
    * 描述该版本在该平台上的更新内容
@@ -225,7 +228,7 @@ export type BetaPlatforms = Record<Platform, BetaPlatformVersions>;
  * @example
  * const platformLabels: PlatformLabels = {
  *   android: "Android",
- *   apple: "iOS/macOS/tvOS",
+ *   apple: "Apple",
  *   windows: "Windows",
  *   web: "Web"
  * };

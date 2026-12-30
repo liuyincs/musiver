@@ -180,6 +180,12 @@
   color: var(--azure);
 }
 
+.storeDownloads {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 12px;
+}
+
 .downloadBtn {
   display: flex;
   align-items: center;
@@ -238,6 +244,12 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
+}
+
+.mirrorBtn {
+  background: transparent;
+  color: var(--azure);
+  border: 1px solid rgba(var(--azure-rgb), 0.45);
 }
 
 .downloadBtnCompact {

@@ -4,9 +4,9 @@ import Link from "@docusaurus/Link";
 import Translate, { translate } from "@docusaurus/Translate";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import clsx from "clsx";
-import { SiAndroid, SiApple, SiHuawei, SiLinux } from "react-icons/si";
+import { SiAndroid, SiApple, SiAppstore, SiDocker, SiGoogleplay, SiHuawei, SiLinux } from "react-icons/si";
 import { TbBrandWindowsFilled } from "react-icons/tb";
-import { FiGlobe, FiX } from "react-icons/fi";
+import { FiDownload, FiGlobe, FiX } from "react-icons/fi";
 import stableReleasesData from "../data/releases/stable.json";
 import betaReleasesData from "../data/releases/beta.json";
 import {
@@ -66,7 +66,7 @@ const PlatformLabel = ({ platform }: { platform: Platform }) => {
     }),
     apple: translate({
       id: "download.platform.apple",
-      message: "iOS/macOS/tvOS",
+      message: "Apple",
     }),
     windows: translate({ id: "download.platform.windows", message: "Windows" }),
     linux: translate({ id: "download.platform.linux", message: "Linux" }),
@@ -74,6 +74,66 @@ const PlatformLabel = ({ platform }: { platform: Platform }) => {
   };
   return <>{labels[platform]}</>;
 };
+
+function StoreDownloads({
+  platform,
+  url,
+  lanzouUrl,
+}: {
+  platform: "android" | "apple" | "windows";
+  url: string;
+  lanzouUrl?: string;
+}) {
+  return (
+    <div className={s.storeDownloads}>
+      <Link className={s.downloadBtn} to={url}>
+        {platform === "android" ? (
+          <>
+            <SiGoogleplay size={20} aria-hidden="true" />
+            <Translate id="download.googlePlay">Google Play</Translate>
+          </>
+        ) : platform === "apple" ? (
+          <>
+            <SiAppstore size={20} aria-hidden="true" />
+            <Translate id="download.appStore">App Store</Translate>
+          </>
+        ) : (
+          <>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M8 7V5a4 4 0 0 1 8 0v2" fill="none" stroke="currentColor" strokeWidth="2" />
+              <path fillRule="evenodd" d="M2 6h20v15a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zM7 9v4.5h4.5V9zm5.5 0v4.5H17V9zM7 14.5V19h4.5v-4.5zm5.5 0V19H17v-4.5z" />
+            </svg>
+            <Translate id="download.microsoftStore">Microsoft Store</Translate>
+          </>
+        )}
+      </Link>
+      {platform !== "apple" && lanzouUrl && (
+        <Link className={clsx(s.downloadBtn, s.mirrorBtn)} to={lanzouUrl}>
+          <Translate id="download.downloadNow">Download Now</Translate>
+          <FiDownload size={20} aria-hidden="true" />
+        </Link>
+      )}
+    </div>
+  );
+}
+
+function WebDownloads({ dockerUrl }: { dockerUrl: string }) {
+  const previewUrl = releases.beta.web[0]?.downloadUrl.trim();
+  return (
+    <div className={s.storeDownloads}>
+      <Link className={s.downloadBtn} to={dockerUrl}>
+        <SiDocker size={22} aria-hidden="true" />
+        <Translate id="download.docker">Deploy with Docker</Translate>
+      </Link>
+      {previewUrl && (
+        <Link className={clsx(s.downloadBtn, s.mirrorBtn)} to={previewUrl}>
+          <FiGlobe size={20} aria-hidden="true" />
+          <Translate id="download.tryWeb">Try Now</Translate>
+        </Link>
+      )}
+    </div>
+  );
+}
 
 const TESTFLIGHT_EMAIL = "support@musiver.cn";
 
@@ -333,7 +393,16 @@ export default function Download(): React.ReactNode {
                     const downloadAction = (
                       compact: boolean,
                     ) =>
-                      isAppleBeta ? (
+                      releaseType === "stable" && !unavailable &&
+                      (platform === "android" || platform === "apple" || platform === "windows") ? (
+                        <StoreDownloads
+                          platform={platform}
+                          url={version.downloadUrl}
+                          lanzouUrl={stablePlatform?.lanzouUrl?.trim()}
+                        />
+                      ) : releaseType === "stable" && platform === "web" && !unavailable ? (
+                        <WebDownloads dockerUrl={version.downloadUrl} />
+                      ) : isAppleBeta ? (
                         <button
                           className={clsx(
                             s.downloadBtn,
@@ -370,21 +439,7 @@ export default function Download(): React.ReactNode {
                           )}
                           to={version.downloadUrl}>
                           {compact ? compactLabel : downloadLabel}
-                          {!compact && (
-                            <svg
-                              width="20"
-                              height="20"
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              strokeWidth="2"
-                              strokeLinecap="round"
-                              strokeLinejoin="round">
-                              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                              <polyline points="7 10 12 15 17 10" />
-                              <line x1="12" y1="15" x2="12" y2="3" />
-                            </svg>
-                          )}
+                          {!compact && <FiDownload size={20} aria-hidden="true" />}
                         </Link>
                       );
 

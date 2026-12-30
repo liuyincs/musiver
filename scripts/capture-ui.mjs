@@ -103,6 +103,25 @@ try{
       await apply.first().click();
       await expect(dialog).toBeVisible();
      }
+    } else if(channel==='stable'&&['android','apple','windows'].includes(platform)&&versions[0].downloadUrl.trim()) {
+     const name={android:'Google Play',apple:'App Store',windows:'Microsoft Store'}[platform];
+     const store=list.getByRole('link',{name,exact:true});
+     await expect(store).toHaveAttribute('href',versions[0].downloadUrl);
+     await expect(store.locator('svg')).toBeVisible();
+     const mirror=list.getByRole('link',{name:lang==='en'?'Download Now':'立即下载',exact:true});
+     const url=versions[0].lanzouUrl?.trim();
+     if(platform!=='apple'&&url) {
+      await expect(mirror).toHaveAttribute('href',url);
+      await expect(mirror.locator('svg')).toBeVisible();
+     } else await expect(mirror).toHaveCount(0);
+    } else if(channel==='stable'&&platform==='web'&&versions[0].downloadUrl.trim()) {
+     const docker=list.getByRole('link',{name:lang==='en'?'Deploy with Docker':'Docker 部署',exact:true});
+     await expect(docker).toHaveAttribute('href',versions[0].downloadUrl);
+     const trial=list.getByRole('link',{name:lang==='en'?'Try Now':'立即体验',exact:true});
+     const beta=JSON.parse(await readFile('src/data/releases/beta.json','utf8'));
+     const url=beta.platforms.web[0]?.downloadUrl.trim();
+     if(url) await expect(trial).toHaveAttribute('href',url);
+     else await expect(trial).toHaveCount(0);
     } else {
      await expect(list.locator('button:disabled')).toHaveCount(versions.filter(v=>!v.downloadUrl.trim()).length);
      await expect(list.locator('a[class*="downloadBtn_"]')).toHaveCount(versions.filter(v=>v.downloadUrl.trim()).length);

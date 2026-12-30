@@ -34,7 +34,7 @@ export default function Changelog() {
   const labels: Record<Platform, string> = {
     android: translate({ id: "download.platform.android", message: "Android" }),
     harmony: translate({ id: "download.platform.harmony", message: "HarmonyOS" }),
-    apple: translate({ id: "download.platform.apple", message: "iOS/macOS/tvOS" }),
+    apple: translate({ id: "download.platform.apple", message: "Apple" }),
     windows: translate({ id: "download.platform.windows", message: "Windows" }),
     linux: translate({ id: "download.platform.linux", message: "Linux" }),
     web: translate({ id: "download.platform.web", message: "Web" }),

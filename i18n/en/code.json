@@ -423,7 +423,7 @@
     "message": "HarmonyOS"
   },
   "download.platform.apple": {
-    "message": "iOS/macOS/tvOS"
+    "message": "Apple"
   },
   "download.platform.windows": {
     "message": "Windows"
@@ -457,6 +457,21 @@
   },
   "download.hideChanges": {
     "message": "Hide changes"
+  },
+  "download.googlePlay": {
+    "message": "Google Play"
+  },
+  "download.microsoftStore": {
+    "message": "Microsoft Store"
+  },
+  "download.appStore": {
+    "message": "App Store"
+  },
+  "download.docker": {
+    "message": "Deploy with Docker"
+  },
+  "download.tryWeb": {
+    "message": "Try Now"
   },
   "download.downloadNow": {
     "message": "Download Now"
